@@ -62,10 +62,10 @@ def sitewide():
         p = '../' * rel.count('/')
         if 'data-toolkits-nav' not in s:
             s = re.sub(r'(<nav class="site-nav"[^>]*>\s*<ul>\s*<li><a href="[^"]*">Guides</a></li>)(\s*)',
-                       lambda m: m.group(1) + m.group(2) + f'<li><a href="{p}toolkits/index.html" data-toolkits-nav>Toolkits ({PRICE})</a></li>' + (m.group(2) or ''), s, count=1)
+                       lambda m: m.group(1) + m.group(2) + f'<li><a href="{p}toolkits/" data-toolkits-nav>Toolkits ({PRICE})</a></li>' + (m.group(2) or ''), s, count=1)
         if 'data-toolkits-footer' not in s:
             s = re.sub(r'(<li><a href="[^"]*">All guides &amp; categories</a></li>)(\s*)',
-                       lambda m: m.group(1) + m.group(2) + f'<li><a href="{p}toolkits/index.html" data-toolkits-footer>Savings toolkits ({PRICE} each)</a></li>' + (m.group(2) or ''), s, count=1)
+                       lambda m: m.group(1) + m.group(2) + f'<li><a href="{p}toolkits/" data-toolkits-footer>Savings toolkits ({PRICE} each)</a></li>' + (m.group(2) or ''), s, count=1)
         if s != o: open(f, 'w', encoding='utf-8').write(s); n += 1
     return n
 

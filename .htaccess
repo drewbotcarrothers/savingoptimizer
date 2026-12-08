@@ -12,6 +12,19 @@
 
   # Old author URL: one permanent redirect to the author page
   RewriteRule ^about/andrew-carrothers\.html$ https://savingoptimizer.com/about/andrew.html [R=301,L]
+
+  # Canonical toolkits hub (avoids /toolkits/index.html duplicate)
+  RewriteRule ^toolkits/index\.html$ https://savingoptimizer.com/toolkits/ [R=301,L]
+
+  # Short vanity redirects for YouTube Shorts, videos, and social links
+  RewriteRule ^tools/?$ https://savingoptimizer.com/guides/index.html#free-tools [R=301,L,NC]
+  RewriteRule ^tfsa/?$ https://savingoptimizer.com/guides/articles/tfsa-limit-2027-new-room-january-1-canada.html [R=301,L,NC]
+  RewriteRule ^grocery/?$ https://savingoptimizer.com/guides/data/grocery-price-tracker.html [R=301,L,NC]
+  RewriteRule ^seasonal/?$ https://savingoptimizer.com/guides/data/seasonal-cost-index.html [R=301,L,NC]
+  RewriteRule ^deals/?$ https://savingoptimizer.com/guides/tools/black-friday-real-discount-checker.html [R=301,L,NC]
+  RewriteRule ^resp/?$ https://savingoptimizer.com/guides/articles/capture-cesg-resp-canada.html [R=301,L,NC]
+  RewriteRule ^gst/?$ https://savingoptimizer.com/guides/articles/gst-hst-credit-2026-27-payment-dates-amounts.html [R=301,L,NC]
+  RewriteRule ^dental/?$ https://savingoptimizer.com/guides/articles/canadian-dental-care-plan-2026-27.html [R=301,L,NC]
 </IfModule>
 
 # Merged guides (Oct 2026): exact-path 301s from removed duplicate guides to the kept guide
