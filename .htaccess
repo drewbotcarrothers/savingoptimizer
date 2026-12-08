@@ -13,12 +13,15 @@
   # Old author URL: one permanent redirect to the author page
   RewriteRule ^about/andrew-carrothers\.html$ https://savingoptimizer.com/about/andrew.html [R=301,L]
 
-  # Canonical toolkits hub (avoids /toolkits/index.html duplicate)
+  # Canonical hub redirects (avoid /index.html duplicates)
   RewriteRule ^toolkits/index\.html$ https://savingoptimizer.com/toolkits/ [R=301,L]
+  RewriteRule ^tools/index\.html$ https://savingoptimizer.com/tools/ [R=301,L]
 
   # Short vanity redirects for YouTube Shorts, videos, and social links
-  RewriteRule ^tools/?$ https://savingoptimizer.com/guides/index.html#free-tools [R=301,L,NC]
   RewriteRule ^tfsa/?$ https://savingoptimizer.com/guides/articles/tfsa-limit-2027-new-room-january-1-canada.html [R=301,L,NC]
+  RewriteRule ^tfsa-calc/?$ https://savingoptimizer.com/tools/tfsa-room-calculator.html [R=301,L,NC]
+  RewriteRule ^hydro/?$ https://savingoptimizer.com/tools/ontario-hydro-plan-calculator.html [R=301,L,NC]
+  RewriteRule ^ccb/?$ https://savingoptimizer.com/tools/ccb-rrsp-calculator.html [R=301,L,NC]
   RewriteRule ^grocery/?$ https://savingoptimizer.com/guides/data/grocery-price-tracker.html [R=301,L,NC]
   RewriteRule ^seasonal/?$ https://savingoptimizer.com/guides/data/seasonal-cost-index.html [R=301,L,NC]
   RewriteRule ^deals/?$ https://savingoptimizer.com/guides/tools/black-friday-real-discount-checker.html [R=301,L,NC]

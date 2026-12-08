@@ -48,6 +48,8 @@ def extract_entry(path: Path, kind: str, default_cat: str, priority: int) -> dic
     rel = path.relative_to(ROOT).as_posix()
     if rel == "toolkits/index.html":
         rel = "toolkits/"
+    elif rel == "tools/index.html":
+        rel = "tools/"
 
     return {
         "t": title,
@@ -61,10 +63,12 @@ def extract_entry(path: Path, kind: str, default_cat: str, priority: int) -> dic
 def main() -> None:
     entries: list[dict] = []
 
-    # 1. Flagship Free Tools & Data Trackers (highest search priority)
-    for folder in ("guides/data", "guides/tools"):
+    # 1. Flagship Free Calculators & Data Trackers (highest search priority)
+    for folder in ("tools", "guides/data", "guides/tools"):
+        if not (ROOT / folder).exists():
+            continue
         for f in sorted((ROOT / folder).glob("*.html")):
-            entry = extract_entry(f, "tool", "Free Tool", 3)
+            entry = extract_entry(f, "tool", "Free Calculator & Tool", 3)
             if entry:
                 entries.append(entry)
 

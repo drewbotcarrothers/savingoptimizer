@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-B1DYC7P4D4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-B1DYC7P4D4');
+  </script>
+  <meta name="google-adsense-account" content="ca-pub-7909541570116920">
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2027 TFSA Contribution Room Calculator (Canada)</title>
+  <meta name="description" content="Free 2027 Canadian TFSA room calculator using CRA limits ($7,500 for 2027, $116,500 since 2009). Check lifetime room, withdrawals, monthly plan, and 1% penalty.">
+  <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css?v=9">
+  <link rel="canonical" href="https://savingoptimizer.com/tools/tfsa-room-calculator.html">
+  <meta name="author" content="Andrew">
+  <meta name="theme-color" content="#0F7A4B">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Saving Optimizer">
+  <meta property="og:title" content="2027 TFSA Contribution Room Calculator (Canada) — Saving Optimizer">
+  <meta property="og:description" content="Calculate your exact 2027 TFSA contribution room ($7,500 new limit, $116,500 lifetime since 2009), monthly auto-deposit target, and CRA 1%/month over-contribution tax.">
+  <meta property="og:url" content="https://savingoptimizer.com/tools/tfsa-room-calculator.html">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:image" content="https://savingoptimizer.com/assets/featured/tfsa-limit-2027-new-room-january-1-canada-og.jpg?v=20261130">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2027 TFSA Contribution Room Calculator (Canada) — Saving Optimizer">
+  <meta name="twitter:description" content="Calculate your exact 2027 TFSA contribution room ($7,500 new limit, $116,500 lifetime since 2009), monthly auto-deposit target, and CRA 1%/month over-contribution tax.">
+  <meta name="twitter:image" content="https://savingoptimizer.com/assets/featured/tfsa-limit-2027-new-room-january-1-canada-og.jpg?v=20261130">
+  <link rel="alternate" type="text/plain" title="LLMs" href="/llms.txt">
+  <meta name="article:section" content="Personal Finance">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "2027 TFSA Contribution Room Calculator",
+  "url": "https://savingoptimizer.com/tools/tfsa-room-calculator.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en-CA",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CAD" },
+  "description": "Free client-side Canadian TFSA contribution room calculator covering CRA annual dollar limits from 2009 through 2027 ($7,500 for 2027; $116,500 cumulative), prior withdrawals, and the 1% monthly over-contribution penalty.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://savingoptimizer.com/about/andrew.html#andrew",
+    "name": "Andrew",
+    "url": "https://savingoptimizer.com/about/andrew.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://savingoptimizer.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Free Tools", "item": "https://savingoptimizer.com/tools/" },
+    { "@type": "ListItem", "position": 3, "name": "2027 TFSA Room Calculator", "item": "https://savingoptimizer.com/tools/tfsa-room-calculator.html" }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the TFSA contribution limit for 2027?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The 2027 TFSA annual dollar limit is $7,500 according to the CRA indexation table (up from $7,000 in 2024–2026). Cumulative lifetime limits from 2009 through 2027 total $116,500 for someone who was 18 or older and a Canadian resident every year."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When do 2026 TFSA withdrawals restore contribution room?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Under CRA rules, any amount you withdraw from a TFSA is added back to your contribution room on January 1 of the following calendar year. Withdrawing in 2026 restores that room on January 1, 2027 — not earlier in 2026."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why shouldn't I rely only on CRA My Account in January?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Financial institutions report prior-year TFSA transactions to the CRA early in the new year, so CRA My Account often lags until spring. The CRA advises tracking your own contributions and withdrawals using your statements or Form RC343."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is the CRA TFSA over-contribution penalty calculated?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Excess TFSA amounts are taxed at 1% per month on the highest excess amount in that month, for every month the excess remains in the account."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="../index.html">
+        <picture><source srcset="../assets/logo-header.webp" type="image/webp"><img src="../assets/logo-header.png" width="247" height="56" alt="Saving Optimizer"></picture>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="../guides/index.html">Guides</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-nav>Toolkits (CA$15)</a></li>
+          <li class="nav-item has-mega">
+            <button type="button" class="nav-mega-toggle" aria-expanded="false" aria-controls="nav-categories">Categories</button>
+          </li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="nav-mega" id="nav-categories" hidden>
+      <div class="wrap nav-mega-inner">
+        <div class="nav-mega-top">
+          <span class="nav-mega-label">Browse by category</span>
+          <a class="nav-mega-all" href="../guides/index.html">View all guides</a>
+        </div>
+        <ul class="nav-mega-list">
+          <li><a href="../guides/food-groceries.html">Food &amp; Groceries</a></li>
+          <li><a href="../guides/transportation.html">Transportation</a></li>
+          <li><a href="../guides/housing.html">Housing</a></li>
+          <li><a href="../guides/utilities.html">Utilities</a></li>
+          <li><a href="../guides/kids.html">Kids</a></li>
+          <li><a href="../guides/clothing.html">Clothing</a></li>
+          <li><a href="../guides/personal-care.html">Personal Care</a></li>
+          <li><a href="../guides/travel.html">Travel</a></li>
+          <li><a href="../guides/personal-finance.html">Personal Finance</a></li>
+          <li><a href="../guides/insurance.html">Insurance</a></li>
+          <li><a href="../guides/healthcare.html">Healthcare</a></li>
+          <li><a href="../guides/household-items.html">Household Items and Supplies</a></li>
+          <li><a href="../guides/pets.html">Pets</a></li>
+          <li><a href="../guides/subscriptions.html">Subscriptions</a></li>
+          <li><a href="../guides/entertainment.html">Entertainment</a></li>
+          <li><a href="../guides/students.html">Students</a></li>
+          <li><a href="../guides/weddings.html">Weddings</a></li>
+          <li><a href="../guides/events.html">Events</a></li>
+          <li><a href="../guides/education.html">Education</a></li>
+          <li><a href="../guides/technology.html">Technology</a></li>
+          <li><a href="../guides/internet.html">Internet</a></li>
+          <li><a href="../guides/sports.html">Sports</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="article-wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li aria-current="page">2027 TFSA Room Calculator</li>
+        </ol>
+      </nav>
+      <p class="kicker">Personal Finance · Free Calculator</p>
+      <h1>2027 TFSA Contribution Room Calculator</h1>
+      <p class="article-meta">Official CRA limits 2009–2027 ($7,500 for 2027) · Runs locally in your browser · By <a href="../about/andrew.html" rel="author">Andrew</a> · Updated <time datetime="2026-12-08">8 Dec 2026</time></p>
+
+      <div class="prose">
+        <p>Estimate your available Tax-Free Savings Account (TFSA) room for <strong>2027</strong> (including the new <strong>$7,500</strong> CRA annual limit arriving January 1, 2027) or for <strong>2026</strong>. Enter your birth year, Canadian residency year, and past contributions/withdrawals. Nothing you type leaves your browser.</p>
+      </div>
+
+      <section class="calc-shell" aria-label="2027 TFSA Room Calculator">
+        <div class="calc-presets">
+          <span>Quick presets:</span>
+          <button type="button" class="calc-preset-btn" data-preset="born1990">Born 1990 (never contributed)</button>
+          <button type="button" class="calc-preset-btn" data-preset="newcomer2022">Newcomer (arrived 2022)</button>
+          <button type="button" class="calc-preset-btn" data-preset="maxed2026">Maxed through 2026 + $2,000 withdrawal</button>
+          <button type="button" class="calc-preset-btn" data-preset="over">Over-contribution penalty example</button>
+        </div>
+
+        <div class="calc-grid">
+          <form class="calc-inputs" id="tfsa-form" onsubmit="return false;">
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="tfsa-year">Target year</label>
+                <select id="tfsa-year">
+                  <option value="2027" selected>2027 (includes $7,500 Jan 1 limit)</option>
+                  <option value="2026">2026 (through Dec 31, 2026)</option>
+                </select>
+              </div>
+              <div class="calc-field">
+                <label for="tfsa-birth">Year of birth</label>
+                <input id="tfsa-birth" type="number" min="1920" max="2009" step="1" value="1990">
+              </div>
+            </div>
+
+            <div class="calc-field">
+              <label for="tfsa-res">Year became Canadian resident <span class="calc-hint">(leave ≤ birth+18 if born here)</span></label>
+              <input id="tfsa-res" type="number" min="1920" max="2027" step="1" value="1990">
+            </div>
+
+            <div class="calc-field">
+              <label for="tfsa-contrib">Total lifetime TFSA contributions <span class="calc-hint">(all prior years + target year)</span></label>
+              <input id="tfsa-contrib" type="number" min="0" step="100" value="0">
+            </div>
+
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="tfsa-withdraw">Prior-year withdrawals <span class="calc-hint">(restored Jan 1)</span></label>
+                <input id="tfsa-withdraw" type="number" min="0" step="100" value="0">
+              </div>
+              <div class="calc-field">
+                <label for="tfsa-sameyr">Same-year withdrawals <span class="calc-hint">(restored next Jan 1)</span></label>
+                <input id="tfsa-sameyr" type="number" min="0" step="100" value="0">
+              </div>
+            </div>
+          </form>
+
+          <div class="calc-output" aria-live="polite">
+            <div class="calc-hero-box" id="tfsa-hero">
+              <p class="calc-hero-label" id="tfsa-hero-label">Available TFSA room in 2027</p>
+              <p class="calc-hero-value" id="tfsa-room-val">$116,500</p>
+              <p class="calc-hero-sub" id="tfsa-hero-sub">Accrued from 2009 through 2027 (19 eligible years).</p>
+            </div>
+
+            <div class="calc-kpi-grid">
+              <div class="calc-kpi">
+                <span class="calc-kpi-label">Lifetime CRA limits accrued</span>
+                <span class="calc-kpi-val" id="tfsa-lifetime">$116,500</span>
+              </div>
+              <div class="calc-kpi">
+                <span class="calc-kpi-label">New room added Jan 1</span>
+                <span class="calc-kpi-val" id="tfsa-newroom">$7,500</span>
+              </div>
+              <div class="calc-kpi">
+                <span class="calc-kpi-label">To fill $7,500 in 2027</span>
+                <span class="calc-kpi-val" id="tfsa-monthly">$625/mo · $288/2wk</span>
+              </div>
+              <div class="calc-kpi">
+                <span class="calc-kpi-label">Next Jan 1 withdrawal restore</span>
+                <span class="calc-kpi-val" id="tfsa-nextrestore">$0</span>
+              </div>
+            </div>
+
+            <div class="calc-share-row">
+              <button type="button" class="btn btn-primary" id="tfsa-copy-link">Copy shareable link</button>
+              <button type="button" class="btn btn-ghost" id="tfsa-reset">Reset</button>
+              <span class="calc-share-msg" id="tfsa-share-msg" aria-live="polite"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="prose">
+        <h2>Your eligible CRA dollar limits year by year</h2>
+        <p>You accumulate TFSA room for every calendar year starting in <strong>2009</strong> (or the year you turned <strong>18</strong>, or the year you became a Canadian resident for tax purposes — whichever is latest).</p>
+        <div class="table-wrap">
+          <table>
+            <caption>Official CRA TFSA annual dollar limits included in your calculation.</caption>
+            <thead>
+              <tr>
+                <th scope="col">Year</th>
+                <th scope="col">Annual limit</th>
+                <th scope="col">Status for your inputs</th>
+                <th scope="col">Running total</th>
+              </tr>
+            </thead>
+            <tbody id="tfsa-year-rows"></tbody>
+          </table>
+        </div>
+
+        <h2>Common TFSA mistakes that trigger the 1% monthly penalty</h2>
+        <ul>
+          <li><strong>Re-contributing a same-year withdrawal:</strong> If you withdraw $5,000 in 2026 and have $0 room left, you cannot put it back until <strong>January 1, 2027</strong>. Re-depositing in the same calendar year triggers CRA's 1%/month excess tax.</li>
+          <li><strong>Trusting CRA My Account in January–March:</strong> Banks file prior-year TFSA slips early in the year; CRA My Account does not reflect recent transactions right away. Keep your own running ledger or use CRA Form RC343.</li>
+          <li><strong>Non-resident years:</strong> You do not accumulate new TFSA room for any full calendar year in which you are a non-resident of Canada, and contributing while non-resident triggers a 1%/month tax.</li>
+        </ul>
+
+        <div class="sources">
+          <h2>Official Canadian sources</h2>
+          <ul>
+            <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html" rel="noopener" target="_blank">Canada Revenue Agency — Indexation adjustment for personal income tax and benefit amounts</a> (2027 TFSA limit: $7,500).</li>
+            <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/calculate-room.html" rel="noopener" target="_blank">Canada Revenue Agency — Calculate your TFSA contribution room</a> (formula, Jan 1 withdrawal rule, Form RC343).</li>
+            <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/tax-payable-on-tfsas/tfsa-excess-amount-correspondence-explained.html" rel="noopener" target="_blank">Canada Revenue Agency — Tax payable on excess TFSA amounts</a> (1% per month on highest excess).</li>
+          </ul>
+        </div>
+      </div>
+
+      <section class="article-faq" aria-labelledby="faq-heading">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>What is the TFSA contribution limit for 2027?</h3>
+            <p>$7,500 according to the CRA's indexation adjustment table (up from $7,000 in 2024–2026). Cumulative dollar limits from 2009 through 2027 reach $116,500.</p>
+          </div>
+          <div class="faq-item">
+            <h3>When do 2026 TFSA withdrawals restore contribution room?</h3>
+            <p>Withdrawals made in 2026 are added back to your TFSA contribution room on January 1, 2027 — not during 2026.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Does investment growth or loss inside a TFSA change my room?</h3>
+            <p>Growth or losses staying inside the TFSA do not change your contribution room. However, if your TFSA grows and you withdraw the larger balance, that larger withdrawn amount is added back on January 1 of the next year.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Are the numbers I enter stored or shared?</h3>
+            <p>No. Everything runs locally in your browser. Numbers are only placed in the URL if you click "Copy shareable link."</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="related-guides" aria-labelledby="related-heading">
+        <h2 id="related-heading">Related TFSA guides &amp; tools</h2>
+        <ul class="related-list">
+          <li><a href="../guides/articles/tfsa-limit-2027-new-room-january-1-canada.html">2027 TFSA Limit: $7,500 &amp; Jan 1 Room<span>Full CRA breakdown and tables.</span></a></li>
+          <li><a href="../guides/articles/read-tfsa-contribution-room-cra-canada.html">How to Read TFSA Room in CRA My Account<span>Avoid the spring lag trap.</span></a></li>
+          <li><a href="../guides/articles/tfsa-withdrawal-contribution-room-canada.html">TFSA Withdrawals &amp; Next Year's Room<span>Same-year re-contribution rules.</span></a></li>
+          <li><a href="ccb-rrsp-calculator.html">CCB + RRSP Boost Calculator<span>Compare RRSP vs TFSA when you have kids.</span></a></li>
+          <li><a href="../tools/">All Free Canadian Calculators<span>See all 6 tools and live trackers.</span></a></li>
+        </ul>
+      </section>
+
+      <div class="disclosure">
+        <p><strong>Note:</strong> Educational estimate only, not tax or financial advice. Assumes continuous Canadian tax residency from your start year and does not account for non-resident periods or qualifying transfers. Verify your figures with your financial statements and the CRA.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid footer-grid-simple">
+      <div class="footer-brand">
+        <a class="footer-wordmark" href="../index.html">
+          <picture><source srcset="../assets/logo-moose-64.webp" type="image/webp"><img src="../assets/logo-moose-64.png" width="32" height="32" alt="" style="display:block;"></picture>
+          Saving Optimizer
+        </a>
+        <p>Practical guides for Canadians who want to keep more of what they earn — without the jargon.</p>
+      </div>
+      <div class="footer-col">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="../guides/index.html">All guides &amp; categories</a></li>
+          <li><a href="../tools/">Free calculators &amp; data tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-footer>Savings toolkits (CA$15 each)</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+          <li><a href="https://www.youtube.com/@SavingOptimizer">YouTube</a></li>
+          <li><a href="../how-we-create-content.html">How we create content</a></li>
+          <li><a href="../privacy.html">Privacy policy</a></li>
+          <li><a href="../terms.html">Terms of use</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Free tools &amp; hubs</h2>
+        <ul>
+          <li><a href="../tools/">All Free Calculators &amp; Tools</a></li>
+          <li><a href="../tools/tfsa-room-calculator.html">2027 TFSA Room Calculator</a></li>
+          <li><a href="../tools/ontario-hydro-plan-calculator.html">Ontario Hydro Plan Picker</a></li>
+          <li><a href="../tools/ccb-rrsp-calculator.html">CCB + RRSP Boost Calculator</a></li>
+          <li><a href="../guides/data/grocery-price-tracker.html">Grocery Price Tracker</a></li>
+          <li><a href="../guides/data/seasonal-cost-index.html">Seasonal Cost Index</a></li>
+          <li><a href="../guides/tools/black-friday-real-discount-checker.html">Real-Discount Checker</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© 2026 Saving Optimizer. Written for Canadian households.</p>
+      <p class="footer-disclaimer">Education only. Not financial, tax, legal, or insurance advice. <a href="../how-we-create-content.html">How we create content</a>.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js?v=5" defer></script>
+  <script>
+  (function () {
+    "use strict";
+    var LIMITS = [
+      [2009, 5000], [2010, 5000], [2011, 5000], [2012, 5000],
+      [2013, 5500], [2014, 5500], [2015, 10000],
+      [2016, 5500], [2017, 5500], [2018, 5500],
+      [2019, 6000], [2020, 6000], [2021, 6000], [2022, 6000],
+      [2023, 6500], [2024, 7000], [2025, 7000], [2026, 7000],
+      [2027, 7500]
+    ];
+
+    var elYear = document.getElementById("tfsa-year");
+    var elBirth = document.getElementById("tfsa-birth");
+    var elRes = document.getElementById("tfsa-res");
+    var elContrib = document.getElementById("tfsa-contrib");
+    var elWithdraw = document.getElementById("tfsa-withdraw");
+    var elSameYr = document.getElementById("tfsa-sameyr");
+
+    var heroBox = document.getElementById("tfsa-hero");
+    var heroLabel = document.getElementById("tfsa-hero-label");
+    var roomVal = document.getElementById("tfsa-room-val");
+    var heroSub = document.getElementById("tfsa-hero-sub");
+    var kpiLifetime = document.getElementById("tfsa-lifetime");
+    var kpiNewRoom = document.getElementById("tfsa-newroom");
+    var kpiMonthly = document.getElementById("tfsa-monthly");
+    var kpiNextRestore = document.getElementById("tfsa-nextrestore");
+    var rowsEl = document.getElementById("tfsa-year-rows");
+    var copyBtn = document.getElementById("tfsa-copy-link");
+    var resetBtn = document.getElementById("tfsa-reset");
+    var shareMsg = document.getElementById("tfsa-share-msg");
+
+    function cad(n) {
+      var sign = n < 0 ? "−" : "";
+      return sign + "$" + Math.round(Math.abs(n)).toLocaleString("en-CA");
+    }
+
+    function num(el, fallback) {
+      var v = parseFloat(el.value);
+      return isFinite(v) ? v : fallback;
+    }
+
+    function calc() {
+      var targetYear = parseInt(elYear.value, 10) || 2027;
+      var birth = Math.min(2009, Math.max(1920, Math.round(num(elBirth, 1990))));
+      var res = Math.min(targetYear, Math.max(1920, Math.round(num(elRes, birth))));
+      var contrib = Math.max(0, num(elContrib, 0));
+      var withdraw = Math.max(0, num(elWithdraw, 0));
+      var sameYr = Math.max(0, num(elSameYr, 0));
+
+      var turn18 = birth + 18;
+      var startYear = Math.max(2009, turn18, res);
+
+      var lifetime = 0;
+      var eligibleYears = 0;
+      var annualNew = 0;
+      var frag = document.createDocumentFragment();
+
+      for (var i = 0; i < LIMITS.length; i++) {
+        var yr = LIMITS[i][0];
+        var lim = LIMITS[i][1];
+        if (yr > targetYear) continue;
+        var eligible = yr >= startYear;
+        if (eligible) {
+          lifetime += lim;
+          eligibleYears++;
+          if (yr === targetYear) annualNew = lim;
+        }
+        var tr = document.createElement("tr");
+        var th = document.createElement("th");
+        th.scope = "row";
+        th.textContent = String(yr);
+        var td1 = document.createElement("td");
+        td1.textContent = cad(lim);
+        var td2 = document.createElement("td");
+        td2.textContent = eligible ? "Eligible" : (yr < turn18 ? "Under 18" : "Before residency");
+        var td3 = document.createElement("td");
+        td3.textContent = cad(lifetime);
+        tr.appendChild(th); tr.appendChild(td1); tr.appendChild(td2); tr.appendChild(td3);
+        frag.appendChild(tr);
+      }
+      rowsEl.replaceChildren(frag);
+
+      var available = lifetime + withdraw - contrib;
+      var annualTarget = targetYear === 2027 ? 7500 : 7000;
+
+      if (available < 0) {
+        var excess = Math.abs(available);
+        var monthlyTax = excess * 0.01;
+        heroBox.classList.add("is-warn");
+        heroLabel.textContent = "Estimated Over-Contribution in " + targetYear;
+        roomVal.textContent = cad(excess) + " excess";
+        heroSub.textContent = "CRA taxes excess TFSA amounts at 1% per month (~$" + monthlyTax.toFixed(2) + "/month, or $" + (monthlyTax * 12).toFixed(2) + "/year) until withdrawn.";
+      } else {
+        heroBox.classList.remove("is-warn");
+        heroLabel.textContent = "Available TFSA room in " + targetYear;
+        roomVal.textContent = cad(available);
+        if (eligibleYears === 0) {
+          heroSub.textContent = "Not yet 18 or resident by " + targetYear + ". Room begins in " + startYear + ".";
+        } else {
+          heroSub.textContent = "Eligible from " + startYear + " through " + targetYear + " (" + eligibleYears + " year" + (eligibleYears === 1 ? "" : "s") + ").";
+        }
+      }
+
+      kpiLifetime.textContent = cad(lifetime);
+      kpiNewRoom.textContent = cad(annualNew + (withdraw > 0 ? 0 : 0));
+      var fillAmt = Math.min(Math.max(available, 0), annualTarget);
+      if (fillAmt > 0) {
+        kpiMonthly.textContent = cad(fillAmt / 12) + "/mo · " + cad(fillAmt / 26) + "/2wk";
+      } else {
+        kpiMonthly.textContent = "$0 (no room left)";
+      }
+      kpiNextRestore.textContent = cad(sameYr) + " (Jan 1, " + (targetYear + 1) + ")";
+    }
+
+    var PRESETS = {
+      born1990: { year: 2027, birth: 1990, res: 1990, contrib: 0, withdraw: 0, sameyr: 0 },
+      newcomer2022: { year: 2027, birth: 1992, res: 2022, contrib: 15000, withdraw: 0, sameyr: 0 },
+      maxed2026: { year: 2027, birth: 1988, res: 1988, contrib: 109000, withdraw: 2000, sameyr: 0 },
+      over: { year: 2027, birth: 1995, res: 1995, contrib: 99500, withdraw: 0, sameyr: 3000 }
+    };
+
+    document.querySelectorAll("[data-preset]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var p = PRESETS[btn.getAttribute("data-preset")];
+        if (!p) return;
+        elYear.value = String(p.year);
+        elBirth.value = String(p.birth);
+        elRes.value = String(p.res);
+        elContrib.value = String(p.contrib);
+        elWithdraw.value = String(p.withdraw);
+        elSameYr.value = String(p.sameyr);
+        document.querySelectorAll("[data-preset]").forEach(function (b) { b.classList.toggle("is-active", b === btn); });
+        calc();
+      });
+    });
+
+    [elYear, elBirth, elRes, elContrib, elWithdraw, elSameYr].forEach(function (el) {
+      el.addEventListener("input", calc);
+      el.addEventListener("change", calc);
+    });
+
+    resetBtn.addEventListener("click", function () {
+      elYear.value = "2027";
+      elBirth.value = "1990";
+      elRes.value = "1990";
+      elContrib.value = "0";
+      elWithdraw.value = "0";
+      elSameYr.value = "0";
+      document.querySelectorAll("[data-preset]").forEach(function (b) { b.classList.remove("is-active"); });
+      shareMsg.textContent = "";
+      calc();
+    });
+
+    copyBtn.addEventListener("click", function () {
+      var params = new URLSearchParams({
+        y: elYear.value,
+        b: elBirth.value,
+        r: elRes.value,
+        c: elContrib.value,
+        w: elWithdraw.value,
+        s: elSameYr.value
+      });
+      var url = window.location.origin + window.location.pathname + "?" + params.toString();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () {
+          shareMsg.textContent = "Link copied.";
+        }).catch(function () {
+          shareMsg.textContent = url;
+        });
+      } else {
+        shareMsg.textContent = url;
+      }
+    });
+
+    // Hydrate from URL params if present
+    var qp = new URLSearchParams(window.location.search);
+    if (qp.has("y")) elYear.value = qp.get("y") === "2026" ? "2026" : "2027";
+    if (qp.has("b")) elBirth.value = qp.get("b");
+    if (qp.has("r")) elRes.value = qp.get("r");
+    if (qp.has("c")) elContrib.value = qp.get("c");
+    if (qp.has("w")) elWithdraw.value = qp.get("w");
+    if (qp.has("s")) elSameYr.value = qp.get("s");
+
+    calc();
+  })();
+  </script>
+</body>
+</html>
