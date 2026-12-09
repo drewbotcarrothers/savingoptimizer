@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-B1DYC7P4D4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-B1DYC7P4D4');
+  </script>
+  <meta name="google-adsense-account" content="ca-pub-7909541570116920">
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Canada Mortgage Renewal Shock & Break-Penalty Calculator</title>
+  <meta name="description" content="Calculate your 2026–27 Canadian mortgage renewal payment jump, 5-year rate-shopping savings, and Big-Bank IRD vs. 3-month interest break penalty.">
+  <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css?v=10">
+  <link rel="canonical" href="https://savingoptimizer.com/tools/mortgage-renewal-penalty-calculator.html">
+  <meta name="author" content="Andrew">
+  <meta name="theme-color" content="#0F7A4B">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Saving Optimizer">
+  <meta property="og:title" content="Canada Mortgage Renewal Shock & Break-Penalty Calculator — Saving Optimizer">
+  <meta property="og:description" content="Calculate your 2026–27 Canadian mortgage renewal payment jump, 5-year rate-shopping savings, and Big-Bank IRD vs. 3-month interest break penalty.">
+  <meta property="og:url" content="https://savingoptimizer.com/tools/mortgage-renewal-penalty-calculator.html">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:image" content="https://savingoptimizer.com/assets/og-default.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Canada Mortgage Renewal Shock & Break-Penalty Calculator — Saving Optimizer">
+  <meta name="twitter:description" content="Calculate your 2026–27 Canadian mortgage renewal payment jump, 5-year rate-shopping savings, and Big-Bank IRD vs. 3-month interest break penalty.">
+  <meta name="twitter:image" content="https://savingoptimizer.com/assets/og-default.jpg">
+  <link rel="alternate" type="text/plain" title="LLMs" href="/llms.txt">
+  <meta name="article:section" content="Housing">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Canada Mortgage Renewal Shock & Break-Penalty Calculator",
+  "url": "https://savingoptimizer.com/tools/mortgage-renewal-penalty-calculator.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en-CA",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CAD"
+  },
+  "description": "Calculate your 2026–27 Canadian mortgage renewal payment jump, 5-year rate-shopping savings, and Big-Bank IRD vs. 3-month interest break penalty.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://savingoptimizer.com/about/andrew.html#andrew",
+    "name": "Andrew",
+    "url": "https://savingoptimizer.com/about/andrew.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://savingoptimizer.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Free Tools",
+      "item": "https://savingoptimizer.com/tools/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Mortgage Renewal Calculator",
+      "item": "https://savingoptimizer.com/tools/mortgage-renewal-penalty-calculator.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How early can I lock in a Canadian mortgage renewal rate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most Canadian lenders and brokers let you hold a renewal rate 120 days (and up to 180 days with select banks) before your maturity date — giving you free downside protection if rates rise while letting you take a lower rate if rates drop before closing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does switching mortgage lenders at renewal cost legal fees?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On a standard straight switch (same balance and amortization), most incoming Canadian lenders cover the appraisal, transfer, and legal registration fees (or offer cash-back to offset discharge fees of $200–$400)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does a lump-sum payment at renewal hurt less than refinancing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "At renewal date, your mortgage is completely open — you can pay down any lump sum ($0 penalty) right before the new term starts, permanently cutting both your monthly payment and 5-year interest."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="../index.html">
+        <picture><source srcset="../assets/logo-header.webp" type="image/webp"><img src="../assets/logo-header.png" width="247" height="56" alt="Saving Optimizer"></picture>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="../guides/index.html">Guides</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-nav>Toolkits (CA$15)</a></li>
+          <li class="nav-item has-mega">
+            <button type="button" class="nav-mega-toggle" aria-expanded="false" aria-controls="nav-categories">Categories</button>
+          </li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="nav-mega" id="nav-categories" hidden>
+      <div class="wrap nav-mega-inner">
+        <div class="nav-mega-top">
+          <span class="nav-mega-label">Browse by category</span>
+          <a class="nav-mega-all" href="../guides/index.html">View all guides</a>
+        </div>
+        <ul class="nav-mega-list">
+          <li><a href="../guides/food-groceries.html">Food &amp; Groceries</a></li>
+          <li><a href="../guides/transportation.html">Transportation</a></li>
+          <li><a href="../guides/housing.html">Housing</a></li>
+          <li><a href="../guides/utilities.html">Utilities</a></li>
+          <li><a href="../guides/kids.html">Kids</a></li>
+          <li><a href="../guides/clothing.html">Clothing</a></li>
+          <li><a href="../guides/personal-care.html">Personal Care</a></li>
+          <li><a href="../guides/travel.html">Travel</a></li>
+          <li><a href="../guides/personal-finance.html">Personal Finance</a></li>
+          <li><a href="../guides/insurance.html">Insurance</a></li>
+          <li><a href="../guides/healthcare.html">Healthcare</a></li>
+          <li><a href="../guides/household-items.html">Household Items and Supplies</a></li>
+          <li><a href="../guides/pets.html">Pets</a></li>
+          <li><a href="../guides/subscriptions.html">Subscriptions</a></li>
+          <li><a href="../guides/entertainment.html">Entertainment</a></li>
+          <li><a href="../guides/students.html">Students</a></li>
+          <li><a href="../guides/weddings.html">Weddings</a></li>
+          <li><a href="../guides/events.html">Events</a></li>
+          <li><a href="../guides/education.html">Education</a></li>
+          <li><a href="../guides/technology.html">Technology</a></li>
+          <li><a href="../guides/internet.html">Internet</a></li>
+          <li><a href="../guides/sports.html">Sports</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="article-wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li aria-current="page">Mortgage Renewal Calculator</li>
+        </ol>
+      </nav>
+      <p class="kicker">Housing · Canadian Semi-Annual Compounding</p>
+      <h1>Canada Mortgage Renewal Payment Shock &amp; Break-Penalty Calculator</h1>
+      <p class="article-meta">Exact Canadian semi-annual compounding · OSFI stress-test-free straight switch rules · Runs locally in your browser · By <a href="../about/andrew.html" rel="author">Andrew</a> · Updated <time datetime="2026-12-09">9 Dec 2026</time></p>
+
+      <div class="prose">
+        <p>Over 1.15 million Canadian mortgages are renewing in 2026–2027. Compare your old payment against your lender's first renewal offer vs. a shopped rate (remember: under OSFI's straight-switch rule, uninsured borrowers can switch lenders at renewal <strong>without the mortgage stress test</strong>), and estimate an early break penalty.</p>
+      </div>
+
+      <section class="calc-shell" aria-label="Canada Mortgage Renewal Calculator">
+        <div class="calc-presets">
+          <span>Renewal presets:</span>
+          <button type="button" class="calc-preset-btn is-active" data-preset="covid21">2021 buyer ($450k: 1.99% → 4.49%)</button>
+          <button type="button" class="calc-preset-btn" data-preset="gta">GTA mortgage ($700k: 2.19% → 4.59%)</button>
+          <button type="button" class="calc-preset-btn" data-preset="early">Small balance ($250k: 2.49% → 4.29%)</button>
+        </div>
+        <div class="calc-grid">
+          <form class="calc-inputs" id="mr-form" onsubmit="return false;">
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="mr-bal">Remaining mortgage balance ($)</label>
+                <input id="mr-bal" type="number" min="25000" max="3000000" step="10000" value="450000">
+              </div>
+              <div class="calc-field">
+                <label for="mr-amort">Remaining amortization (years)</label>
+                <input id="mr-amort" type="number" min="2" max="30" step="1" value="20">
+              </div>
+            </div>
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="mr-old">Old contract rate (%)</label>
+                <input id="mr-old" type="number" min="0.5" max="10" step="0.05" value="1.99">
+              </div>
+              <div class="calc-field">
+                <label for="mr-offer">Bank's renewal offer (%)</label>
+                <input id="mr-offer" type="number" min="1" max="12" step="0.05" value="4.69">
+              </div>
+            </div>
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="mr-shop">Shopped / broker rate (%)</label>
+                <input id="mr-shop" type="number" min="1" max="12" step="0.05" value="4.24">
+              </div>
+              <div class="calc-field">
+                <label for="mr-lump">Optional renewal lump sum ($)</label>
+                <input id="mr-lump" type="number" min="0" max="500000" step="5000" value="0">
+              </div>
+            </div>
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="mr-rem-mo">Months left in term <span class="calc-hint">(for break penalty)</span></label>
+                <input id="mr-rem-mo" type="number" min="0" max="60" step="1" value="18">
+              </div>
+              <div class="calc-field">
+                <label for="mr-ird">Big-Bank IRD rate spread (%)</label>
+                <input id="mr-ird" type="number" min="0" max="5" step="0.1" value="1.4">
+              </div>
+            </div>
+            <div class="calc-share-row">
+              <button type="button" class="btn btn-primary" id="mr-copy">Copy shareable link</button>
+              <button type="button" class="btn btn-ghost" id="mr-reset">Reset</button>
+              <span class="calc-share-msg" id="mr-msg" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+          <div class="calc-results" aria-live="polite">
+            <div class="calc-hero-box" id="mr-hero">
+              <p class="calc-hero-label">5-year savings by shopping a lower renewal rate</p>
+              <p class="calc-hero-val" id="mr-save5">$9,620</p>
+              <p class="calc-hero-sub" id="mr-sub"></p>
+            </div>
+            <div class="calc-metrics">
+              <div class="calc-metric">
+                <span class="calc-metric-label">Old monthly payment</span>
+                <strong class="calc-metric-val" id="mr-pmt-old">$2,272/mo</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">Bank offer payment (shock)</span>
+                <strong class="calc-metric-val" id="mr-pmt-offer">$2,882/mo</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">Shopped rate payment</span>
+                <strong class="calc-metric-val" id="mr-pmt-shop">$2,771/mo</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">Est. break penalty (3-mo vs IRD)</span>
+                <strong class="calc-metric-val" id="mr-pen">$5,276 / $9,450</strong>
+              </div>
+            </div>
+            <div class="calc-bars" style="margin-top:0.85rem;">
+              <div class="calc-bar-row">
+                <div class="calc-bar-head"><span>Bank renewal offer (5-yr interest)</span><span id="mr-int-offer">$0</span></div>
+                <div class="calc-bar-track"><div class="calc-bar-fill" id="mr-bar-o" style="width:90%;"></div></div>
+              </div>
+              <div class="calc-bar-row">
+                <div class="calc-bar-head"><span>Shopped rate + lump sum (5-yr interest)</span><span id="mr-int-shop">$0</span></div>
+                <div class="calc-bar-track"><div class="calc-bar-fill is-best" id="mr-bar-s" style="width:75%;"></div></div>
+              </div>
+            </div>
+            <p class="calc-embed-credit">Powered by <a href="https://savingoptimizer.com/tools/mortgage-renewal-penalty-calculator.html" target="_blank" rel="noopener">Saving Optimizer — Free Canadian Calculators</a></p>
+          </div>
+        </div>
+      </section>
+
+      <details class="calc-embed-box">
+        <summary>Embed this calculator on your blog or website (free)</summary>
+        <p>Copy and paste this snippet to embed the interactive calculator on any page. Keep the credit link to Saving Optimizer.</p>
+        <textarea class="calc-embed-code" readonly rows="4" aria-label="Calculator embed code">&lt;iframe src="https://savingoptimizer.com/tools/mortgage-renewal-penalty-calculator.html?embed=1" title="Canada Mortgage Renewal Shock & Break-Penalty Calculator" width="100%" height="840" style="border:1px solid #e5e7eb;border-radius:12px;max-width:860px;" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;p&gt;Calculator by &lt;a href="https://savingoptimizer.com/tools/mortgage-renewal-penalty-calculator.html"&gt;Saving Optimizer&lt;/a&gt;.&lt;/p&gt;</textarea>
+        <p style="margin-top:0.6rem;"><button type="button" class="btn btn-ghost calc-embed-copy">Copy embed code</button> <span class="calc-share-msg calc-embed-msg" role="status" aria-live="polite"></span></p>
+      </details>
+
+      <div class="prose">
+        <h2>3 high-impact Canadian mortgage renewal rules for 2026–2027</h2>
+        <ul>
+          <li><strong>Never sign your lender's first mailed letter:</strong> Big 6 renewal letters routinely pad rates by 0.25%–0.65% above their real retention floor. On a $450,000 balance, even 0.45% lower saves nearly <strong>$9,500–$10,500</strong> over a 5-year term.</li>
+          <li><strong>No stress test on uninsured straight switches:</strong> Since OSFI's exemption rule took effect, uninsured mortgage holders can switch lenders at renewal <strong>without passing the 5.25% / +2% stress test</strong> as long as your loan balance and remaining amortization stay the same.</li>
+          <li><strong>3-Month Interest vs. Big-Bank IRD Penalty:</strong> Breaking a variable-rate mortgage (or many fair-penalty monoline fixed mortgages) usually costs 3 months' interest. Breaking a Big 6 fixed mortgage mid-term triggers an Interest Rate Differential (IRD) based on inflated posted rates — often 2x–4x larger.</li>
+        </ul>
+      </div>
+
+      <section class="article-faq" aria-labelledby="faq-heading">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>How early can I lock in a Canadian mortgage renewal rate?</h3>
+            <p>Most Canadian lenders and brokers let you hold a renewal rate 120 days (and up to 180 days with select banks) before your maturity date — giving you free downside protection if rates rise while letting you take a lower rate if rates drop before closing.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Does switching mortgage lenders at renewal cost legal fees?</h3>
+            <p>On a standard straight switch (same balance and amortization), most incoming Canadian lenders cover the appraisal, transfer, and legal registration fees (or offer cash-back to offset discharge fees of $200–$400).</p>
+          </div>
+          <div class="faq-item">
+            <h3>Why does a lump-sum payment at renewal hurt less than refinancing?</h3>
+            <p>At renewal date, your mortgage is completely open — you can pay down any lump sum ($0 penalty) right before the new term starts, permanently cutting both your monthly payment and 5-year interest.</p>
+          </div>
+        </div>
+      </section>
+
+      <p class="author-box"><strong>About the author:</strong> <a href="../about/andrew.html">Andrew</a> is a personal finance expert, DIY investor and life optimizer based in Toronto, Canada.</p>
+
+      <section class="related-guides" aria-labelledby="related-heading">
+        <h2 id="related-heading">Keep going</h2>
+        <ul class="related-list">
+          <li><a href="../guides/articles/canadian-mortgage-renewal-shopping-2026.html">Canadian Mortgage Renewal Shopping Guide<span>120-day checklist and negotiation script for renewal season.</span></a></li>
+          <li><a href="mortgage-prepay-vs-invest-calculator.html">Mortgage Prepayment vs. Invest Calculator<span>Should you put extra cash on your mortgage or into your TFSA?</span></a></li>
+          <li><a href="rent-vs-buy-canada-calculator.html">Rent vs. Buy Canada Calculator<span>Province-aware LTT, CMHC, and net-worth comparison.</span></a></li>
+        </ul>
+      </section>
+
+      <div class="disclosure">
+        <p><strong>Disclosure:</strong> Education only, not tax, financial, or legal advice. Uses exact Canadian fixed-rate semi-annual compounding: monthly rate = (1 + r/2)^(1/6) - 1. Early IRD estimates are illustrative; confirm your exact payout statement with your lender.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid footer-grid-simple">
+      <div class="footer-brand">
+        <a class="footer-wordmark" href="../index.html">
+          <picture><source srcset="../assets/logo-moose-64.webp" type="image/webp"><img src="../assets/logo-moose-64.png" width="32" height="32" alt="" style="display:block;"></picture>
+          Saving Optimizer
+        </a>
+        <p>Practical guides for Canadians who want to keep more of what they earn — without the jargon.</p>
+      </div>
+      <div class="footer-col">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="../guides/index.html">All guides &amp; categories</a></li>
+          <li><a href="../tools/">Free calculators &amp; data tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-footer>Savings toolkits (CA$15 each)</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+          <li><a href="https://www.youtube.com/@SavingOptimizer">YouTube</a></li>
+          <li><a href="../how-we-create-content.html">How we create content</a></li>
+          <li><a href="../privacy.html">Privacy policy</a></li>
+          <li><a href="../terms.html">Terms of use</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Free tools &amp; hubs</h2>
+        <ul>
+          <li><a href="../tools/">All Free Calculators &amp; Tools</a></li>
+          <li><a href="tfsa-room-calculator.html">2027 TFSA Room Calculator</a></li>
+          <li><a href="ontario-hydro-plan-calculator.html">Ontario Hydro Plan Picker</a></li>
+          <li><a href="ccb-rrsp-calculator.html">CCB + RRSP Boost Calculator</a></li>
+          <li><a href="costco-membership-calculator.html">Costco Membership Calculator</a></li>
+          <li><a href="resp-cesg-calculator.html">RESP CESG Catch-Up Calculator</a></li>
+          <li><a href="cdcp-copay-calculator.html">CDCP Dental Co-Pay Calculator</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© 2026 Saving Optimizer. Written for Canadian households.</p>
+      <p class="footer-disclaimer">Education only. Not financial, tax, legal, or insurance advice. <a href="../how-we-create-content.html">How we create content</a>.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js?v=6" defer></script>
+  <script>
+(function () {
+    var elBal = document.getElementById("mr-bal"), elAmort = document.getElementById("mr-amort");
+    var elOld = document.getElementById("mr-old"), elOffer = document.getElementById("mr-offer");
+    var elShop = document.getElementById("mr-shop"), elLump = document.getElementById("mr-lump");
+    var elRem = document.getElementById("mr-rem-mo"), elIrd = document.getElementById("mr-ird");
+    var outSave5 = document.getElementById("mr-save5"), outSub = document.getElementById("mr-sub");
+    var outOld = document.getElementById("mr-pmt-old"), outOffer = document.getElementById("mr-pmt-offer");
+    var outShop = document.getElementById("mr-pmt-shop"), outPen = document.getElementById("mr-pen");
+    var outIntO = document.getElementById("mr-int-offer"), outIntS = document.getElementById("mr-int-shop");
+    var barO = document.getElementById("mr-bar-o"), barS = document.getElementById("mr-bar-s");
+    var copyBtn = document.getElementById("mr-copy"), resetBtn = document.getElementById("mr-reset"), msgEl = document.getElementById("mr-msg");
+
+    function cad0(n) { return "$" + Math.round(n).toLocaleString("en-CA"); }
+    function pmtCanada(bal, annualPct, years) {
+      if (bal <= 0) return 0;
+      var rm = Math.pow(1 + (annualPct / 100) / 2, 1 / 6) - 1;
+      var n = years * 12;
+      return bal * (rm * Math.pow(1 + rm, n)) / (Math.pow(1 + rm, n) - 1);
+    }
+    function interest5yr(bal, annualPct, years) {
+      if (bal <= 0) return 0;
+      var rm = Math.pow(1 + (annualPct / 100) / 2, 1 / 6) - 1;
+      var p = pmtCanada(bal, annualPct, years);
+      var b = bal, totInt = 0, months = Math.min(60, years * 12);
+      for (var i = 0; i < months; i++) {
+        var intr = b * rm;
+        totInt += intr;
+        b = Math.max(0, b - (p - intr));
+      }
+      return totInt;
+    }
+
+    function calc() {
+      var bal = Math.max(10000, parseFloat(elBal.value) || 450000);
+      var amort = Math.max(2, Math.min(30, parseFloat(elAmort.value) || 20));
+      var rOld = Math.max(0.1, parseFloat(elOld.value) || 1.99);
+      var rOffer = Math.max(0.1, parseFloat(elOffer.value) || 4.69);
+      var rShop = Math.max(0.1, parseFloat(elShop.value) || 4.24);
+      var lump = Math.max(0, Math.min(bal - 1000, parseFloat(elLump.value) || 0));
+      var remMo = Math.max(0, Math.min(60, parseFloat(elRem.value) || 18));
+      var irdSpread = Math.max(0, parseFloat(elIrd.value) || 1.4);
+
+      var pOld = pmtCanada(bal, rOld, amort);
+      var pOffer = pmtCanada(bal, rOffer, amort);
+      var pShop = pmtCanada(bal - lump, rShop, amort);
+
+      var intOffer = interest5yr(bal, rOffer, amort);
+      var intShop = interest5yr(bal - lump, rShop, amort);
+      var save5 = Math.max(0, intOffer - intShop);
+
+      var pen3mo = bal * (rOffer / 100) * (3 / 12);
+      var penIrd = bal * (irdSpread / 100) * (remMo / 12);
+
+      var shock = pOffer - pOld;
+      outSave5.textContent = cad0(save5);
+      outOld.textContent = cad0(pOld) + "/mo";
+      outOffer.textContent = cad0(pOffer) + "/mo (" + (shock >= 0 ? "+" : "") + cad0(shock) + ")";
+      outShop.textContent = cad0(pShop) + "/mo";
+      outPen.textContent = cad0(pen3mo) + " vs " + cad0(penIrd);
+      outIntO.textContent = cad0(intOffer);
+      outIntS.textContent = cad0(intShop);
+
+      var mx = Math.max(1, intOffer, intShop);
+      barO.style.width = Math.max(8, (intOffer / mx) * 100).toFixed(1) + "%";
+      barS.style.width = Math.max(8, (intShop / mx) * 100).toFixed(1) + "%";
+
+      outSub.textContent = "Shopping " + rShop.toFixed(2) + "% vs " + rOffer.toFixed(2) + "%" + (lump > 0 ? " + " + cad0(lump) + " lump sum" : "") + " cuts your payment by " + cad0(pOffer - pShop) + "/mo and saves " + cad0(save5) + " in 5-year interest.";
+    }
+
+    var PRESETS = {
+      covid21: { bal: 450000, amort: 20, old: 1.99, offer: 4.69, shop: 4.24, lump: 0 },
+      gta:     { bal: 700000, amort: 22, old: 2.19, offer: 4.79, shop: 4.29, lump: 20000 },
+      early:   { bal: 250000, amort: 15, old: 2.49, offer: 4.49, shop: 4.09, lump: 0 }
+    };
+    document.querySelectorAll("[data-preset]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var p = PRESETS[btn.getAttribute("data-preset")];
+        if (!p) return;
+        elBal.value = p.bal; elAmort.value = p.amort; elOld.value = p.old;
+        elOffer.value = p.offer; elShop.value = p.shop; elLump.value = p.lump;
+        document.querySelectorAll("[data-preset]").forEach(function (b) { b.classList.toggle("is-active", b === btn); });
+        calc();
+      });
+    });
+    [elBal, elAmort, elOld, elOffer, elShop, elLump, elRem, elIrd].forEach(function (el) { el.addEventListener("input", calc); });
+    resetBtn.addEventListener("click", function () {
+      var p = PRESETS.covid21;
+      elBal.value = p.bal; elAmort.value = p.amort; elOld.value = p.old;
+      elOffer.value = p.offer; elShop.value = p.shop; elLump.value = p.lump;
+      elRem.value = 18; elIrd.value = 1.4; msgEl.textContent = ""; calc();
+    });
+    copyBtn.addEventListener("click", function () {
+      var qp = new URLSearchParams({ b: elBal.value, a: elAmort.value, o: elOld.value, f: elOffer.value, s: elShop.value, l: elLump.value });
+      var url = window.location.origin + window.location.pathname + "?" + qp.toString();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () { msgEl.textContent = "Link copied."; }).catch(function () { msgEl.textContent = url; });
+      } else { msgEl.textContent = url; }
+    });
+    var q = new URLSearchParams(window.location.search);
+    if (q.has("b")) elBal.value = q.get("b"); if (q.has("a")) elAmort.value = q.get("a");
+    if (q.has("o")) elOld.value = q.get("o"); if (q.has("f")) elOffer.value = q.get("f");
+    if (q.has("s")) elShop.value = q.get("s"); if (q.has("l")) elLump.value = q.get("l");
+    calc();
+  })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-B1DYC7P4D4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-B1DYC7P4D4');
+  </script>
+  <meta name="google-adsense-account" content="ca-pub-7909541570116920">
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OAS Clawback (2026) & CPP Deferral Break-Even Calculator</title>
+  <meta name="description" content="Calculate 2026 Canadian OAS clawback above $95,323, pension splitting savings, and exact CPP break-even age for taking CPP at 60 (-36%), 65, or 70 (+42%).">
+  <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css?v=10">
+  <link rel="canonical" href="https://savingoptimizer.com/tools/oas-clawback-cpp-deferral-calculator.html">
+  <meta name="author" content="Andrew">
+  <meta name="theme-color" content="#0F7A4B">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Saving Optimizer">
+  <meta property="og:title" content="OAS Clawback (2026) & CPP Deferral Break-Even Calculator — Saving Optimizer">
+  <meta property="og:description" content="Calculate 2026 Canadian OAS clawback above $95,323, pension splitting savings, and exact CPP break-even age for taking CPP at 60 (-36%), 65, or 70 (+42%).">
+  <meta property="og:url" content="https://savingoptimizer.com/tools/oas-clawback-cpp-deferral-calculator.html">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:image" content="https://savingoptimizer.com/assets/og-default.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="OAS Clawback (2026) & CPP Deferral Break-Even Calculator — Saving Optimizer">
+  <meta name="twitter:description" content="Calculate 2026 Canadian OAS clawback above $95,323, pension splitting savings, and exact CPP break-even age for taking CPP at 60 (-36%), 65, or 70 (+42%).">
+  <meta name="twitter:image" content="https://savingoptimizer.com/assets/og-default.jpg">
+  <link rel="alternate" type="text/plain" title="LLMs" href="/llms.txt">
+  <meta name="article:section" content="Personal Finance">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "OAS Clawback (2026) & CPP Deferral Break-Even Calculator",
+  "url": "https://savingoptimizer.com/tools/oas-clawback-cpp-deferral-calculator.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en-CA",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CAD"
+  },
+  "description": "Calculate 2026 Canadian OAS clawback above $95,323, pension splitting savings, and exact CPP break-even age for taking CPP at 60 (-36%), 65, or 70 (+42%).",
+  "author": {
+    "@type": "Person",
+    "@id": "https://savingoptimizer.com/about/andrew.html#andrew",
+    "name": "Andrew",
+    "url": "https://savingoptimizer.com/about/andrew.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://savingoptimizer.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Free Tools",
+      "item": "https://savingoptimizer.com/tools/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "OAS Clawback & CPP Calculator",
+      "item": "https://savingoptimizer.com/tools/oas-clawback-cpp-deferral-calculator.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the 2026 OAS clawback threshold?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For the 2026 income year (affecting July 2027–June 2028 OAS payments), OAS recovery tax starts at $95,323 net world income (15 cents clawed back per dollar above $95,323), reaching full clawback around $153,500 (age 65–74) or ~$159,300 (age 75+)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do Canadian eligible dividends trigger more OAS clawback?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes! Watch the 38% dividend gross-up trap: $10,000 of Canadian eligible dividends in a non-registered account adds $13,800 to Line 23400 — triggering $2,070 of OAS clawback if you are over $95,323."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I also defer OAS to age 70?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes — delaying OAS past 65 increases it by 0.6% per month (up to +36% at age 70), which also raises the income level at which your OAS is fully clawed back."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="../index.html">
+        <picture><source srcset="../assets/logo-header.webp" type="image/webp"><img src="../assets/logo-header.png" width="247" height="56" alt="Saving Optimizer"></picture>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="../guides/index.html">Guides</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-nav>Toolkits (CA$15)</a></li>
+          <li class="nav-item has-mega">
+            <button type="button" class="nav-mega-toggle" aria-expanded="false" aria-controls="nav-categories">Categories</button>
+          </li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="nav-mega" id="nav-categories" hidden>
+      <div class="wrap nav-mega-inner">
+        <div class="nav-mega-top">
+          <span class="nav-mega-label">Browse by category</span>
+          <a class="nav-mega-all" href="../guides/index.html">View all guides</a>
+        </div>
+        <ul class="nav-mega-list">
+          <li><a href="../guides/food-groceries.html">Food &amp; Groceries</a></li>
+          <li><a href="../guides/transportation.html">Transportation</a></li>
+          <li><a href="../guides/housing.html">Housing</a></li>
+          <li><a href="../guides/utilities.html">Utilities</a></li>
+          <li><a href="../guides/kids.html">Kids</a></li>
+          <li><a href="../guides/clothing.html">Clothing</a></li>
+          <li><a href="../guides/personal-care.html">Personal Care</a></li>
+          <li><a href="../guides/travel.html">Travel</a></li>
+          <li><a href="../guides/personal-finance.html">Personal Finance</a></li>
+          <li><a href="../guides/insurance.html">Insurance</a></li>
+          <li><a href="../guides/healthcare.html">Healthcare</a></li>
+          <li><a href="../guides/household-items.html">Household Items and Supplies</a></li>
+          <li><a href="../guides/pets.html">Pets</a></li>
+          <li><a href="../guides/subscriptions.html">Subscriptions</a></li>
+          <li><a href="../guides/entertainment.html">Entertainment</a></li>
+          <li><a href="../guides/students.html">Students</a></li>
+          <li><a href="../guides/weddings.html">Weddings</a></li>
+          <li><a href="../guides/events.html">Events</a></li>
+          <li><a href="../guides/education.html">Education</a></li>
+          <li><a href="../guides/technology.html">Technology</a></li>
+          <li><a href="../guides/internet.html">Internet</a></li>
+          <li><a href="../guides/sports.html">Sports</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="article-wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li aria-current="page">OAS Clawback & CPP Calculator</li>
+        </ol>
+      </nav>
+      <p class="kicker">Retirement · 2026 CRA Thresholds</p>
+      <h1>OAS Clawback (2026 $95,323) &amp; CPP Deferral Break-Even Calculator</h1>
+      <p class="article-meta">2026 OAS recovery threshold ($95,323) · CPP -0.6%/mo early vs +0.7%/mo delayed · Runs locally in your browser · By <a href="../about/andrew.html" rel="author">Andrew</a> · Updated <time datetime="2026-12-09">9 Dec 2026</time></p>
+
+      <div class="prose">
+        <p>Check how much Old Age Security (OAS) you lose to the <strong>15% recovery tax above $95,323</strong> in 2026 — and compare lifetime Canada Pension Plan (CPP) payouts if you start at <strong>age 60 (-36%)</strong>, <strong>65 (100%)</strong>, or <strong>70 (+42% inflation-indexed for life)</strong>.</p>
+      </div>
+
+      <section class="calc-shell" aria-label="OAS Clawback and CPP Deferral Calculator">
+        <div class="calc-presets">
+          <span>Retirement presets:</span>
+          <button type="button" class="calc-preset-btn is-active" data-preset="claw">Near clawback ($112k income, 65–74)</button>
+          <button type="button" class="calc-preset-btn" data-preset="safe">Below threshold ($75k income, 65–74)</button>
+          <button type="button" class="calc-preset-btn" data-preset="senior75">Age 75+ (+10% OAS, $125k income)</button>
+        </div>
+        <div class="calc-grid">
+          <form class="calc-inputs" id="oc-form" onsubmit="return false;">
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="oc-inc">2026 net world income (Line 23400, $)</label>
+                <input id="oc-inc" type="number" min="0" max="250000" step="2000" value="112000">
+              </div>
+              <div class="calc-field">
+                <label for="oc-age">OAS age bracket</label>
+                <select id="oc-age">
+                  <option value="65" selected>Age 65–74 (~$8,732/yr max OAS)</option>
+                  <option value="75">Age 75+ (+10% boost: ~$9,605/yr)</option>
+                </select>
+              </div>
+            </div>
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="oc-split">Income shifted to spouse via splitting ($)</label>
+                <input id="oc-split" type="number" min="0" max="80000" step="2000" value="0">
+              </div>
+              <div class="calc-field">
+                <label for="oc-cpp65">Your estimated CPP at age 65 ($/mo)</label>
+                <input id="oc-cpp65" type="number" min="200" max="1550" step="50" value="1100">
+              </div>
+            </div>
+            <div class="calc-field">
+              <label for="oc-life">Expected lifespan (for CPP comparison): <strong id="oc-life-lbl">Age 86</strong></label>
+              <input id="oc-life" type="range" min="70" max="100" step="1" value="86">
+            </div>
+            <div class="calc-share-row">
+              <button type="button" class="btn btn-primary" id="oc-copy">Copy shareable link</button>
+              <button type="button" class="btn btn-ghost" id="oc-reset">Reset</button>
+              <span class="calc-share-msg" id="oc-msg" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+          <div class="calc-results" aria-live="polite">
+            <div class="calc-hero-box" id="oc-hero">
+              <p class="calc-hero-label">2026 annual OAS clawback (15% above $95,323)</p>
+              <p class="calc-hero-val" id="oc-claw">$2,502/yr</p>
+              <p class="calc-hero-sub" id="oc-sub"></p>
+            </div>
+            <div class="calc-metrics">
+              <div class="calc-metric">
+                <span class="calc-metric-label">Net annual OAS kept</span>
+                <strong class="calc-metric-val" id="oc-kept">$6,230/yr</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">CPP monthly (60 / 65 / 70)</span>
+                <strong class="calc-metric-val" id="oc-cpp-mo">$704 / $1,100 / $1,562</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">Best CPP age to age <span id="oc-l-out">86</span></span>
+                <strong class="calc-metric-val" id="oc-cpp-win">Age 70 (+$39k vs 60)</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">65 vs 70 break-even age</span>
+                <strong class="calc-metric-val">Age 82</strong>
+              </div>
+            </div>
+            <p class="calc-embed-credit">Powered by <a href="https://savingoptimizer.com/tools/oas-clawback-cpp-deferral-calculator.html" target="_blank" rel="noopener">Saving Optimizer — Free Canadian Calculators</a></p>
+          </div>
+        </div>
+      </section>
+
+      <details class="calc-embed-box">
+        <summary>Embed this calculator on your blog or website (free)</summary>
+        <p>Copy and paste this snippet to embed the interactive calculator on any page. Keep the credit link to Saving Optimizer.</p>
+        <textarea class="calc-embed-code" readonly rows="4" aria-label="Calculator embed code">&lt;iframe src="https://savingoptimizer.com/tools/oas-clawback-cpp-deferral-calculator.html?embed=1" title="OAS Clawback (2026) & CPP Deferral Break-Even Calculator" width="100%" height="800" style="border:1px solid #e5e7eb;border-radius:12px;max-width:860px;" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;p&gt;Calculator by &lt;a href="https://savingoptimizer.com/tools/oas-clawback-cpp-deferral-calculator.html"&gt;Saving Optimizer&lt;/a&gt;.&lt;/p&gt;</textarea>
+        <p style="margin-top:0.6rem;"><button type="button" class="btn btn-ghost calc-embed-copy">Copy embed code</button> <span class="calc-share-msg calc-embed-msg" role="status" aria-live="polite"></span></p>
+      </details>
+
+      <div class="prose">
+        <h2>How Canadians legally reduce OAS clawback &amp; maximize CPP</h2>
+        <ul>
+          <li><strong>Pension income splitting (up to 50%):</strong> Once you're 65+, up to 50% of eligible RRIF, annuity, or DB pension income can be shifted to a lower-income spouse on Form T1032 — often wiping out 100% of a $2,000–$4,000 OAS clawback!</li>
+          <li><strong>TFSA withdrawals never trigger clawback:</strong> Drawing extra spending from a TFSA (instead of taking larger RRIF withdrawals) keeps Line 23400 below $95,323.</li>
+          <li><strong>CPP deferral math:</strong> Starting CPP at 60 cuts payments permanently by <strong>36%</strong> (0.6%/month). Waiting from 65 to 70 boosts payments permanently by <strong>42%</strong> (0.7%/month) — inflation-indexed for life. Cumulative payouts for age 65 pass age 60 around <strong>age 74</strong>, and age 70 passes age 65 around <strong>age 82</strong>.</li>
+        </ul>
+      </div>
+
+      <section class="article-faq" aria-labelledby="faq-heading">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>What is the 2026 OAS clawback threshold?</h3>
+            <p>For the 2026 income year (affecting July 2027–June 2028 OAS payments), OAS recovery tax starts at $95,323 net world income (15 cents clawed back per dollar above $95,323), reaching full clawback around $153,500 (age 65–74) or ~$159,300 (age 75+).</p>
+          </div>
+          <div class="faq-item">
+            <h3>Do Canadian eligible dividends trigger more OAS clawback?</h3>
+            <p>Yes! Watch the 38% dividend gross-up trap: $10,000 of Canadian eligible dividends in a non-registered account adds $13,800 to Line 23400 — triggering $2,070 of OAS clawback if you are over $95,323.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Can I also defer OAS to age 70?</h3>
+            <p>Yes — delaying OAS past 65 increases it by 0.6% per month (up to +36% at age 70), which also raises the income level at which your OAS is fully clawed back.</p>
+          </div>
+        </div>
+      </section>
+
+      <p class="author-box"><strong>About the author:</strong> <a href="../about/andrew.html">Andrew</a> is a personal finance expert, DIY investor and life optimizer based in Toronto, Canada.</p>
+
+      <section class="related-guides" aria-labelledby="related-heading">
+        <h2 id="related-heading">Keep going</h2>
+        <ul class="related-list">
+          <li><a href="../guides/articles/oas-clawback-canada-thresholds-reduce.html">OAS Clawback Thresholds & Reduction Guide<span>Full 2025/2026 CRA numbers and withdrawal ordering playbook.</span></a></li>
+          <li><a href="rrsp-vs-tfsa-calculator.html">RRSP vs. TFSA Tax-Bracket Optimizer<span>Balance taxable RRIF income with clawback-free TFSA room.</span></a></li>
+          <li><a href="tfsa-room-calculator.html">2027 TFSA Contribution Room Calculator<span>Shelter retirement investment growth from OAS clawback forever.</span></a></li>
+        </ul>
+      </section>
+
+      <div class="disclosure">
+        <p><strong>Disclosure:</strong> Education only, not tax, financial, or legal advice. Uses 2026 OAS recovery threshold ($95,323), approximate 2026 annual OAS maximums ($8,732 age 65–74 / $9,605 age 75+), and statutory CPP -0.6%/+0.7% monthly adjustment factors (real dollars).</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid footer-grid-simple">
+      <div class="footer-brand">
+        <a class="footer-wordmark" href="../index.html">
+          <picture><source srcset="../assets/logo-moose-64.webp" type="image/webp"><img src="../assets/logo-moose-64.png" width="32" height="32" alt="" style="display:block;"></picture>
+          Saving Optimizer
+        </a>
+        <p>Practical guides for Canadians who want to keep more of what they earn — without the jargon.</p>
+      </div>
+      <div class="footer-col">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="../guides/index.html">All guides &amp; categories</a></li>
+          <li><a href="../tools/">Free calculators &amp; data tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-footer>Savings toolkits (CA$15 each)</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+          <li><a href="https://www.youtube.com/@SavingOptimizer">YouTube</a></li>
+          <li><a href="../how-we-create-content.html">How we create content</a></li>
+          <li><a href="../privacy.html">Privacy policy</a></li>
+          <li><a href="../terms.html">Terms of use</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Free tools &amp; hubs</h2>
+        <ul>
+          <li><a href="../tools/">All Free Calculators &amp; Tools</a></li>
+          <li><a href="tfsa-room-calculator.html">2027 TFSA Room Calculator</a></li>
+          <li><a href="ontario-hydro-plan-calculator.html">Ontario Hydro Plan Picker</a></li>
+          <li><a href="ccb-rrsp-calculator.html">CCB + RRSP Boost Calculator</a></li>
+          <li><a href="costco-membership-calculator.html">Costco Membership Calculator</a></li>
+          <li><a href="resp-cesg-calculator.html">RESP CESG Catch-Up Calculator</a></li>
+          <li><a href="cdcp-copay-calculator.html">CDCP Dental Co-Pay Calculator</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© 2026 Saving Optimizer. Written for Canadian households.</p>
+      <p class="footer-disclaimer">Education only. Not financial, tax, legal, or insurance advice. <a href="../how-we-create-content.html">How we create content</a>.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js?v=6" defer></script>
+  <script>
+(function () {
+    var elInc = document.getElementById("oc-inc"), elAge = document.getElementById("oc-age");
+    var elSplit = document.getElementById("oc-split"), elCpp = document.getElementById("oc-cpp65");
+    var elLife = document.getElementById("oc-life"), elLifeLbl = document.getElementById("oc-life-lbl");
+    var heroBox = document.getElementById("oc-hero"), outClaw = document.getElementById("oc-claw"), outSub = document.getElementById("oc-sub");
+    var outKept = document.getElementById("oc-kept"), outCppMo = document.getElementById("oc-cpp-mo"), outCppWin = document.getElementById("oc-cpp-win"), outL = document.getElementById("oc-l-out");
+    var copyBtn = document.getElementById("oc-copy"), resetBtn = document.getElementById("oc-reset"), msgEl = document.getElementById("oc-msg");
+
+    function cad0(n) { return "$" + Math.round(n).toLocaleString("en-CA"); }
+
+    function calc() {
+      var inc = Math.max(0, parseFloat(elInc.value) || 0);
+      var maxOas = elAge.value === "75" ? 9605 : 8732;
+      var split = Math.max(0, parseFloat(elSplit.value) || 0);
+      var cpp65 = Math.max(100, parseFloat(elCpp.value) || 1100);
+      var life = Math.max(70, Math.min(100, parseInt(elLife.value, 10) || 86));
+      elLifeLbl.textContent = "Age " + life;
+      outL.textContent = life;
+
+      var adjInc = Math.max(0, inc - split);
+      var rawClaw = Math.max(0, (inc - 95323) * 0.15);
+      var claw = Math.min(maxOas, Math.max(0, (adjInc - 95323) * 0.15));
+      var savedBySplit = Math.min(maxOas, rawClaw) - claw;
+      var kept = Math.max(0, maxOas - claw);
+
+      outClaw.textContent = cad0(claw) + "/yr";
+      outKept.textContent = cad0(kept) + "/yr";
+      heroBox.classList.toggle("is-warn", claw > 0);
+
+      if (claw <= 0) {
+        outSub.textContent = "Zero OAS clawback! Your adjusted income (" + cad0(adjInc) + ") sits " + cad0(95323 - adjInc) + " below the 2026 $95,323 threshold" + (savedBySplit > 0 ? " (pension splitting saved " + cad0(savedBySplit) + "/yr!)." : ".");
+      } else {
+        outSub.textContent = "At " + cad0(adjInc) + " net income, CRA claws back " + cad0(claw) + "/yr (" + cad0(claw / 12) + "/mo)" + (savedBySplit > 0 ? " — pension splitting saved you " + cad0(savedBySplit) + "/yr." : ". Splitting RRIF income or drawing TFSA cash can reduce this.");
+      }
+
+      var c60 = cpp65 * 0.64, c70 = cpp65 * 1.42;
+      outCppMo.textContent = cad0(c60) + " / " + cad0(cpp65) + " / " + cad0(c70);
+      var tot60 = c60 * 12 * Math.max(0, life - 60);
+      var tot65 = cpp65 * 12 * Math.max(0, life - 65);
+      var tot70 = c70 * 12 * Math.max(0, life - 70);
+      if (tot70 >= tot65 && tot70 >= tot60) {
+        outCppWin.textContent = "Age 70 (+" + cad0(tot70 - tot60) + " vs 60)";
+      } else if (tot65 >= tot60) {
+        outCppWin.textContent = "Age 65 (+" + cad0(tot65 - tot60) + " vs 60)";
+      } else {
+        outCppWin.textContent = "Age 60 (+" + cad0(tot60 - tot65) + " vs 65)";
+      }
+    }
+
+    var PRESETS = {
+      claw:     { inc: 112000, age: "65", split: 0, cpp: 1100, life: 86 },
+      safe:     { inc: 75000,  age: "65", split: 0, cpp: 950,  life: 86 },
+      senior75: { inc: 125000, age: "75", split: 15000, cpp: 1200, life: 88 }
+    };
+    document.querySelectorAll("[data-preset]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var p = PRESETS[btn.getAttribute("data-preset")];
+        if (!p) return;
+        elInc.value = p.inc; elAge.value = p.age; elSplit.value = p.split; elCpp.value = p.cpp; elLife.value = p.life;
+        document.querySelectorAll("[data-preset]").forEach(function (b) { b.classList.toggle("is-active", b === btn); });
+        calc();
+      });
+    });
+    [elInc, elAge, elSplit, elCpp, elLife].forEach(function (el) { el.addEventListener("input", calc); el.addEventListener("change", calc); });
+    resetBtn.addEventListener("click", function () {
+      var p = PRESETS.claw;
+      elInc.value = p.inc; elAge.value = p.age; elSplit.value = p.split; elCpp.value = p.cpp; elLife.value = p.life; msgEl.textContent = ""; calc();
+    });
+    copyBtn.addEventListener("click", function () {
+      var qp = new URLSearchParams({ i: elInc.value, a: elAge.value, s: elSplit.value, c: elCpp.value, l: elLife.value });
+      var url = window.location.origin + window.location.pathname + "?" + qp.toString();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () { msgEl.textContent = "Link copied."; }).catch(function () { msgEl.textContent = url; });
+      } else { msgEl.textContent = url; }
+    });
+    var q = new URLSearchParams(window.location.search);
+    if (q.has("i")) elInc.value = q.get("i"); if (q.has("a")) elAge.value = q.get("a");
+    if (q.has("s")) elSplit.value = q.get("s"); if (q.has("c")) elCpp.value = q.get("c"); if (q.has("l")) elLife.value = q.get("l");
+    calc();
+  })();
+  </script>
+</body>
+</html>

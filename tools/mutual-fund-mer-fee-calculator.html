@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-B1DYC7P4D4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-B1DYC7P4D4');
+  </script>
+  <meta name="google-adsense-account" content="ca-pub-7909541570116920">
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Canadian Mutual Fund MER Fee Calculator (2.1% Fund vs 0.20% ETF)</title>
+  <meta name="description" content="Calculate how much a 2.1% Canadian bank mutual fund MER costs you over 10–30 years vs. a 0.20% all-in-one ETF (XEQT/VEQT/VGRO) in lost compounding.">
+  <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css?v=10">
+  <link rel="canonical" href="https://savingoptimizer.com/tools/mutual-fund-mer-fee-calculator.html">
+  <meta name="author" content="Andrew">
+  <meta name="theme-color" content="#0F7A4B">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Saving Optimizer">
+  <meta property="og:title" content="Canadian Mutual Fund MER Fee Calculator (2.1% Fund vs 0.20% ETF) — Saving Optimizer">
+  <meta property="og:description" content="Calculate how much a 2.1% Canadian bank mutual fund MER costs you over 10–30 years vs. a 0.20% all-in-one ETF (XEQT/VEQT/VGRO) in lost compounding.">
+  <meta property="og:url" content="https://savingoptimizer.com/tools/mutual-fund-mer-fee-calculator.html">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:image" content="https://savingoptimizer.com/assets/og-default.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Canadian Mutual Fund MER Fee Calculator (2.1% Fund vs 0.20% ETF) — Saving Optimizer">
+  <meta name="twitter:description" content="Calculate how much a 2.1% Canadian bank mutual fund MER costs you over 10–30 years vs. a 0.20% all-in-one ETF (XEQT/VEQT/VGRO) in lost compounding.">
+  <meta name="twitter:image" content="https://savingoptimizer.com/assets/og-default.jpg">
+  <link rel="alternate" type="text/plain" title="LLMs" href="/llms.txt">
+  <meta name="article:section" content="Personal Finance">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Canadian Mutual Fund MER Fee Killer Calculator",
+  "url": "https://savingoptimizer.com/tools/mutual-fund-mer-fee-calculator.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en-CA",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CAD"
+  },
+  "description": "Calculate how much a 2.1% Canadian bank mutual fund MER costs you over 10–30 years vs. a 0.20% all-in-one ETF (XEQT/VEQT/VGRO) in lost compounding.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://savingoptimizer.com/about/andrew.html#andrew",
+    "name": "Andrew",
+    "url": "https://savingoptimizer.com/about/andrew.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://savingoptimizer.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Free Tools",
+      "item": "https://savingoptimizer.com/tools/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Mutual Fund MER Fee Calculator",
+      "item": "https://savingoptimizer.com/tools/mutual-fund-mer-fee-calculator.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I find the exact MER on my Canadian bank mutual fund?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Search your fund code (e.g., TDB900, RBF460) + 'Fund Facts' PDF — Canadian securities law requires every mutual fund to print its exact Management Expense Ratio (MER) prominently on page 3."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the MER on popular Canadian all-in-one ETFs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Vanguard's VEQT/VGRO/VBAL charge ~0.24% MER, iShares' XEQT/XGRO/XBAL charge ~0.20% MER, and BMO's ZEQT/ZGRO/ZBAL charge ~0.20% MER — all globally diversified in one ticker."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does transferring my RRSP from a Big Bank to a discount broker count as a withdrawal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Never withdraw the cash yourself! Always open the matching RRSP/TFSA at the receiving broker and initiate a direct institutional transfer so there is zero tax withholding and zero lost contribution room."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="../index.html">
+        <picture><source srcset="../assets/logo-header.webp" type="image/webp"><img src="../assets/logo-header.png" width="247" height="56" alt="Saving Optimizer"></picture>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="../guides/index.html">Guides</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-nav>Toolkits (CA$15)</a></li>
+          <li class="nav-item has-mega">
+            <button type="button" class="nav-mega-toggle" aria-expanded="false" aria-controls="nav-categories">Categories</button>
+          </li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="nav-mega" id="nav-categories" hidden>
+      <div class="wrap nav-mega-inner">
+        <div class="nav-mega-top">
+          <span class="nav-mega-label">Browse by category</span>
+          <a class="nav-mega-all" href="../guides/index.html">View all guides</a>
+        </div>
+        <ul class="nav-mega-list">
+          <li><a href="../guides/food-groceries.html">Food &amp; Groceries</a></li>
+          <li><a href="../guides/transportation.html">Transportation</a></li>
+          <li><a href="../guides/housing.html">Housing</a></li>
+          <li><a href="../guides/utilities.html">Utilities</a></li>
+          <li><a href="../guides/kids.html">Kids</a></li>
+          <li><a href="../guides/clothing.html">Clothing</a></li>
+          <li><a href="../guides/personal-care.html">Personal Care</a></li>
+          <li><a href="../guides/travel.html">Travel</a></li>
+          <li><a href="../guides/personal-finance.html">Personal Finance</a></li>
+          <li><a href="../guides/insurance.html">Insurance</a></li>
+          <li><a href="../guides/healthcare.html">Healthcare</a></li>
+          <li><a href="../guides/household-items.html">Household Items and Supplies</a></li>
+          <li><a href="../guides/pets.html">Pets</a></li>
+          <li><a href="../guides/subscriptions.html">Subscriptions</a></li>
+          <li><a href="../guides/entertainment.html">Entertainment</a></li>
+          <li><a href="../guides/students.html">Students</a></li>
+          <li><a href="../guides/weddings.html">Weddings</a></li>
+          <li><a href="../guides/events.html">Events</a></li>
+          <li><a href="../guides/education.html">Education</a></li>
+          <li><a href="../guides/technology.html">Technology</a></li>
+          <li><a href="../guides/internet.html">Internet</a></li>
+          <li><a href="../guides/sports.html">Sports</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="article-wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li aria-current="page">Mutual Fund MER Fee Calculator</li>
+        </ol>
+      </nav>
+      <p class="kicker">Investing · Canadian Fee Drag</p>
+      <h1>Canadian Mutual Fund MER Fee Killer (2.1% Bank Fund vs. 0.20% ETF)</h1>
+      <p class="article-meta">Compounds both direct annual MER fees and lost investment growth over 5–40 years · Runs locally in your browser · By <a href="../about/andrew.html" rel="author">Andrew</a> · Updated <time datetime="2026-12-09">9 Dec 2026</time></p>
+
+      <div class="prose">
+        <p>Canada has some of the highest retail mutual fund fees in the developed world (typically <strong>1.8%–2.3% MER</strong> at Big 6 bank branches). See the true lifetime dollar cost of staying in a 2.1% bank mutual fund versus switching to a diversified <strong>0.20% Canadian all-in-one ETF</strong>.</p>
+      </div>
+
+      <section class="calc-shell" aria-label="Canadian Mutual Fund MER Fee Calculator">
+        <div class="calc-presets">
+          <span>Portfolio presets:</span>
+          <button type="button" class="calc-preset-btn is-active" data-preset="mid">Mid-career ($75k + $750/mo, 25 yrs)</button>
+          <button type="button" class="calc-preset-btn" data-preset="starter">Starting out ($15k + $500/mo, 30 yrs)</button>
+          <button type="button" class="calc-preset-btn" data-preset="near">Pre-retiree ($350k + $1,000/mo, 15 yrs)</button>
+        </div>
+        <div class="calc-grid">
+          <form class="calc-inputs" id="mer-form" onsubmit="return false;">
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="mer-init">Current portfolio balance ($)</label>
+                <input id="mer-init" type="number" min="0" max="5000000" step="5000" value="75000">
+              </div>
+              <div class="calc-field">
+                <label for="mer-mo">Monthly contribution ($)</label>
+                <input id="mer-mo" type="number" min="0" max="20000" step="50" value="750">
+              </div>
+            </div>
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="mer-bank">Current fund / advisor MER (%)</label>
+                <input id="mer-bank" type="number" min="0.2" max="3.5" step="0.05" value="2.10">
+              </div>
+              <div class="calc-field">
+                <label for="mer-etf">Low-cost ETF MER (%)</label>
+                <input id="mer-etf" type="number" min="0.03" max="1.0" step="0.02" value="0.20">
+              </div>
+            </div>
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="mer-ret">Gross market return before fees (%/yr)</label>
+                <input id="mer-ret" type="number" min="2" max="12" step="0.5" value="7.5">
+              </div>
+              <div class="calc-field">
+                <label for="mer-yrs">Time horizon: <strong id="mer-yrs-lbl">25 yrs</strong></label>
+                <input id="mer-yrs" type="range" min="5" max="40" step="1" value="25">
+              </div>
+            </div>
+            <div class="calc-share-row">
+              <button type="button" class="btn btn-primary" id="mer-copy">Copy shareable link</button>
+              <button type="button" class="btn btn-ghost" id="mer-reset">Reset</button>
+              <span class="calc-share-msg" id="mer-msg" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+          <div class="calc-results" aria-live="polite">
+            <div class="calc-hero-box is-warn" id="mer-hero">
+              <p class="calc-hero-label">Extra wealth kept by switching to a low-cost ETF</p>
+              <p class="calc-hero-val" id="mer-lost">$256,400</p>
+              <p class="calc-hero-sub" id="mer-sub"></p>
+            </div>
+            <div class="calc-metrics">
+              <div class="calc-metric">
+                <span class="calc-metric-label">Ending value (low-cost ETF)</span>
+                <strong class="calc-metric-val" id="mer-v-etf">$1,093,500</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">Ending value (high-MER fund)</span>
+                <strong class="calc-metric-val" id="mer-v-bank">$837,100</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">Share of portfolio lost to extra MER</span>
+                <strong class="calc-metric-val" id="mer-pct">23.4%</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">Year-1 fee difference</span>
+                <strong class="calc-metric-val" id="mer-yr1">$1,510/yr</strong>
+              </div>
+            </div>
+            <div class="calc-bars" style="margin-top:0.85rem;">
+              <div class="calc-bar-row">
+                <div class="calc-bar-head"><span>Low-cost ETF ending portfolio</span><span id="mer-b1">$0</span></div>
+                <div class="calc-bar-track"><div class="calc-bar-fill is-best" id="mer-bar1" style="width:100%;"></div></div>
+              </div>
+              <div class="calc-bar-row">
+                <div class="calc-bar-head"><span>High-MER mutual fund ending portfolio</span><span id="mer-b2">$0</span></div>
+                <div class="calc-bar-track"><div class="calc-bar-fill" id="mer-bar2" style="width:76%;"></div></div>
+              </div>
+            </div>
+            <p class="calc-embed-credit">Powered by <a href="https://savingoptimizer.com/tools/mutual-fund-mer-fee-calculator.html" target="_blank" rel="noopener">Saving Optimizer — Free Canadian Calculators</a></p>
+          </div>
+        </div>
+      </section>
+
+      <details class="calc-embed-box">
+        <summary>Embed this calculator on your blog or website (free)</summary>
+        <p>Copy and paste this snippet to embed the interactive calculator on any page. Keep the credit link to Saving Optimizer.</p>
+        <textarea class="calc-embed-code" readonly rows="4" aria-label="Calculator embed code">&lt;iframe src="https://savingoptimizer.com/tools/mutual-fund-mer-fee-calculator.html?embed=1" title="Canadian Mutual Fund MER Fee Killer Calculator" width="100%" height="780" style="border:1px solid #e5e7eb;border-radius:12px;max-width:860px;" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;p&gt;Calculator by &lt;a href="https://savingoptimizer.com/tools/mutual-fund-mer-fee-calculator.html"&gt;Saving Optimizer&lt;/a&gt;.&lt;/p&gt;</textarea>
+        <p style="margin-top:0.6rem;"><button type="button" class="btn btn-ghost calc-embed-copy">Copy embed code</button> <span class="calc-share-msg calc-embed-msg" role="status" aria-live="polite"></span></p>
+      </details>
+
+      <div class="prose">
+        <h2>Why a 1.9% fee gap wipes out ~25%–35% of your final nest egg</h2>
+        <ul>
+          <li><strong>Fees compound against you every single year:</strong> You don't just lose the 2.1% MER deducted this year — you lose all the future investment growth that money would have earned over the next 20–30 years.</li>
+          <li><strong>Zero-tax switching inside TFSA / RRSP / FHSA:</strong> Transferring a mutual fund RRSP or TFSA to a Canadian discount brokerage (like Wealthsimple, Questrade, or National Bank Direct Brokerage) via a direct institutional transfer triggers <strong>$0 tax</strong> — and most brokerages reimburse the bank's $150 transfer-out fee on balances over $15k–$25k!</li>
+          <li><strong>Watch out for non-registered accounts:</strong> Selling mutual funds with large unrealized gains in a taxable account triggers capital gains tax — check your ACB first before selling.</li>
+        </ul>
+      </div>
+
+      <section class="article-faq" aria-labelledby="faq-heading">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>How do I find the exact MER on my Canadian bank mutual fund?</h3>
+            <p>Search your fund code (e.g., TDB900, RBF460) + 'Fund Facts' PDF — Canadian securities law requires every mutual fund to print its exact Management Expense Ratio (MER) prominently on page 3.</p>
+          </div>
+          <div class="faq-item">
+            <h3>What is the MER on popular Canadian all-in-one ETFs?</h3>
+            <p>Vanguard's VEQT/VGRO/VBAL charge ~0.24% MER, iShares' XEQT/XGRO/XBAL charge ~0.20% MER, and BMO's ZEQT/ZGRO/ZBAL charge ~0.20% MER — all globally diversified in one ticker.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Does transferring my RRSP from a Big Bank to a discount broker count as a withdrawal?</h3>
+            <p>Never withdraw the cash yourself! Always open the matching RRSP/TFSA at the receiving broker and initiate a direct institutional transfer so there is zero tax withholding and zero lost contribution room.</p>
+          </div>
+        </div>
+      </section>
+
+      <p class="author-box"><strong>About the author:</strong> <a href="../about/andrew.html">Andrew</a> is a personal finance expert, DIY investor and life optimizer based in Toronto, Canada.</p>
+
+      <section class="related-guides" aria-labelledby="related-heading">
+        <h2 id="related-heading">Keep going</h2>
+        <ul class="related-list">
+          <li><a href="tfsa-room-calculator.html">2027 TFSA Contribution Room Calculator<span>Track your $7,500 new 2027 room and lifetime TFSA limit.</span></a></li>
+          <li><a href="norberts-gambit-fx-calculator.html">Norbert's Gambit FX Fee Calculator<span>Cut hidden 1.5%–2.5% currency conversion fees too.</span></a></li>
+          <li><a href="rrsp-vs-tfsa-calculator.html">RRSP vs. TFSA Tax-Bracket Optimizer<span>Put your low-cost ETFs into the highest-return tax shelter first.</span></a></li>
+        </ul>
+      </section>
+
+      <div class="disclosure">
+        <p><strong>Disclosure:</strong> Education only, not tax, financial, or legal advice. Compounds monthly assuming constant gross annual return minus each product's annual MER; ignores taxes and trading commissions.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid footer-grid-simple">
+      <div class="footer-brand">
+        <a class="footer-wordmark" href="../index.html">
+          <picture><source srcset="../assets/logo-moose-64.webp" type="image/webp"><img src="../assets/logo-moose-64.png" width="32" height="32" alt="" style="display:block;"></picture>
+          Saving Optimizer
+        </a>
+        <p>Practical guides for Canadians who want to keep more of what they earn — without the jargon.</p>
+      </div>
+      <div class="footer-col">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="../guides/index.html">All guides &amp; categories</a></li>
+          <li><a href="../tools/">Free calculators &amp; data tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-footer>Savings toolkits (CA$15 each)</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+          <li><a href="https://www.youtube.com/@SavingOptimizer">YouTube</a></li>
+          <li><a href="../how-we-create-content.html">How we create content</a></li>
+          <li><a href="../privacy.html">Privacy policy</a></li>
+          <li><a href="../terms.html">Terms of use</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Free tools &amp; hubs</h2>
+        <ul>
+          <li><a href="../tools/">All Free Calculators &amp; Tools</a></li>
+          <li><a href="tfsa-room-calculator.html">2027 TFSA Room Calculator</a></li>
+          <li><a href="ontario-hydro-plan-calculator.html">Ontario Hydro Plan Picker</a></li>
+          <li><a href="ccb-rrsp-calculator.html">CCB + RRSP Boost Calculator</a></li>
+          <li><a href="costco-membership-calculator.html">Costco Membership Calculator</a></li>
+          <li><a href="resp-cesg-calculator.html">RESP CESG Catch-Up Calculator</a></li>
+          <li><a href="cdcp-copay-calculator.html">CDCP Dental Co-Pay Calculator</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© 2026 Saving Optimizer. Written for Canadian households.</p>
+      <p class="footer-disclaimer">Education only. Not financial, tax, legal, or insurance advice. <a href="../how-we-create-content.html">How we create content</a>.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js?v=6" defer></script>
+  <script>
+(function () {
+    var elInit = document.getElementById("mer-init"), elMo = document.getElementById("mer-mo");
+    var elBank = document.getElementById("mer-bank"), elEtf = document.getElementById("mer-etf");
+    var elRet = document.getElementById("mer-ret"), elYrs = document.getElementById("mer-yrs"), elYrsLbl = document.getElementById("mer-yrs-lbl");
+    var outLost = document.getElementById("mer-lost"), outSub = document.getElementById("mer-sub");
+    var outEtf = document.getElementById("mer-v-etf"), outBank = document.getElementById("mer-v-bank");
+    var outPct = document.getElementById("mer-pct"), outYr1 = document.getElementById("mer-yr1");
+    var b1 = document.getElementById("mer-b1"), b2 = document.getElementById("mer-b2");
+    var bar1 = document.getElementById("mer-bar1"), bar2 = document.getElementById("mer-bar2");
+    var copyBtn = document.getElementById("mer-copy"), resetBtn = document.getElementById("mer-reset"), msgEl = document.getElementById("mer-msg");
+
+    function cad0(n) { return "$" + Math.round(n).toLocaleString("en-CA"); }
+    function fv(init, mo, netAnnual, yrs) {
+      var rm = Math.pow(1 + netAnnual, 1 / 12) - 1;
+      var v = init;
+      for (var m = 0; m < yrs * 12; m++) v = v * (1 + rm) + mo;
+      return v;
+    }
+
+    function calc() {
+      var init = Math.max(0, parseFloat(elInit.value) || 0);
+      var mo = Math.max(0, parseFloat(elMo.value) || 0);
+      var mBank = Math.max(0, parseFloat(elBank.value) || 2.1) / 100;
+      var mEtf = Math.max(0, parseFloat(elEtf.value) || 0.2) / 100;
+      var gross = Math.max(0.005, (parseFloat(elRet.value) || 7.5) / 100);
+      var yrs = Math.max(5, Math.min(40, parseInt(elYrs.value, 10) || 25));
+      elYrsLbl.textContent = yrs + " yrs";
+
+      var vEtf = fv(init, mo, Math.max(0, gross - mEtf), yrs);
+      var vBank = fv(init, mo, Math.max(0, gross - mBank), yrs);
+      var lost = Math.max(0, vEtf - vBank);
+      var pct = vEtf > 0 ? (lost / vEtf) * 100 : 0;
+      var yr1Diff = (init + mo * 6) * Math.max(0, mBank - mEtf);
+
+      outLost.textContent = cad0(lost);
+      outEtf.textContent = cad0(vEtf);
+      outBank.textContent = cad0(vBank);
+      outPct.textContent = pct.toFixed(1) + "%";
+      outYr1.textContent = cad0(yr1Diff) + "/yr";
+      outSub.textContent = "A " + ((mBank - mEtf) * 100).toFixed(2) + "% MER gap reduces your " + yrs + "-year portfolio by " + cad0(lost) + " (" + pct.toFixed(1) + "% of your ending wealth).";
+
+      var mx = Math.max(1, vEtf, vBank);
+      b1.textContent = cad0(vEtf); b2.textContent = cad0(vBank);
+      bar1.style.width = Math.max(6, (vEtf / mx) * 100).toFixed(1) + "%";
+      bar2.style.width = Math.max(6, (vBank / mx) * 100).toFixed(1) + "%";
+    }
+
+    var PRESETS = {
+      mid:     { init: 75000,  mo: 750,  bank: 2.10, etf: 0.20, ret: 7.5, yrs: 25 },
+      starter: { init: 15000,  mo: 500,  bank: 2.15, etf: 0.20, ret: 7.5, yrs: 30 },
+      near:    { init: 350000, mo: 1000, bank: 1.95, etf: 0.20, ret: 6.5, yrs: 15 }
+    };
+    document.querySelectorAll("[data-preset]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var p = PRESETS[btn.getAttribute("data-preset")];
+        if (!p) return;
+        elInit.value = p.init; elMo.value = p.mo; elBank.value = p.bank;
+        elEtf.value = p.etf; elRet.value = p.ret; elYrs.value = p.yrs;
+        document.querySelectorAll("[data-preset]").forEach(function (b) { b.classList.toggle("is-active", b === btn); });
+        calc();
+      });
+    });
+    [elInit, elMo, elBank, elEtf, elRet, elYrs].forEach(function (el) { el.addEventListener("input", calc); });
+    resetBtn.addEventListener("click", function () {
+      var p = PRESETS.mid;
+      elInit.value = p.init; elMo.value = p.mo; elBank.value = p.bank;
+      elEtf.value = p.etf; elRet.value = p.ret; elYrs.value = p.yrs; msgEl.textContent = ""; calc();
+    });
+    copyBtn.addEventListener("click", function () {
+      var qp = new URLSearchParams({ i: elInit.value, m: elMo.value, b: elBank.value, e: elEtf.value, r: elRet.value, y: elYrs.value });
+      var url = window.location.origin + window.location.pathname + "?" + qp.toString();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () { msgEl.textContent = "Link copied."; }).catch(function () { msgEl.textContent = url; });
+      } else { msgEl.textContent = url; }
+    });
+    var q = new URLSearchParams(window.location.search);
+    if (q.has("i")) elInit.value = q.get("i"); if (q.has("m")) elMo.value = q.get("m");
+    if (q.has("b")) elBank.value = q.get("b"); if (q.has("e")) elEtf.value = q.get("e");
+    if (q.has("r")) elRet.value = q.get("r"); if (q.has("y")) elYrs.value = q.get("y");
+    calc();
+  })();
+  </script>
+</body>
+</html>

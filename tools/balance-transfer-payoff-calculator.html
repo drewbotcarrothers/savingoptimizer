@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-B1DYC7P4D4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-B1DYC7P4D4');
+  </script>
+  <meta name="google-adsense-account" content="ca-pub-7909541570116920">
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>0% Balance Transfer & Credit Card Payoff Calculator (Canada)</title>
+  <meta name="description" content="Calculate how much a Canadian 0%–0.99% balance transfer saves vs. 20.99% credit card APR after the 1%–3% transfer fee — plus your exact payoff schedule.">
+  <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css?v=10">
+  <link rel="canonical" href="https://savingoptimizer.com/tools/balance-transfer-payoff-calculator.html">
+  <meta name="author" content="Andrew">
+  <meta name="theme-color" content="#0F7A4B">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Saving Optimizer">
+  <meta property="og:title" content="0% Balance Transfer & Credit Card Payoff Calculator (Canada) — Saving Optimizer">
+  <meta property="og:description" content="Calculate how much a Canadian 0%–0.99% balance transfer saves vs. 20.99% credit card APR after the 1%–3% transfer fee — plus your exact payoff schedule.">
+  <meta property="og:url" content="https://savingoptimizer.com/tools/balance-transfer-payoff-calculator.html">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:image" content="https://savingoptimizer.com/assets/og-default.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="0% Balance Transfer & Credit Card Payoff Calculator (Canada) — Saving Optimizer">
+  <meta name="twitter:description" content="Calculate how much a Canadian 0%–0.99% balance transfer saves vs. 20.99% credit card APR after the 1%–3% transfer fee — plus your exact payoff schedule.">
+  <meta name="twitter:image" content="https://savingoptimizer.com/assets/og-default.jpg">
+  <link rel="alternate" type="text/plain" title="LLMs" href="/llms.txt">
+  <meta name="article:section" content="Personal Finance">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "0% Balance Transfer & Credit Card Payoff Calculator (Canada)",
+  "url": "https://savingoptimizer.com/tools/balance-transfer-payoff-calculator.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en-CA",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CAD"
+  },
+  "description": "Calculate how much a Canadian 0%–0.99% balance transfer saves vs. 20.99% credit card APR after the 1%–3% transfer fee — plus your exact payoff schedule.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://savingoptimizer.com/about/andrew.html#andrew",
+    "name": "Andrew",
+    "url": "https://savingoptimizer.com/about/andrew.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://savingoptimizer.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Free Tools",
+      "item": "https://savingoptimizer.com/tools/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Balance Transfer Payoff Calculator",
+      "item": "https://savingoptimizer.com/tools/balance-transfer-payoff-calculator.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How fast does a 3% balance transfer fee pay for itself?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Compared to a 20.99% Canadian credit card (~1.75% interest per month), a 3% one-time transfer fee breaks even in under 2 months."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens to any remaining balance when the 12-month promo ends?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Any unpaid balance reverts to the card's regular balance-transfer APR (typically 12.99% on low-rate cards like MBNA True Line or 22.99% on standard cards). Our calculator models a 12.99% revert rate on leftover balances automatically."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I transfer a balance between two cards from the same Canadian bank?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usually no — TD won't let you transfer a TD card onto an MBNA promo, and CIBC/RBC/Scotiabank restrict internal transfers. Pick a promo from a different issuer."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="../index.html">
+        <picture><source srcset="../assets/logo-header.webp" type="image/webp"><img src="../assets/logo-header.png" width="247" height="56" alt="Saving Optimizer"></picture>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="../guides/index.html">Guides</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-nav>Toolkits (CA$15)</a></li>
+          <li class="nav-item has-mega">
+            <button type="button" class="nav-mega-toggle" aria-expanded="false" aria-controls="nav-categories">Categories</button>
+          </li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="nav-mega" id="nav-categories" hidden>
+      <div class="wrap nav-mega-inner">
+        <div class="nav-mega-top">
+          <span class="nav-mega-label">Browse by category</span>
+          <a class="nav-mega-all" href="../guides/index.html">View all guides</a>
+        </div>
+        <ul class="nav-mega-list">
+          <li><a href="../guides/food-groceries.html">Food &amp; Groceries</a></li>
+          <li><a href="../guides/transportation.html">Transportation</a></li>
+          <li><a href="../guides/housing.html">Housing</a></li>
+          <li><a href="../guides/utilities.html">Utilities</a></li>
+          <li><a href="../guides/kids.html">Kids</a></li>
+          <li><a href="../guides/clothing.html">Clothing</a></li>
+          <li><a href="../guides/personal-care.html">Personal Care</a></li>
+          <li><a href="../guides/travel.html">Travel</a></li>
+          <li><a href="../guides/personal-finance.html">Personal Finance</a></li>
+          <li><a href="../guides/insurance.html">Insurance</a></li>
+          <li><a href="../guides/healthcare.html">Healthcare</a></li>
+          <li><a href="../guides/household-items.html">Household Items and Supplies</a></li>
+          <li><a href="../guides/pets.html">Pets</a></li>
+          <li><a href="../guides/subscriptions.html">Subscriptions</a></li>
+          <li><a href="../guides/entertainment.html">Entertainment</a></li>
+          <li><a href="../guides/students.html">Students</a></li>
+          <li><a href="../guides/weddings.html">Weddings</a></li>
+          <li><a href="../guides/events.html">Events</a></li>
+          <li><a href="../guides/education.html">Education</a></li>
+          <li><a href="../guides/technology.html">Technology</a></li>
+          <li><a href="../guides/internet.html">Internet</a></li>
+          <li><a href="../guides/sports.html">Sports</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="article-wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li aria-current="page">Balance Transfer Payoff Calculator</li>
+        </ol>
+      </nav>
+      <p class="kicker">Personal Finance · Credit Card Debt</p>
+      <h1>Canadian 0% Balance Transfer &amp; Credit Card Payoff Calculator</h1>
+      <p class="article-meta">Models MBNA 0%/12mo, CIBC 0.99%/10mo & Scotiabank promos after 1%–3% transfer fees · Runs locally in your browser · By <a href="../about/andrew.html" rel="author">Andrew</a> · Updated <time datetime="2026-12-09">9 Dec 2026</time></p>
+
+      <div class="prose">
+        <p>See how much interest you save by moving high-interest Canadian credit card debt (typically <strong>20.99%–22.99% APR</strong>) onto a 0%–0.99% promotional balance transfer card — and the exact monthly payment required to hit <strong>$0 before the promo expires</strong>.</p>
+      </div>
+
+      <section class="calc-shell" aria-label="Canadian Balance Transfer Payoff Calculator">
+        <div class="calc-presets">
+          <span>Promo presets:</span>
+          <button type="button" class="calc-preset-btn is-active" data-preset="mbna">MBNA style (0% / 12 mo, 3% fee)</button>
+          <button type="button" class="calc-preset-btn" data-preset="cibc">CIBC style (0.99% / 10 mo, 1% fee)</button>
+          <button type="button" class="calc-preset-btn" data-preset="loc">Low-rate card (12.99%, $0 fee)</button>
+        </div>
+        <div class="calc-grid">
+          <form class="calc-inputs" id="bt-form" onsubmit="return false;">
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="bt-bal">Current credit card balance ($)</label>
+                <input id="bt-bal" type="number" min="500" max="100000" step="500" value="8000">
+              </div>
+              <div class="calc-field">
+                <label for="bt-apr">Current card APR (%)</label>
+                <input id="bt-apr" type="number" min="5" max="30" step="0.5" value="20.99">
+              </div>
+            </div>
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="bt-pmt">Monthly payment you can afford ($)</label>
+                <input id="bt-pmt" type="number" min="50" max="10000" step="25" value="700">
+              </div>
+              <div class="calc-field">
+                <label for="bt-promo">Promo APR (%)</label>
+                <input id="bt-promo" type="number" min="0" max="15" step="0.01" value="0">
+              </div>
+            </div>
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="bt-mo">Promo duration (months)</label>
+                <input id="bt-mo" type="number" min="3" max="24" step="1" value="12">
+              </div>
+              <div class="calc-field">
+                <label for="bt-fee">Transfer fee (%)</label>
+                <input id="bt-fee" type="number" min="0" max="5" step="0.5" value="3">
+              </div>
+            </div>
+            <div class="calc-share-row">
+              <button type="button" class="btn btn-primary" id="bt-copy">Copy shareable link</button>
+              <button type="button" class="btn btn-ghost" id="bt-reset">Reset</button>
+              <span class="calc-share-msg" id="bt-msg" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+          <div class="calc-results" aria-live="polite">
+            <div class="calc-hero-box" id="bt-hero">
+              <p class="calc-hero-label">Net interest &amp; fee savings with balance transfer</p>
+              <p class="calc-hero-val" id="bt-save">$775</p>
+              <p class="calc-hero-sub" id="bt-sub"></p>
+            </div>
+            <div class="calc-metrics">
+              <div class="calc-metric">
+                <span class="calc-metric-label">Current card total interest</span>
+                <strong class="calc-metric-val" id="bt-cur-int">$1,015</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">Transfer fee + promo interest</span>
+                <strong class="calc-metric-val" id="bt-new-cost">$240</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">Payment to hit $0 before promo ends</span>
+                <strong class="calc-metric-val" id="bt-zero-pmt">$687/mo</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">Months to debt-free (old vs new)</span>
+                <strong class="calc-metric-val" id="bt-months">13 mo vs 12 mo</strong>
+              </div>
+            </div>
+            <p class="calc-embed-credit">Powered by <a href="https://savingoptimizer.com/tools/balance-transfer-payoff-calculator.html" target="_blank" rel="noopener">Saving Optimizer — Free Canadian Calculators</a></p>
+          </div>
+        </div>
+      </section>
+
+      <details class="calc-embed-box">
+        <summary>Embed this calculator on your blog or website (free)</summary>
+        <p>Copy and paste this snippet to embed the interactive calculator on any page. Keep the credit link to Saving Optimizer.</p>
+        <textarea class="calc-embed-code" readonly rows="4" aria-label="Calculator embed code">&lt;iframe src="https://savingoptimizer.com/tools/balance-transfer-payoff-calculator.html?embed=1" title="0% Balance Transfer & Credit Card Payoff Calculator (Canada)" width="100%" height="780" style="border:1px solid #e5e7eb;border-radius:12px;max-width:860px;" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;p&gt;Calculator by &lt;a href="https://savingoptimizer.com/tools/balance-transfer-payoff-calculator.html"&gt;Saving Optimizer&lt;/a&gt;.&lt;/p&gt;</textarea>
+        <p style="margin-top:0.6rem;"><button type="button" class="btn btn-ghost calc-embed-copy">Copy embed code</button> <span class="calc-share-msg calc-embed-msg" role="status" aria-live="polite"></span></p>
+      </details>
+
+      <div class="prose">
+        <h2>2 rules to keep your 0% balance transfer intact</h2>
+        <ul>
+          <li><strong>Zero new purchases on the transfer card:</strong> Buying even one coffee on a card carrying a balance transfer voids your 21-day interest-free grace period and locks that purchase at 22.99%+ APR.</li>
+          <li><strong>Automate your minimum payment:</strong> Missing a single due date cancels the promo rate immediately. Aim for the "Payment to hit $0 before promo ends" figure above so zero balance rolls into the post-promo rate (~12.99%–22.99%).</li>
+        </ul>
+      </div>
+
+      <section class="article-faq" aria-labelledby="faq-heading">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>How fast does a 3% balance transfer fee pay for itself?</h3>
+            <p>Compared to a 20.99% Canadian credit card (~1.75% interest per month), a 3% one-time transfer fee breaks even in under 2 months.</p>
+          </div>
+          <div class="faq-item">
+            <h3>What happens to any remaining balance when the 12-month promo ends?</h3>
+            <p>Any unpaid balance reverts to the card's regular balance-transfer APR (typically 12.99% on low-rate cards like MBNA True Line or 22.99% on standard cards). Our calculator models a 12.99% revert rate on leftover balances automatically.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Can I transfer a balance between two cards from the same Canadian bank?</h3>
+            <p>Usually no — TD won't let you transfer a TD card onto an MBNA promo, and CIBC/RBC/Scotiabank restrict internal transfers. Pick a promo from a different issuer.</p>
+          </div>
+        </div>
+      </section>
+
+      <p class="author-box"><strong>About the author:</strong> <a href="../about/andrew.html">Andrew</a> is a personal finance expert, DIY investor and life optimizer based in Toronto, Canada.</p>
+
+      <section class="related-guides" aria-labelledby="related-heading">
+        <h2 id="related-heading">Keep going</h2>
+        <ul class="related-list">
+          <li><a href="../guides/articles/credit-card-balance-transfer-annual-fee-waiver-canada.html">0% Balance Transfer & Fee Waiver Scripts<span>Full Canadian playbook and retention scripts to waive annual fees.</span></a></li>
+          <li><a href="../guides/articles/debt-payoff-plan-canada-households.html">Canadian Household Debt Payoff Plan<span>Step-by-step plan to eliminate consumer debt permanently.</span></a></li>
+          <li><a href="../guides/articles/canada-10-dollar-nsf-fee-cap-low-cost-bank-accounts.html">$10 NSF Fee Cap & $0 Bank Accounts<span>Stop leaking $200+/year in chequing fees while paying down debt.</span></a></li>
+        </ul>
+      </section>
+
+      <div class="disclosure">
+        <p><strong>Disclosure:</strong> Education only, not tax, financial, or legal advice. Assumes post-promo revert APR of 12.99% on remaining balance and no new purchases added to the balance transfer card.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid footer-grid-simple">
+      <div class="footer-brand">
+        <a class="footer-wordmark" href="../index.html">
+          <picture><source srcset="../assets/logo-moose-64.webp" type="image/webp"><img src="../assets/logo-moose-64.png" width="32" height="32" alt="" style="display:block;"></picture>
+          Saving Optimizer
+        </a>
+        <p>Practical guides for Canadians who want to keep more of what they earn — without the jargon.</p>
+      </div>
+      <div class="footer-col">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="../guides/index.html">All guides &amp; categories</a></li>
+          <li><a href="../tools/">Free calculators &amp; data tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-footer>Savings toolkits (CA$15 each)</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+          <li><a href="https://www.youtube.com/@SavingOptimizer">YouTube</a></li>
+          <li><a href="../how-we-create-content.html">How we create content</a></li>
+          <li><a href="../privacy.html">Privacy policy</a></li>
+          <li><a href="../terms.html">Terms of use</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Free tools &amp; hubs</h2>
+        <ul>
+          <li><a href="../tools/">All Free Calculators &amp; Tools</a></li>
+          <li><a href="tfsa-room-calculator.html">2027 TFSA Room Calculator</a></li>
+          <li><a href="ontario-hydro-plan-calculator.html">Ontario Hydro Plan Picker</a></li>
+          <li><a href="ccb-rrsp-calculator.html">CCB + RRSP Boost Calculator</a></li>
+          <li><a href="costco-membership-calculator.html">Costco Membership Calculator</a></li>
+          <li><a href="resp-cesg-calculator.html">RESP CESG Catch-Up Calculator</a></li>
+          <li><a href="cdcp-copay-calculator.html">CDCP Dental Co-Pay Calculator</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© 2026 Saving Optimizer. Written for Canadian households.</p>
+      <p class="footer-disclaimer">Education only. Not financial, tax, legal, or insurance advice. <a href="../how-we-create-content.html">How we create content</a>.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js?v=6" defer></script>
+  <script>
+(function () {
+    var elBal = document.getElementById("bt-bal"), elApr = document.getElementById("bt-apr");
+    var elPmt = document.getElementById("bt-pmt"), elPromo = document.getElementById("bt-promo");
+    var elMo = document.getElementById("bt-mo"), elFee = document.getElementById("bt-fee");
+    var heroBox = document.getElementById("bt-hero"), outSave = document.getElementById("bt-save"), outSub = document.getElementById("bt-sub");
+    var outCur = document.getElementById("bt-cur-int"), outNew = document.getElementById("bt-new-cost");
+    var outZero = document.getElementById("bt-zero-pmt"), outMo = document.getElementById("bt-months");
+    var copyBtn = document.getElementById("bt-copy"), resetBtn = document.getElementById("bt-reset"), msgEl = document.getElementById("bt-msg");
+
+    function cad0(n) { return "$" + Math.round(n).toLocaleString("en-CA"); }
+    function sim(startBal, pmt, r1, promoMo, r2) {
+      var b = startBal, intr = 0, m = 0;
+      while (b > 0.01 && m < 360) {
+        m++;
+        var r = (m <= promoMo ? r1 : r2) / 12;
+        var i = b * r;
+        intr += i;
+        b = b + i - pmt;
+        if (pmt <= i && m > 1) return { months: 360, interest: intr, stuck: true };
+      }
+      return { months: m, interest: intr, stuck: false };
+    }
+
+    function calc() {
+      var bal = Math.max(100, parseFloat(elBal.value) || 8000);
+      var apr = Math.max(0.01, (parseFloat(elApr.value) || 20.99) / 100);
+      var pmt = Math.max(25, parseFloat(elPmt.value) || 700);
+      var promo = Math.max(0, (parseFloat(elPromo.value) || 0) / 100);
+      var mo = Math.max(1, Math.min(36, parseInt(elMo.value, 10) || 12));
+      var feePct = Math.max(0, (parseFloat(elFee.value) || 0) / 100);
+
+      var cur = sim(bal, pmt, apr, 360, apr);
+      var feeAmt = bal * feePct;
+      var newSim = sim(bal + feeAmt, pmt, promo, mo, 0.1299);
+      var newTotalCost = feeAmt + newSim.interest;
+      var save = cur.interest - newTotalCost;
+
+      var rP = promo / 12;
+      var zeroPmt = rP > 0 ? ((bal + feeAmt) * (rP * Math.pow(1 + rP, mo)) / (Math.pow(1 + rP, mo) - 1)) : ((bal + feeAmt) / mo);
+
+      outCur.textContent = cur.stuck ? "Payment too low" : cad0(cur.interest);
+      outNew.textContent = cad0(newTotalCost) + " (" + cad0(feeAmt) + " fee)";
+      outZero.textContent = cad0(Math.ceil(zeroPmt)) + "/mo";
+      outMo.textContent = (cur.stuck ? "360+" : cur.months) + " mo vs " + newSim.months + " mo";
+
+      if (save > 0) {
+        heroBox.classList.remove("is-warn");
+        outSave.textContent = cad0(save);
+        outSub.textContent = "Even after the " + cad0(feeAmt) + " transfer fee, switching saves " + cad0(save) + " and pays off your debt " + Math.max(0, cur.months - newSim.months) + " month(s) sooner.";
+      } else {
+        heroBox.classList.add("is-warn");
+        outSave.textContent = "$0 (keep current)";
+        outSub.textContent = "At your rapid payoff speed, the " + cad0(feeAmt) + " transfer fee exceeds the interest remaining on your current card.";
+      }
+    }
+
+    var PRESETS = {
+      mbna: { promo: 0, mo: 12, fee: 3 },
+      cibc: { promo: 0.99, mo: 10, fee: 1 },
+      loc:  { promo: 12.99, mo: 12, fee: 0 }
+    };
+    document.querySelectorAll("[data-preset]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var p = PRESETS[btn.getAttribute("data-preset")];
+        if (!p) return;
+        elPromo.value = p.promo; elMo.value = p.mo; elFee.value = p.fee;
+        document.querySelectorAll("[data-preset]").forEach(function (b) { b.classList.toggle("is-active", b === btn); });
+        calc();
+      });
+    });
+    [elBal, elApr, elPmt, elPromo, elMo, elFee].forEach(function (el) { el.addEventListener("input", calc); });
+    resetBtn.addEventListener("click", function () {
+      elBal.value = 8000; elApr.value = 20.99; elPmt.value = 700; elPromo.value = 0; elMo.value = 12; elFee.value = 3; msgEl.textContent = ""; calc();
+    });
+    copyBtn.addEventListener("click", function () {
+      var qp = new URLSearchParams({ b: elBal.value, a: elApr.value, p: elPmt.value, pr: elPromo.value, m: elMo.value, f: elFee.value });
+      var url = window.location.origin + window.location.pathname + "?" + qp.toString();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () { msgEl.textContent = "Link copied."; }).catch(function () { msgEl.textContent = url; });
+      } else { msgEl.textContent = url; }
+    });
+    var q = new URLSearchParams(window.location.search);
+    if (q.has("b")) elBal.value = q.get("b"); if (q.has("a")) elApr.value = q.get("a");
+    if (q.has("p")) elPmt.value = q.get("p"); if (q.has("pr")) elPromo.value = q.get("pr");
+    if (q.has("m")) elMo.value = q.get("m"); if (q.has("f")) elFee.value = q.get("f");
+    calc();
+  })();
+  </script>
+</body>
+</html>
