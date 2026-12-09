@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-B1DYC7P4D4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-B1DYC7P4D4');
+  </script>
+  <meta name="google-adsense-account" content="ca-pub-7909541570116920">
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026–27 GST/HST Credit (CGEB) & $50 Rule Calculator</title>
+  <meta name="description" content="Calculate your 2026–27 federal GST/HST credit (now Canada Groceries and Essentials Benefit) by income & children, and check the CRA $50/quarter lump-sum rule.">
+  <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css?v=10">
+  <link rel="canonical" href="https://savingoptimizer.com/tools/gst-cgeb-calculator.html">
+  <meta name="author" content="Andrew">
+  <meta name="theme-color" content="#0F7A4B">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Saving Optimizer">
+  <meta property="og:title" content="2026–27 GST/HST Credit (CGEB) & $50 Rule Calculator — Saving Optimizer">
+  <meta property="og:description" content="Calculate your 2026–27 federal GST/HST credit (now Canada Groceries and Essentials Benefit) by income & children, and check the CRA $50/quarter lump-sum rule.">
+  <meta property="og:url" content="https://savingoptimizer.com/tools/gst-cgeb-calculator.html">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:image" content="https://savingoptimizer.com/assets/og-default.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2026–27 GST/HST Credit (CGEB) & $50 Rule Calculator — Saving Optimizer">
+  <meta name="twitter:description" content="Calculate your 2026–27 federal GST/HST credit (now Canada Groceries and Essentials Benefit) by income & children, and check the CRA $50/quarter lump-sum rule.">
+  <meta name="twitter:image" content="https://savingoptimizer.com/assets/og-default.jpg">
+  <link rel="alternate" type="text/plain" title="LLMs" href="/llms.txt">
+  <meta name="article:section" content="Personal Finance">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "2026–27 GST/HST Credit (CGEB) & $50 Rule Calculator",
+  "url": "https://savingoptimizer.com/tools/gst-cgeb-calculator.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en-CA",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CAD"
+  },
+  "description": "Calculate your 2026–27 federal GST/HST credit (now Canada Groceries and Essentials Benefit) by income & children, and check the CRA $50/quarter lump-sum rule.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://savingoptimizer.com/about/andrew.html#andrew",
+    "name": "Andrew",
+    "url": "https://savingoptimizer.com/about/andrew.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://savingoptimizer.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Free Tools",
+      "item": "https://savingoptimizer.com/tools/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "GST/HST Credit (CGEB) Calculator",
+      "item": "https://savingoptimizer.com/tools/gst-cgeb-calculator.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why did I not get a January GST/CGEB payment?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If your annual entitlement is below $200 (less than $50 per quarter), CRA pays the full benefit year in a single July deposit instead of four quarterly instalments. A single adult with no children crosses below $200/year once 2025 AFNI exceeds about $56,012."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the maximum 2026–27 CGEB / GST credit amount?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For July 2026 to June 2027, the federal annual maximum is $679 for a single adult without children, $890 for a married/common-law couple, $1,124 for a couple or single parent with one child, and $1,358 with two children ($234 per additional child under 19)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can an RRSP contribution increase next year's GST/CGEB payment?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Because CGEB uses Adjusted Family Net Income (line 23600), households sitting in the 5% clawback zone above $46,432 can recover an extra $50 of tax-free CGEB for every $1,000 contributed to an RRSP or FHSA on top of their income tax refund."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="../index.html">
+        <picture><source srcset="../assets/logo-header.webp" type="image/webp"><img src="../assets/logo-header.png" width="247" height="56" alt="Saving Optimizer"></picture>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="../guides/index.html">Guides</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-nav>Toolkits (CA$15)</a></li>
+          <li class="nav-item has-mega">
+            <button type="button" class="nav-mega-toggle" aria-expanded="false" aria-controls="nav-categories">Categories</button>
+          </li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="nav-mega" id="nav-categories" hidden>
+      <div class="wrap nav-mega-inner">
+        <div class="nav-mega-top">
+          <span class="nav-mega-label">Browse by category</span>
+          <a class="nav-mega-all" href="../guides/index.html">View all guides</a>
+        </div>
+        <ul class="nav-mega-list">
+          <li><a href="../guides/food-groceries.html">Food &amp; Groceries</a></li>
+          <li><a href="../guides/transportation.html">Transportation</a></li>
+          <li><a href="../guides/housing.html">Housing</a></li>
+          <li><a href="../guides/utilities.html">Utilities</a></li>
+          <li><a href="../guides/kids.html">Kids</a></li>
+          <li><a href="../guides/clothing.html">Clothing</a></li>
+          <li><a href="../guides/personal-care.html">Personal Care</a></li>
+          <li><a href="../guides/travel.html">Travel</a></li>
+          <li><a href="../guides/personal-finance.html">Personal Finance</a></li>
+          <li><a href="../guides/insurance.html">Insurance</a></li>
+          <li><a href="../guides/healthcare.html">Healthcare</a></li>
+          <li><a href="../guides/household-items.html">Household Items and Supplies</a></li>
+          <li><a href="../guides/pets.html">Pets</a></li>
+          <li><a href="../guides/subscriptions.html">Subscriptions</a></li>
+          <li><a href="../guides/entertainment.html">Entertainment</a></li>
+          <li><a href="../guides/students.html">Students</a></li>
+          <li><a href="../guides/weddings.html">Weddings</a></li>
+          <li><a href="../guides/events.html">Events</a></li>
+          <li><a href="../guides/education.html">Education</a></li>
+          <li><a href="../guides/technology.html">Technology</a></li>
+          <li><a href="../guides/internet.html">Internet</a></li>
+          <li><a href="../guides/sports.html">Sports</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="article-wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li aria-current="page">GST/HST Credit (CGEB) Calculator</li>
+        </ol>
+      </nav>
+      <p class="kicker">Personal Finance · 2026–27 CRA Rules</p>
+      <h1>2026–27 GST/HST Credit (CGEB) &amp; $50 Rule Calculator</h1>
+      <p class="article-meta">July 2026–June 2027 CRA federal rates (2025 tax return) · Runs locally in your browser · By <a href="../about/andrew.html" rel="author">Andrew</a> · Updated <time datetime="2026-12-09">9 Dec 2026</time></p>
+
+      <div class="prose">
+        <p>The federal GST/HST credit was renamed the <strong>Canada Groceries and Essentials Benefit (CGEB)</strong> in July 2026 with a 25% five-year boost (up to <strong>$679</strong> single, <strong>$890</strong> couple, plus <strong>$234</strong> per child under 19). Enter your 2025 adjusted family net income to estimate your quarterly payment and check whether CRA's <strong>$50/quarter lump-sum rule</strong> explains a $0 January deposit.</p>
+      </div>
+
+      <section class="calc-shell" aria-label="2026-27 GST/HST Credit (CGEB) Calculator">
+        <div class="calc-presets">
+          <span>Quick presets:</span>
+          <button type="button" class="calc-preset-btn is-active" data-preset="single25">Single ($25,000)</button>
+          <button type="button" class="calc-preset-btn" data-preset="single50">Single ($50,000)</button>
+          <button type="button" class="calc-preset-btn" data-preset="single58">Single $58,000 ($50 rule)</button>
+          <button type="button" class="calc-preset-btn" data-preset="family55">Couple + 2 kids ($55,000)</button>
+        </div>
+        <div class="calc-grid">
+          <form class="calc-inputs" id="gst-form" onsubmit="return false;">
+            <div class="calc-field">
+              <label for="gst-status">Household status</label>
+              <select id="gst-status">
+                <option value="single" selected>Single (unmarried)</option>
+                <option value="couple">Married or common-law</option>
+              </select>
+            </div>
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="gst-kids">Eligible children under 19</label>
+                <input id="gst-kids" type="number" min="0" max="10" step="1" value="0">
+              </div>
+              <div class="calc-field">
+                <label for="gst-afni">2025 Adjusted Family Net Income <span class="calc-hint">(line 23600)</span></label>
+                <input id="gst-afni" type="number" min="0" max="200000" step="500" value="25000">
+              </div>
+            </div>
+            <div class="calc-field">
+              <label for="gst-supp" style="display:flex;align-items:center;gap:0.5rem;cursor:pointer;">
+                <input id="gst-supp" type="checkbox" style="width:16px;height:16px;accent-color:#0F7A4B;">
+                <span>Preview proposed 50% early-2027 supplement <em>(not law yet)</em></span>
+              </label>
+            </div>
+            <div class="calc-share-row">
+              <button type="button" class="btn btn-primary" id="gst-copy">Copy shareable link</button>
+              <button type="button" class="btn btn-ghost" id="gst-reset">Reset</button>
+              <span class="calc-share-msg" id="gst-msg" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+          <div class="calc-results" aria-live="polite">
+            <div class="calc-hero-box" id="gst-hero">
+              <p class="calc-hero-label" id="gst-hero-lbl">Estimated federal annual CGEB (Jul 2026–Jun 2027)</p>
+              <p class="calc-hero-val" id="gst-annual">$679.00</p>
+              <p class="calc-hero-sub" id="gst-sub">Paid quarterly (~$169.75 in Jul, Oct, Jan, Apr).</p>
+            </div>
+            <div class="calc-metrics">
+              <div class="calc-metric">
+                <span class="calc-metric-label">Quarterly payment</span>
+                <strong class="calc-metric-val" id="gst-quarter">$169.75</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">Payment schedule</span>
+                <strong class="calc-metric-val" id="gst-sched">4 quarterly payments</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">Income reduction (5% &gt; $46,432)</span>
+                <strong class="calc-metric-val" id="gst-claw">$0.00</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">Full phase-out AFNI</span>
+                <strong class="calc-metric-val" id="gst-zero">$60,012</strong>
+              </div>
+            </div>
+            <div id="gst-supp-box" class="tool-callout" style="display:none;margin:0.85rem 0 0;">
+              <p id="gst-supp-text" style="margin:0;font-size:0.9rem;"></p>
+            </div>
+            <p class="calc-embed-credit">Powered by <a href="https://savingoptimizer.com/tools/gst-cgeb-calculator.html" target="_blank" rel="noopener">Saving Optimizer — Free Canadian Calculators</a></p>
+          </div>
+        </div>
+      </section>
+
+      <details class="calc-embed-box">
+        <summary>Embed this calculator on your blog or website (free)</summary>
+        <p>Copy and paste this snippet to embed the interactive calculator on any page. Keep the credit link to Saving Optimizer.</p>
+        <textarea class="calc-embed-code" readonly rows="4" aria-label="Calculator embed code">&lt;iframe src="https://savingoptimizer.com/tools/gst-cgeb-calculator.html?embed=1" title="2026–27 GST/HST Credit (CGEB) & $50 Rule Calculator" width="100%" height="700" style="border:1px solid #e5e7eb;border-radius:12px;max-width:860px;" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;p&gt;Calculator by &lt;a href="https://savingoptimizer.com/tools/gst-cgeb-calculator.html"&gt;Saving Optimizer&lt;/a&gt;.&lt;/p&gt;</textarea>
+        <p style="margin-top:0.6rem;"><button type="button" class="btn btn-ghost calc-embed-copy">Copy embed code</button> <span class="calc-share-msg calc-embed-msg" role="status" aria-live="polite"></span></p>
+      </details>
+
+      <div class="prose">
+        <h2>How the 2026–27 CGEB / GST credit formula works</h2>
+        <ul>
+          <li><strong>Base federal amounts (July 2026–June 2027):</strong> $445 per adult ($890 for a couple) plus $234 per eligible child under 19. Single parents receive the couple base ($890) plus $234 per child (e.g., $1,124 with 1 child).</li>
+          <li><strong>Single supplement (no children):</strong> Adds up to $234 (bringing the single max to $679), phased in at 2% of net income above $11,564 (reaching the full $679 at $23,264+ AFNI).</li>
+          <li><strong>Income phase-out:</strong> Total entitlement is reduced by <strong>5% of Adjusted Family Net Income above $46,432</strong> (2025 tax return).</li>
+          <li><strong>The CRA $50/quarter rule:</strong> If your calculated annual benefit is <strong>under $200</strong> (less than $50 per quarter), CRA pays the entire year in a single July lump sum — meaning <strong>$0 arrives in October, January, and April</strong>.</li>
+        </ul>
+        <p>This estimator calculates the <strong>federal</strong> CGEB amount only; provincial/territorial credits (such as Ontario Trillium or BC Climate Action/PST credits) are separate. Always verify your exact notice in CRA My Account.</p>
+      </div>
+
+      <section class="article-faq" aria-labelledby="faq-heading">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>Why did I not get a January GST/CGEB payment?</h3>
+            <p>If your annual entitlement is below $200 (less than $50 per quarter), CRA pays the full benefit year in a single July deposit instead of four quarterly instalments. A single adult with no children crosses below $200/year once 2025 AFNI exceeds about $56,012.</p>
+          </div>
+          <div class="faq-item">
+            <h3>What is the maximum 2026–27 CGEB / GST credit amount?</h3>
+            <p>For July 2026 to June 2027, the federal annual maximum is $679 for a single adult without children, $890 for a married/common-law couple, $1,124 for a couple or single parent with one child, and $1,358 with two children ($234 per additional child under 19).</p>
+          </div>
+          <div class="faq-item">
+            <h3>Can an RRSP contribution increase next year's GST/CGEB payment?</h3>
+            <p>Yes. Because CGEB uses Adjusted Family Net Income (line 23600), households sitting in the 5% clawback zone above $46,432 can recover an extra $50 of tax-free CGEB for every $1,000 contributed to an RRSP or FHSA on top of their income tax refund.</p>
+          </div>
+        </div>
+      </section>
+
+      <p class="author-box"><strong>About the author:</strong> <a href="../about/andrew.html">Andrew</a> is a personal finance expert, DIY investor and life optimizer based in Toronto, Canada.</p>
+
+      <section class="related-guides" aria-labelledby="related-heading">
+        <h2 id="related-heading">Keep going</h2>
+        <ul class="related-list">
+          <li><a href="../guides/articles/gst-hst-credit-2026-27-payment-dates-amounts.html">GST/HST credit 2026–27: CGEB dates & amounts<span>Full CRA payment schedule, top-up rules, and video walkthrough.</span></a></li>
+          <li><a href="ccb-rrsp-calculator.html">CCB + RRSP Boost Calculator<span>See how RRSP contributions boost Canada Child Benefit payments too.</span></a></li>
+          <li><a href="tfsa-room-calculator.html">2027 TFSA Contribution Room Calculator<span>Check your exact Jan 1, 2027 room and lifetime limit.</span></a></li>
+          <li><a href="../data/canadian-money-deadlines-2027.ics">2027 Canadian Money Deadlines Calendar (.ics)<span>Add CRA benefit and tax dates directly to your calendar.</span></a></li>
+        </ul>
+      </section>
+
+      <div class="disclosure">
+        <p><strong>Disclosure:</strong> Education only, not tax, financial, or legal advice. Based on official CRA 2026–27 Canada Groceries and Essentials Benefit (CGEB) federal rates checked December 2026 (2025 base year).</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid footer-grid-simple">
+      <div class="footer-brand">
+        <a class="footer-wordmark" href="../index.html">
+          <picture><source srcset="../assets/logo-moose-64.webp" type="image/webp"><img src="../assets/logo-moose-64.png" width="32" height="32" alt="" style="display:block;"></picture>
+          Saving Optimizer
+        </a>
+        <p>Practical guides for Canadians who want to keep more of what they earn — without the jargon.</p>
+      </div>
+      <div class="footer-col">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="../guides/index.html">All guides &amp; categories</a></li>
+          <li><a href="../tools/">Free calculators &amp; data tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-footer>Savings toolkits (CA$15 each)</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+          <li><a href="https://www.youtube.com/@SavingOptimizer">YouTube</a></li>
+          <li><a href="../how-we-create-content.html">How we create content</a></li>
+          <li><a href="../privacy.html">Privacy policy</a></li>
+          <li><a href="../terms.html">Terms of use</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Free tools &amp; hubs</h2>
+        <ul>
+          <li><a href="../tools/">All Free Calculators &amp; Tools</a></li>
+          <li><a href="tfsa-room-calculator.html">2027 TFSA Room Calculator</a></li>
+          <li><a href="ontario-hydro-plan-calculator.html">Ontario Hydro Plan Picker</a></li>
+          <li><a href="ccb-rrsp-calculator.html">CCB + RRSP Boost Calculator</a></li>
+          <li><a href="costco-membership-calculator.html">Costco Membership Calculator</a></li>
+          <li><a href="resp-cesg-calculator.html">RESP CESG Catch-Up Calculator</a></li>
+          <li><a href="cdcp-copay-calculator.html">CDCP Dental Co-Pay Calculator</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© 2026 Saving Optimizer. Written for Canadian households.</p>
+      <p class="footer-disclaimer">Education only. Not financial, tax, legal, or insurance advice. <a href="../how-we-create-content.html">How we create content</a>.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js?v=6" defer></script>
+  <script>
+(function () {
+    var elStatus = document.getElementById("gst-status");
+    var elKids = document.getElementById("gst-kids");
+    var elAfni = document.getElementById("gst-afni");
+    var elSupp = document.getElementById("gst-supp");
+    var heroBox = document.getElementById("gst-hero");
+    var outAnnual = document.getElementById("gst-annual");
+    var outSub = document.getElementById("gst-sub");
+    var outQ = document.getElementById("gst-quarter");
+    var outSched = document.getElementById("gst-sched");
+    var outClaw = document.getElementById("gst-claw");
+    var outZero = document.getElementById("gst-zero");
+    var suppBox = document.getElementById("gst-supp-box");
+    var suppText = document.getElementById("gst-supp-text");
+    var copyBtn = document.getElementById("gst-copy");
+    var resetBtn = document.getElementById("gst-reset");
+    var msgEl = document.getElementById("gst-msg");
+
+    function cad(n) {
+      return "$" + n.toLocaleString("en-CA", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    }
+    function cad0(n) {
+      return "$" + Math.round(n).toLocaleString("en-CA");
+    }
+
+    function calc() {
+      var status = elStatus.value;
+      var kids = Math.max(0, Math.min(10, parseInt(elKids.value, 10) || 0));
+      var afni = Math.max(0, parseFloat(elAfni.value) || 0);
+
+      var maxBase;
+      if (status === "couple") {
+        maxBase = 890 + kids * 234;
+      } else if (kids > 0) {
+        // Single parent gets couple base ($890) + $234 per child
+        maxBase = 890 + kids * 234;
+      } else {
+        // Single, no kids: $445 base + up to $234 supplement phased in at 2% over $11,564
+        var singleSupp = Math.min(234, Math.max(0, (afni - 11564) * 0.02));
+        maxBase = 445 + singleSupp;
+      }
+
+      var claw = Math.max(0, (afni - 46432) * 0.05);
+      var annual = Math.max(0, maxBase - claw);
+      var fullMax = (status === "couple" || kids > 0) ? (890 + kids * 234) : 679;
+      var zeroAt = 46432 + (fullMax / 0.05);
+
+      outAnnual.textContent = cad(annual);
+      outClaw.textContent = "-" + cad(Math.min(maxBase, claw));
+      outZero.textContent = cad0(zeroAt);
+
+      if (annual <= 0.01) {
+        heroBox.classList.add("is-warn");
+        outQ.textContent = "$0.00";
+        outSched.textContent = "Phased out";
+        outSub.textContent = "At " + cad0(afni) + " AFNI, the federal CGEB phases out completely (above " + cad0(zeroAt) + "). An RRSP/FHSA deduction can lower AFNI for next benefit year.";
+      } else if (annual < 200) {
+        heroBox.classList.add("is-warn");
+        outQ.textContent = cad(annual) + " (July lump sum)";
+        outSched.textContent = "1 payment (July only)";
+        outSub.textContent = "CRA $50/quarter rule triggered: because your annual amount is under $200, CRA pays " + cad(annual) + " in a single July deposit ($0 in Oct, Jan, and Apr).";
+      } else {
+        heroBox.classList.remove("is-warn");
+        var q = annual / 4;
+        outQ.textContent = cad(q);
+        outSched.textContent = "4 quarterly payments";
+        var note = "Paid in 4 quarterly instalments of about " + cad(q) + " (July, October, January, April).";
+        if (status === "single" && kids === 0 && afni < 23264) {
+          note += " Includes partial single supplement (" + cad(maxBase - 445) + " of $234 max).";
+        }
+        outSub.textContent = note;
+      }
+
+      if (elSupp.checked && annual > 0) {
+        var estSupp = annual * 0.5;
+        suppBox.style.display = "block";
+        suppText.innerHTML = "<strong>Proposed 2027 Supplement preview (not yet law):</strong> 50% of your estimated annual benefit = <strong>" + cad(estSupp) + "</strong> one-time (proposed Nov 16, 2026; do not budget for it until CRA confirms royal assent).";
+      } else {
+        suppBox.style.display = "none";
+      }
+    }
+
+    var PRESETS = {
+      single25: { status: "single", kids: 0, afni: 25000 },
+      single50: { status: "single", kids: 0, afni: 50000 },
+      single58: { status: "single", kids: 0, afni: 58000 },
+      family55: { status: "couple", kids: 2, afni: 55000 }
+    };
+
+    document.querySelectorAll("[data-preset]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var p = PRESETS[btn.getAttribute("data-preset")];
+        if (!p) return;
+        elStatus.value = p.status; elKids.value = p.kids; elAfni.value = p.afni;
+        document.querySelectorAll("[data-preset]").forEach(function (b) { b.classList.toggle("is-active", b === btn); });
+        calc();
+      });
+    });
+
+    [elStatus, elKids, elAfni, elSupp].forEach(function (el) {
+      el.addEventListener("input", calc); el.addEventListener("change", calc);
+    });
+
+    resetBtn.addEventListener("click", function () {
+      elStatus.value = "single"; elKids.value = "0"; elAfni.value = "25000"; elSupp.checked = false;
+      msgEl.textContent = ""; calc();
+    });
+
+    copyBtn.addEventListener("click", function () {
+      var params = new URLSearchParams({ s: elStatus.value, k: elKids.value, a: elAfni.value, p: elSupp.checked ? "1" : "0" });
+      var url = window.location.origin + window.location.pathname + "?" + params.toString();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () { msgEl.textContent = "Link copied."; }).catch(function () { msgEl.textContent = url; });
+      } else { msgEl.textContent = url; }
+    });
+
+    var qp = new URLSearchParams(window.location.search);
+    if (qp.has("s")) elStatus.value = qp.get("s");
+    if (qp.has("k")) elKids.value = qp.get("k");
+    if (qp.has("a")) elAfni.value = qp.get("a");
+    if (qp.get("p") === "1") elSupp.checked = true;
+    calc();
+  })();
+  </script>
+</body>
+</html>

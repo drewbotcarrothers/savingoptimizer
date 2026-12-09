@@ -2274,4 +2274,136 @@ nav.crumbs a:hover { color: var(--green); }
   margin-bottom: 0;
 }
 
+.calc-check-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(205px, 1fr));
+  gap: 0.5rem;
+  margin-bottom: 0.85rem;
+}
+
+.calc-check-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #fff;
+  font-size: 0.86rem;
+  cursor: pointer;
+}
+
+.calc-check-item:has(input:checked) {
+  border-color: var(--green);
+  background: var(--green-soft);
+}
+
+.calc-check-item input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--green);
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.calc-check-left {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-weight: 500;
+}
+
+.calc-check-price {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.calc-embed-box {
+  margin: 1.5rem 0;
+  padding: 0.9rem 1.15rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: #f9fafb;
+}
+
+.calc-embed-box summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--text);
+}
+
+.calc-embed-box p {
+  margin: 0.65rem 0;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.calc-embed-code {
+  width: 100%;
+  min-height: 4.5rem;
+  padding: 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: #fff;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.78rem;
+  line-height: 1.45;
+  color: var(--text);
+}
+
+.calc-embed-credit {
+  display: none;
+  margin-top: 0.75rem;
+  padding-top: 0.6rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  text-align: right;
+}
+
+body.is-embed .site-header,
+body.is-embed .site-footer,
+body.is-embed .crumbs,
+body.is-embed .kicker,
+body.is-embed .article-meta,
+body.is-embed .prose,
+body.is-embed .calc-embed-box,
+body.is-embed .article-faq,
+body.is-embed .author-box,
+body.is-embed .ai-note,
+body.is-embed .related-guides,
+body.is-embed .article-cta,
+body.is-embed .disclosure,
+body.is-embed .toolkit-cta,
+body.is-embed .tool-callout {
+  display: none !important;
+}
+
+body.is-embed main {
+  padding: 0 !important;
+}
+
+body.is-embed .article-wrap {
+  max-width: 100%;
+  padding: 0.75rem;
+  margin: 0;
+}
+
+body.is-embed .article-wrap > h1 {
+  font-size: 1.25rem;
+  margin: 0 0 0.75rem;
+}
+
+body.is-embed .calc-shell {
+  margin: 0;
+}
+
+body.is-embed .calc-embed-credit {
+  display: block;
+}
+
+
 

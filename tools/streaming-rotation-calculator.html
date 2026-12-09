@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-B1DYC7P4D4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-B1DYC7P4D4');
+  </script>
+  <meta name="google-adsense-account" content="ca-pub-7909541570116920">
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Canadian Streaming & Subscription Rotation Calculator</title>
+  <meta name="description" content="Calculate how much Canadians save per year by rotating Netflix, Crave, Disney+, Prime, Sportsnet+, and TSN instead of paying for all of them every month.">
+  <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css?v=10">
+  <link rel="canonical" href="https://savingoptimizer.com/tools/streaming-rotation-calculator.html">
+  <meta name="author" content="Andrew">
+  <meta name="theme-color" content="#0F7A4B">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Saving Optimizer">
+  <meta property="og:title" content="Canadian Streaming & Subscription Rotation Calculator — Saving Optimizer">
+  <meta property="og:description" content="Calculate how much Canadians save per year by rotating Netflix, Crave, Disney+, Prime, Sportsnet+, and TSN instead of paying for all of them every month.">
+  <meta property="og:url" content="https://savingoptimizer.com/tools/streaming-rotation-calculator.html">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:image" content="https://savingoptimizer.com/assets/og-default.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Canadian Streaming & Subscription Rotation Calculator — Saving Optimizer">
+  <meta name="twitter:description" content="Calculate how much Canadians save per year by rotating Netflix, Crave, Disney+, Prime, Sportsnet+, and TSN instead of paying for all of them every month.">
+  <meta name="twitter:image" content="https://savingoptimizer.com/assets/og-default.jpg">
+  <link rel="alternate" type="text/plain" title="LLMs" href="/llms.txt">
+  <meta name="article:section" content="Subscriptions">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Canadian Streaming & Subscription Rotation Calculator",
+  "url": "https://savingoptimizer.com/tools/streaming-rotation-calculator.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en-CA",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CAD"
+  },
+  "description": "Calculate how much Canadians save per year by rotating Netflix, Crave, Disney+, Prime, Sportsnet+, and TSN instead of paying for all of them every month.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://savingoptimizer.com/about/andrew.html#andrew",
+    "name": "Andrew",
+    "url": "https://savingoptimizer.com/about/andrew.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://savingoptimizer.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Free Tools",
+      "item": "https://savingoptimizer.com/tools/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Streaming Rotation Calculator",
+      "item": "https://savingoptimizer.com/tools/streaming-rotation-calculator.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do I lose my watchlist when I pause or cancel a streaming service?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Netflix keeps viewing profiles and watchlists for 10 months after cancellation; Disney+, Crave, and Apple TV+ keep your account history ready when you reactivate for a single binge month."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is annual billing cheaper than rotating monthly?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Annual plans usually save 15–17% (about 2 months free), which only beats rotation if you actively watch that service 10+ months per year. Rotating 2 services at a time typically cuts your bill by 50–65%."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do provincial taxes apply to streaming in Canada?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Since July 2021, foreign digital streaming services must collect GST/HST (5% to 15%) and provincial sales taxes in BC, SK, MB, and QC on Canadian subscriptions."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="../index.html">
+        <picture><source srcset="../assets/logo-header.webp" type="image/webp"><img src="../assets/logo-header.png" width="247" height="56" alt="Saving Optimizer"></picture>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="../guides/index.html">Guides</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-nav>Toolkits (CA$15)</a></li>
+          <li class="nav-item has-mega">
+            <button type="button" class="nav-mega-toggle" aria-expanded="false" aria-controls="nav-categories">Categories</button>
+          </li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="nav-mega" id="nav-categories" hidden>
+      <div class="wrap nav-mega-inner">
+        <div class="nav-mega-top">
+          <span class="nav-mega-label">Browse by category</span>
+          <a class="nav-mega-all" href="../guides/index.html">View all guides</a>
+        </div>
+        <ul class="nav-mega-list">
+          <li><a href="../guides/food-groceries.html">Food &amp; Groceries</a></li>
+          <li><a href="../guides/transportation.html">Transportation</a></li>
+          <li><a href="../guides/housing.html">Housing</a></li>
+          <li><a href="../guides/utilities.html">Utilities</a></li>
+          <li><a href="../guides/kids.html">Kids</a></li>
+          <li><a href="../guides/clothing.html">Clothing</a></li>
+          <li><a href="../guides/personal-care.html">Personal Care</a></li>
+          <li><a href="../guides/travel.html">Travel</a></li>
+          <li><a href="../guides/personal-finance.html">Personal Finance</a></li>
+          <li><a href="../guides/insurance.html">Insurance</a></li>
+          <li><a href="../guides/healthcare.html">Healthcare</a></li>
+          <li><a href="../guides/household-items.html">Household Items and Supplies</a></li>
+          <li><a href="../guides/pets.html">Pets</a></li>
+          <li><a href="../guides/subscriptions.html">Subscriptions</a></li>
+          <li><a href="../guides/entertainment.html">Entertainment</a></li>
+          <li><a href="../guides/students.html">Students</a></li>
+          <li><a href="../guides/weddings.html">Weddings</a></li>
+          <li><a href="../guides/events.html">Events</a></li>
+          <li><a href="../guides/education.html">Education</a></li>
+          <li><a href="../guides/technology.html">Technology</a></li>
+          <li><a href="../guides/internet.html">Internet</a></li>
+          <li><a href="../guides/sports.html">Sports</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="article-wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li aria-current="page">Streaming Rotation Calculator</li>
+        </ol>
+      </nav>
+      <p class="kicker">Subscriptions · 2026 Canadian Pricing</p>
+      <h1>Canadian Streaming &amp; Subscription Rotation Calculator</h1>
+      <p class="article-meta">2026 Canadian monthly rates + provincial sales tax · Runs locally in your browser · By <a href="../about/andrew.html" rel="author">Andrew</a> · Updated <time datetime="2026-12-09">9 Dec 2026</time></p>
+
+      <div class="prose">
+        <p>Paying for 5–6 streaming services simultaneously easily tops <strong>$1,000+/year</strong> in Canada after tax. Check the services you pay for today and see how much you keep by <strong>rotating 1 or 2 services per month</strong> (plus a ready-to-follow quarterly schedule).</p>
+      </div>
+
+      <section class="calc-shell" aria-label="Canadian Streaming Rotation Calculator">
+        <div class="calc-presets">
+          <span>Quick presets:</span>
+          <button type="button" class="calc-preset-btn is-active" data-preset="typical">Typical household (5 services)</button>
+          <button type="button" class="calc-preset-btn" data-preset="sports">Sports fan (incl. Sportsnet + TSN)</button>
+          <button type="button" class="calc-preset-btn" data-preset="everything">All-in bundle (8 services)</button>
+        </div>
+        <div class="calc-grid">
+          <form class="calc-inputs" id="str-form" onsubmit="return false;">
+            <p style="margin:0 0 0.5rem;font-size:0.88rem;font-weight:600;">Select the Canadian services you pay for today:</p>
+            <div class="calc-check-grid" id="str-list">
+              <label class="calc-check-item"><span class="calc-check-left"><input type="checkbox" value="18.99" data-name="Netflix Standard" checked> Netflix</span><span class="calc-check-price">$18.99</span></label>
+              <label class="calc-check-item"><span class="calc-check-left"><input type="checkbox" value="22.00" data-name="Crave" checked> Crave</span><span class="calc-check-price">$22.00</span></label>
+              <label class="calc-check-item"><span class="calc-check-left"><input type="checkbox" value="15.99" data-name="Disney+" checked> Disney+</span><span class="calc-check-price">$15.99</span></label>
+              <label class="calc-check-item"><span class="calc-check-left"><input type="checkbox" value="9.99" data-name="Amazon Prime" checked> Amazon Prime</span><span class="calc-check-price">$9.99</span></label>
+              <label class="calc-check-item"><span class="calc-check-left"><input type="checkbox" value="12.99" data-name="Apple TV+"> Apple TV+</span><span class="calc-check-price">$12.99</span></label>
+              <label class="calc-check-item"><span class="calc-check-left"><input type="checkbox" value="10.99" data-name="Paramount+"> Paramount+</span><span class="calc-check-price">$10.99</span></label>
+              <label class="calc-check-item"><span class="calc-check-left"><input type="checkbox" value="24.99" data-name="Sportsnet+"> Sportsnet+</span><span class="calc-check-price">$24.99</span></label>
+              <label class="calc-check-item"><span class="calc-check-left"><input type="checkbox" value="19.99" data-name="TSN"> TSN</span><span class="calc-check-price">$19.99</span></label>
+              <label class="calc-check-item"><span class="calc-check-left"><input type="checkbox" value="12.69" data-name="Spotify" checked> Spotify</span><span class="calc-check-price">$12.69</span></label>
+              <label class="calc-check-item"><span class="calc-check-left"><input type="checkbox" value="12.99" data-name="YouTube Premium"> YouTube Prem.</span><span class="calc-check-price">$12.99</span></label>
+            </div>
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="str-keep">Active at one time (rotation)</label>
+                <select id="str-keep">
+                  <option value="1">1 service at a time (max savings)</option>
+                  <option value="2" selected>2 services at a time (balanced)</option>
+                  <option value="3">3 services at a time</option>
+                </select>
+              </div>
+              <div class="calc-field">
+                <label for="str-tax">Provincial sales tax</label>
+                <select id="str-tax">
+                  <option value="0.05">5% (AB, NT, NU, YT)</option>
+                  <option value="0.12">12% (BC, MB)</option>
+                  <option value="0.11">11% (SK)</option>
+                  <option value="0.13" selected>13% (ON)</option>
+                  <option value="0.14975">14.975% (QC)</option>
+                  <option value="0.15">15% (NB, NL, NS, PE)</option>
+                </select>
+              </div>
+            </div>
+            <div class="calc-field">
+              <label for="str-extra">Other monthly subscriptions (apps, cloud, news, $)</label>
+              <input id="str-extra" type="number" min="0" max="500" step="5" value="0">
+            </div>
+            <div class="calc-share-row">
+              <button type="button" class="btn btn-primary" id="str-copy">Copy shareable link</button>
+              <button type="button" class="btn btn-ghost" id="str-reset">Reset</button>
+              <span class="calc-share-msg" id="str-msg" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+          <div class="calc-results" aria-live="polite">
+            <div class="calc-hero-box" id="str-hero">
+              <p class="calc-hero-label">Annual savings with streaming rotation</p>
+              <p class="calc-hero-val" id="str-save">$648/yr</p>
+              <p class="calc-hero-sub" id="str-sub"></p>
+            </div>
+            <div class="calc-metrics">
+              <div class="calc-metric">
+                <span class="calc-metric-label">Current annual spend (tax-in)</span>
+                <strong class="calc-metric-val" id="str-cur">$1,080/yr</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">Rotated annual spend (tax-in)</span>
+                <strong class="calc-metric-val" id="str-rot">$432/yr</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">Monthly bill drop</span>
+                <strong class="calc-metric-val" id="str-mo-drop">-$54/mo</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">5-year savings</span>
+                <strong class="calc-metric-val" id="str-5yr">$3,240</strong>
+              </div>
+            </div>
+            <div class="tool-callout" style="margin:0.85rem 0 0;">
+              <p style="margin:0 0 0.45rem;font-size:0.88rem;"><strong>Want the 30-minute audit checklist + cancel scripts?</strong></p>
+              <p style="margin:0;font-size:0.86rem;"><a href="../toolkits/subscriptions.html#free-sample" style="font-weight:600;">Get the free 12-page Subscriptions Savings Toolkit 2027 sample →</a></p>
+            </div>
+            <p class="calc-embed-credit">Powered by <a href="https://savingoptimizer.com/tools/streaming-rotation-calculator.html" target="_blank" rel="noopener">Saving Optimizer — Free Canadian Calculators</a></p>
+          </div>
+        </div>
+      </section>
+
+      <details class="calc-embed-box">
+        <summary>Embed this calculator on your blog or website (free)</summary>
+        <p>Copy and paste this snippet to embed the interactive calculator on any page. Keep the credit link to Saving Optimizer.</p>
+        <textarea class="calc-embed-code" readonly rows="4" aria-label="Calculator embed code">&lt;iframe src="https://savingoptimizer.com/tools/streaming-rotation-calculator.html?embed=1" title="Canadian Streaming & Subscription Rotation Calculator" width="100%" height="840" style="border:1px solid #e5e7eb;border-radius:12px;max-width:860px;" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;p&gt;Calculator by &lt;a href="https://savingoptimizer.com/tools/streaming-rotation-calculator.html"&gt;Saving Optimizer&lt;/a&gt;.&lt;/p&gt;</textarea>
+        <p style="margin-top:0.6rem;"><button type="button" class="btn btn-ghost calc-embed-copy">Copy embed code</button> <span class="calc-share-msg calc-embed-msg" role="status" aria-live="polite"></span></p>
+      </details>
+
+      <div class="prose">
+        <h2>How Canadian streaming rotation works in 3 minutes a month</h2>
+        <ol>
+          <li><strong>Cancel right after you subscribe:</strong> Netflix, Crave, Disney+, Apple TV+, and Paramount+ all let you watch until the end of your paid billing month immediately after cancelling — so you never forget and auto-renew.</li>
+          <li><strong>Use free Canadian library streaming as your permanent baseline:</strong> Most Canadian public library cards include <strong>Kanopy, Hoopla, and PressReader</strong> for $0/month, alongside CBC Gem.</li>
+          <li><strong>Watch out for telco &amp; Apple/Google billing traps:</strong> Check Rogers/Bell/Telus bills and Apple/Google Play Subscriptions for duplicate streaming add-ons you forgot existed.</li>
+        </ol>
+      </div>
+
+      <section class="article-faq" aria-labelledby="faq-heading">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>Do I lose my watchlist when I pause or cancel a streaming service?</h3>
+            <p>Netflix keeps viewing profiles and watchlists for 10 months after cancellation; Disney+, Crave, and Apple TV+ keep your account history ready when you reactivate for a single binge month.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Is annual billing cheaper than rotating monthly?</h3>
+            <p>Annual plans usually save 15–17% (about 2 months free), which only beats rotation if you actively watch that service 10+ months per year. Rotating 2 services at a time typically cuts your bill by 50–65%.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How do provincial taxes apply to streaming in Canada?</h3>
+            <p>Since July 2021, foreign digital streaming services must collect GST/HST (5% to 15%) and provincial sales taxes in BC, SK, MB, and QC on Canadian subscriptions.</p>
+          </div>
+        </div>
+      </section>
+
+      <p class="author-box"><strong>About the author:</strong> <a href="../about/andrew.html">Andrew</a> is a personal finance expert, DIY investor and life optimizer based in Toronto, Canada.</p>
+
+      <section class="related-guides" aria-labelledby="related-heading">
+        <h2 id="related-heading">Keep going</h2>
+        <ul class="related-list">
+          <li><a href="../toolkits/subscriptions.html#free-sample">Free 12-Page Subscription Audit Sample<span>Chapters 1–2, worked example, retention call script, and yearly calendar.</span></a></li>
+          <li><a href="../guides/subscriptions.html">Canadian Subscription & Streaming Guides<span>All 80+ guides to cutting recurring bills in Canada.</span></a></li>
+          <li><a href="../guides/articles/library-pressreader-kanopy-hoopla-canada.html">Free Library Streaming: Kanopy, Hoopla & PressReader<span>Replace paid apps with your Canadian library card.</span></a></li>
+        </ul>
+      </section>
+
+      <div class="disclosure">
+        <p><strong>Disclosure:</strong> Education only, not tax, financial, or legal advice. Default prices reflect standard 2026 Canadian monthly tiers before tax; check each provider for current ad-supported or annual pricing.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid footer-grid-simple">
+      <div class="footer-brand">
+        <a class="footer-wordmark" href="../index.html">
+          <picture><source srcset="../assets/logo-moose-64.webp" type="image/webp"><img src="../assets/logo-moose-64.png" width="32" height="32" alt="" style="display:block;"></picture>
+          Saving Optimizer
+        </a>
+        <p>Practical guides for Canadians who want to keep more of what they earn — without the jargon.</p>
+      </div>
+      <div class="footer-col">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="../guides/index.html">All guides &amp; categories</a></li>
+          <li><a href="../tools/">Free calculators &amp; data tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-footer>Savings toolkits (CA$15 each)</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+          <li><a href="https://www.youtube.com/@SavingOptimizer">YouTube</a></li>
+          <li><a href="../how-we-create-content.html">How we create content</a></li>
+          <li><a href="../privacy.html">Privacy policy</a></li>
+          <li><a href="../terms.html">Terms of use</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Free tools &amp; hubs</h2>
+        <ul>
+          <li><a href="../tools/">All Free Calculators &amp; Tools</a></li>
+          <li><a href="tfsa-room-calculator.html">2027 TFSA Room Calculator</a></li>
+          <li><a href="ontario-hydro-plan-calculator.html">Ontario Hydro Plan Picker</a></li>
+          <li><a href="ccb-rrsp-calculator.html">CCB + RRSP Boost Calculator</a></li>
+          <li><a href="costco-membership-calculator.html">Costco Membership Calculator</a></li>
+          <li><a href="resp-cesg-calculator.html">RESP CESG Catch-Up Calculator</a></li>
+          <li><a href="cdcp-copay-calculator.html">CDCP Dental Co-Pay Calculator</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© 2026 Saving Optimizer. Written for Canadian households.</p>
+      <p class="footer-disclaimer">Education only. Not financial, tax, legal, or insurance advice. <a href="../how-we-create-content.html">How we create content</a>.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js?v=6" defer></script>
+  <script>
+(function () {
+    var boxes = Array.prototype.slice.call(document.querySelectorAll("#str-list input[type='checkbox']"));
+    var elKeep = document.getElementById("str-keep");
+    var elTax = document.getElementById("str-tax");
+    var elExtra = document.getElementById("str-extra");
+    var heroBox = document.getElementById("str-hero");
+    var outSave = document.getElementById("str-save");
+    var outSub = document.getElementById("str-sub");
+    var outCur = document.getElementById("str-cur");
+    var outRot = document.getElementById("str-rot");
+    var outDrop = document.getElementById("str-mo-drop");
+    var out5yr = document.getElementById("str-5yr");
+    var copyBtn = document.getElementById("str-copy");
+    var resetBtn = document.getElementById("str-reset");
+    var msgEl = document.getElementById("str-msg");
+
+    function cad0(n) { return "$" + Math.round(n).toLocaleString("en-CA"); }
+
+    function calc() {
+      var tax = 1 + (parseFloat(elTax.value) || 0.13);
+      var keep = parseInt(elKeep.value, 10) || 2;
+      var extra = Math.max(0, parseFloat(elExtra.value) || 0);
+      var selected = boxes.filter(function (b) { return b.checked; }).map(function (b) { return parseFloat(b.value); });
+
+      var curMo = (selected.reduce(function (a, b) { return a + b; }, 0) + extra) * tax;
+      var curYr = curMo * 12;
+
+      var rotMo;
+      if (selected.length === 0) {
+        rotMo = extra * tax;
+      } else if (selected.length <= keep) {
+        rotMo = curMo;
+      } else {
+        var avgPrice = selected.reduce(function (a, b) { return a + b; }, 0) / selected.length;
+        rotMo = (avgPrice * keep + extra * 0.5) * tax;
+      }
+      var rotYr = rotMo * 12;
+      var saveYr = Math.max(0, curYr - rotYr);
+
+      outSave.textContent = cad0(saveYr) + "/yr";
+      outCur.textContent = cad0(curYr) + "/yr";
+      outRot.textContent = cad0(rotYr) + "/yr";
+      outDrop.textContent = "-" + cad0(saveYr / 12) + "/mo";
+      out5yr.textContent = cad0(saveYr * 5);
+
+      if (selected.length <= keep) {
+        heroBox.classList.add("is-warn");
+        outSub.textContent = "You selected " + selected.length + " service(s) and set rotation to " + keep + " at a time — try rotating down to 1 service or switching a tier to ad-supported.";
+      } else {
+        heroBox.classList.remove("is-warn");
+        var pct = curYr > 0 ? Math.round((saveYr / curYr) * 100) : 0;
+        outSub.textContent = "Rotating " + selected.length + " services down to " + keep + " active per month cuts your streaming bill by " + pct + "% (" + cad0(saveYr / 12) + "/mo back in your budget).";
+      }
+    }
+
+    var PRESETS = {
+      typical:    [0, 1, 2, 3, 8],
+      sports:     [0, 1, 3, 6, 7, 8],
+      everything: [0, 1, 2, 3, 4, 5, 8, 9]
+    };
+
+    document.querySelectorAll("[data-preset]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var idxs = PRESETS[btn.getAttribute("data-preset")];
+        if (!idxs) return;
+        boxes.forEach(function (b, i) { b.checked = idxs.indexOf(i) !== -1; });
+        document.querySelectorAll("[data-preset]").forEach(function (b) { b.classList.toggle("is-active", b === btn); });
+        calc();
+      });
+    });
+
+    boxes.concat([elKeep, elTax, elExtra]).forEach(function (el) {
+      el.addEventListener("input", calc); el.addEventListener("change", calc);
+    });
+
+    resetBtn.addEventListener("click", function () {
+      boxes.forEach(function (b, i) { b.checked = PRESETS.typical.indexOf(i) !== -1; });
+      elKeep.value = "2"; elTax.value = "0.13"; elExtra.value = "0"; msgEl.textContent = ""; calc();
+    });
+
+    copyBtn.addEventListener("click", function () {
+      var mask = boxes.map(function (b, i) { return b.checked ? i : ""; }).filter(function (x) { return x !== ""; }).join(",");
+      var params = new URLSearchParams({ s: mask, k: elKeep.value, t: elTax.value, e: elExtra.value });
+      var url = window.location.origin + window.location.pathname + "?" + params.toString();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () { msgEl.textContent = "Link copied."; }).catch(function () { msgEl.textContent = url; });
+      } else { msgEl.textContent = url; }
+    });
+
+    var qp = new URLSearchParams(window.location.search);
+    if (qp.has("s")) {
+      var set = qp.get("s").split(",");
+      boxes.forEach(function (b, i) { b.checked = set.indexOf(String(i)) !== -1; });
+    }
+    if (qp.has("k")) elKeep.value = qp.get("k");
+    if (qp.has("t")) elTax.value = qp.get("t");
+    if (qp.has("e")) elExtra.value = qp.get("e");
+    calc();
+  })();
+  </script>
+</body>
+</html>

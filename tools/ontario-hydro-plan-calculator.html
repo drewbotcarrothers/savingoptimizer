@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/styles.css?v=9">
+  <link rel="stylesheet" href="../css/styles.css?v=10">
   <link rel="canonical" href="https://savingoptimizer.com/tools/ontario-hydro-plan-calculator.html">
   <meta name="author" content="Andrew">
   <meta name="theme-color" content="#0F7A4B">
@@ -284,9 +284,17 @@
               <button type="button" class="btn btn-ghost" id="h-reset">Reset</button>
               <span class="calc-share-msg" id="h-share-msg" aria-live="polite"></span>
             </div>
+                      <p class="calc-embed-credit">Powered by <a href="https://savingoptimizer.com/tools/ontario-hydro-plan-calculator.html" target="_blank" rel="noopener">Saving Optimizer — Free Canadian Calculators</a></p>
           </div>
         </div>
       </section>
+      <details class="calc-embed-box">
+        <summary>Embed this calculator on your blog or website (free)</summary>
+        <p>Copy and paste this snippet to embed the interactive calculator on any page. Keep the credit link to Saving Optimizer.</p>
+        <textarea class="calc-embed-code" readonly rows="4" aria-label="Calculator embed code">&lt;iframe src="https://savingoptimizer.com/tools/ontario-hydro-plan-calculator.html?embed=1" title="Ontario Hydro Plan Picker (TOU vs ULO vs Tiered)" width="100%" height="820" style="border:1px solid #e5e7eb;border-radius:12px;max-width:860px;" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;p&gt;Calculator by &lt;a href="https://savingoptimizer.com/tools/ontario-hydro-plan-calculator.html"&gt;Saving Optimizer&lt;/a&gt;.&lt;/p&gt;</textarea>
+        <p style="margin-top:0.6rem;"><button type="button" class="btn btn-ghost calc-embed-copy">Copy embed code</button> <span class="calc-share-msg calc-embed-msg" role="status" aria-live="polite"></span></p>
+      </details>
 
       <div class="prose">
         <h2>Official OEB Regulated Price Plan rates (effective Nov 1, 2026)</h2>
@@ -402,7 +410,7 @@
     </div>
   </footer>
 
-  <script src="../js/main.js?v=5" defer></script>
+  <script src="../js/main.js?v=6" defer></script>
   <script>
   (function () {
     "use strict";

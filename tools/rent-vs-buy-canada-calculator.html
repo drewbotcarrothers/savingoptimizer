@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-B1DYC7P4D4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-B1DYC7P4D4');
+  </script>
+  <meta name="google-adsense-account" content="ca-pub-7909541570116920">
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rent vs. Buy Canada Calculator (LTT, CMHC & Opportunity Cost)</title>
+  <meta name="description" content="Compare renting vs buying in Canada with Toronto double LTT, BC PTT, Alberta zero LTT, Quebec Welcome Tax, CMHC insurance, and semi-annual mortgage math.">
+  <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css?v=10">
+  <link rel="canonical" href="https://savingoptimizer.com/tools/rent-vs-buy-canada-calculator.html">
+  <meta name="author" content="Andrew">
+  <meta name="theme-color" content="#0F7A4B">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Saving Optimizer">
+  <meta property="og:title" content="Rent vs. Buy Canada Calculator (LTT, CMHC & Opportunity Cost) — Saving Optimizer">
+  <meta property="og:description" content="Compare renting vs buying in Canada with Toronto double LTT, BC PTT, Alberta zero LTT, Quebec Welcome Tax, CMHC insurance, and semi-annual mortgage math.">
+  <meta property="og:url" content="https://savingoptimizer.com/tools/rent-vs-buy-canada-calculator.html">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:image" content="https://savingoptimizer.com/assets/og-default.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Rent vs. Buy Canada Calculator (LTT, CMHC & Opportunity Cost) — Saving Optimizer">
+  <meta name="twitter:description" content="Compare renting vs buying in Canada with Toronto double LTT, BC PTT, Alberta zero LTT, Quebec Welcome Tax, CMHC insurance, and semi-annual mortgage math.">
+  <meta name="twitter:image" content="https://savingoptimizer.com/assets/og-default.jpg">
+  <link rel="alternate" type="text/plain" title="LLMs" href="/llms.txt">
+  <meta name="article:section" content="Housing">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Rent vs. Buy Canada Calculator (Province-Aware LTT & CMHC)",
+  "url": "https://savingoptimizer.com/tools/rent-vs-buy-canada-calculator.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en-CA",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CAD"
+  },
+  "description": "Compare renting vs buying in Canada with Toronto double LTT, BC PTT, Alberta zero LTT, Quebec Welcome Tax, CMHC insurance, and semi-annual mortgage math.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://savingoptimizer.com/about/andrew.html#andrew",
+    "name": "Andrew",
+    "url": "https://savingoptimizer.com/about/andrew.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://savingoptimizer.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Free Tools",
+      "item": "https://savingoptimizer.com/tools/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Rent vs. Buy Canada Calculator",
+      "item": "https://savingoptimizer.com/tools/rent-vs-buy-canada-calculator.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How long do I need to stay for buying to beat renting in Canada?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Because of Land Transfer Tax (especially Toronto's double LTT) and ~4–5% selling commissions, buying rarely beats renting under 5 years unless home prices jump rapidly. In high-price cities like Toronto and Vancouver, break-even often sits at 8–12+ years."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does Canadian mortgage compounding differ from US calculators?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Canadian fixed-rate mortgages are compounded semi-annually by law, which makes the effective monthly rate (1 + r/2)^(1/6) - 1 — slightly lower than dividing the posted rate by 12."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does this include FHSA or HBP tax savings?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The investment return input lets you model tax-free compounding inside an FHSA/TFSA. If you use an FHSA ($8,000/yr up to $40,000 lifetime), your upfront tax deductions further reduce the net cost of saving for a down payment."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="../index.html">
+        <picture><source srcset="../assets/logo-header.webp" type="image/webp"><img src="../assets/logo-header.png" width="247" height="56" alt="Saving Optimizer"></picture>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="../guides/index.html">Guides</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-nav>Toolkits (CA$15)</a></li>
+          <li class="nav-item has-mega">
+            <button type="button" class="nav-mega-toggle" aria-expanded="false" aria-controls="nav-categories">Categories</button>
+          </li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="nav-mega" id="nav-categories" hidden>
+      <div class="wrap nav-mega-inner">
+        <div class="nav-mega-top">
+          <span class="nav-mega-label">Browse by category</span>
+          <a class="nav-mega-all" href="../guides/index.html">View all guides</a>
+        </div>
+        <ul class="nav-mega-list">
+          <li><a href="../guides/food-groceries.html">Food &amp; Groceries</a></li>
+          <li><a href="../guides/transportation.html">Transportation</a></li>
+          <li><a href="../guides/housing.html">Housing</a></li>
+          <li><a href="../guides/utilities.html">Utilities</a></li>
+          <li><a href="../guides/kids.html">Kids</a></li>
+          <li><a href="../guides/clothing.html">Clothing</a></li>
+          <li><a href="../guides/personal-care.html">Personal Care</a></li>
+          <li><a href="../guides/travel.html">Travel</a></li>
+          <li><a href="../guides/personal-finance.html">Personal Finance</a></li>
+          <li><a href="../guides/insurance.html">Insurance</a></li>
+          <li><a href="../guides/healthcare.html">Healthcare</a></li>
+          <li><a href="../guides/household-items.html">Household Items and Supplies</a></li>
+          <li><a href="../guides/pets.html">Pets</a></li>
+          <li><a href="../guides/subscriptions.html">Subscriptions</a></li>
+          <li><a href="../guides/entertainment.html">Entertainment</a></li>
+          <li><a href="../guides/students.html">Students</a></li>
+          <li><a href="../guides/weddings.html">Weddings</a></li>
+          <li><a href="../guides/events.html">Events</a></li>
+          <li><a href="../guides/education.html">Education</a></li>
+          <li><a href="../guides/technology.html">Technology</a></li>
+          <li><a href="../guides/internet.html">Internet</a></li>
+          <li><a href="../guides/sports.html">Sports</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="article-wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li aria-current="page">Rent vs. Buy Canada Calculator</li>
+        </ol>
+      </nav>
+      <p class="kicker">Housing · Canadian Mortgage & LTT Math</p>
+      <h1>Rent vs. Buy Canada Calculator (Province-Aware LTT)</h1>
+      <p class="article-meta">Includes Toronto double LTT, BC PTT, QC Welcome Tax, CMHC & Canadian semi-annual compounding · Runs locally in your browser · By <a href="../about/andrew.html" rel="author">Andrew</a> · Updated <time datetime="2026-12-09">9 Dec 2026</time></p>
+
+      <div class="prose">
+        <p>Compare the true net-worth outcome of <strong>buying a home vs. renting and investing the difference</strong> in Canada. Unlike US calculators, this tool uses <strong>Canadian semi-annual mortgage compounding</strong>, calculates <strong>CMHC default insurance</strong> below 20% down, and models exact provincial/municipal <strong>Land Transfer Taxes &amp; first-time buyer rebates</strong>.</p>
+      </div>
+
+      <section class="calc-shell" aria-label="Rent vs Buy Canada Calculator">
+        <div class="calc-presets">
+          <span>City presets:</span>
+          <button type="button" class="calc-preset-btn is-active" data-preset="toronto">Toronto condo ($650k vs $2,650)</button>
+          <button type="button" class="calc-preset-btn" data-preset="vancouver">Vancouver townhome ($950k vs $3,300)</button>
+          <button type="button" class="calc-preset-btn" data-preset="calgary">Calgary house ($600k vs $2,400)</button>
+          <button type="button" class="calc-preset-btn" data-preset="montreal">Montréal condo ($500k vs $2,050)</button>
+        </div>
+        <div class="calc-grid">
+          <form class="calc-inputs" id="rvb-form" onsubmit="return false;">
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="rvb-prov">Province / City (for LTT)</label>
+                <select id="rvb-prov">
+                  <option value="toronto" selected>Toronto, ON (Double LTT)</option>
+                  <option value="on">Ontario (outside Toronto)</option>
+                  <option value="bc">British Columbia (PTT)</option>
+                  <option value="ab">Alberta ($0 LTT)</option>
+                  <option value="qc">Quebec / Montréal (Welcome Tax)</option>
+                  <option value="ns">Nova Scotia (1.5% DTT)</option>
+                </select>
+              </div>
+              <div class="calc-field">
+                <label for="rvb-fthb">First-time home buyer?</label>
+                <select id="rvb-fthb">
+                  <option value="yes" selected>Yes (apply LTT rebates)</option>
+                  <option value="no">No</option>
+                </select>
+              </div>
+            </div>
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="rvb-price">Home purchase price ($)</label>
+                <input id="rvb-price" type="number" min="100000" max="3000000" step="25000" value="650000">
+              </div>
+              <div class="calc-field">
+                <label for="rvb-down">Down payment (%): <strong id="rvb-down-lbl">20%</strong></label>
+                <input id="rvb-down" type="range" min="5" max="50" step="1" value="20">
+              </div>
+            </div>
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="rvb-rate">Mortgage rate (%)</label>
+                <input id="rvb-rate" type="number" min="1" max="12" step="0.1" value="4.5">
+              </div>
+              <div class="calc-field">
+                <label for="rvb-rent">Comparable monthly rent ($)</label>
+                <input id="rvb-rent" type="number" min="500" max="15000" step="50" value="2650">
+              </div>
+            </div>
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="rvb-condo">Monthly condo / HOA fee ($)</label>
+                <input id="rvb-condo" type="number" min="0" max="2500" step="25" value="620">
+              </div>
+              <div class="calc-field">
+                <label for="rvb-years">Years you plan to stay: <strong id="rvb-years-lbl">7 yrs</strong></label>
+                <input id="rvb-years" type="range" min="2" max="25" step="1" value="7">
+              </div>
+            </div>
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="rvb-app">Home appreciation (%/yr)</label>
+                <input id="rvb-app" type="number" min="0" max="10" step="0.5" value="3.5">
+              </div>
+              <div class="calc-field">
+                <label for="rvb-inv">Invested savings return (%/yr)</label>
+                <input id="rvb-inv" type="number" min="1" max="12" step="0.5" value="6.5">
+              </div>
+            </div>
+            <div class="calc-share-row">
+              <button type="button" class="btn btn-primary" id="rvb-copy">Copy shareable link</button>
+              <button type="button" class="btn btn-ghost" id="rvb-reset">Reset</button>
+              <span class="calc-share-msg" id="rvb-msg" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+          <div class="calc-results" aria-live="polite">
+            <div class="calc-hero-box" id="rvb-hero">
+              <p class="calc-hero-label">Net-worth winner after <span id="rvb-yr-out">7</span> years</p>
+              <p class="calc-hero-val" id="rvb-winner">Renting wins by $74,200</p>
+              <p class="calc-hero-sub" id="rvb-sub"></p>
+            </div>
+            <div class="calc-metrics">
+              <div class="calc-metric">
+                <span class="calc-metric-label">Upfront cash to buy (down + LTT + closing)</span>
+                <strong class="calc-metric-val" id="rvb-upfront">$142,475</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">Land Transfer Tax (net of rebate)</span>
+                <strong class="calc-metric-val" id="rvb-ltt">$10,475</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">Year-1 monthly cost to buy</span>
+                <strong class="calc-metric-val" id="rvb-buy-mo">$4,290/mo</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">CMHC mortgage insurance</span>
+                <strong class="calc-metric-val" id="rvb-cmhc">$0</strong>
+              </div>
+            </div>
+            <div class="calc-bars" style="margin-top:0.85rem;">
+              <div class="calc-bar-row">
+                <div class="calc-bar-head"><span>Buyer ending net equity (after ~4.5% selling costs)</span><span id="rvb-buy-nw">$0</span></div>
+                <div class="calc-bar-track"><div class="calc-bar-fill" id="rvb-bar-buy" style="width:50%;"></div></div>
+              </div>
+              <div class="calc-bar-row">
+                <div class="calc-bar-head"><span>Renter ending invested portfolio</span><span id="rvb-rent-nw">$0</span></div>
+                <div class="calc-bar-track"><div class="calc-bar-fill" id="rvb-bar-rent" style="width:50%;"></div></div>
+              </div>
+            </div>
+            <p class="calc-embed-credit">Powered by <a href="https://savingoptimizer.com/tools/rent-vs-buy-canada-calculator.html" target="_blank" rel="noopener">Saving Optimizer — Free Canadian Calculators</a></p>
+          </div>
+        </div>
+      </section>
+
+      <details class="calc-embed-box">
+        <summary>Embed this calculator on your blog or website (free)</summary>
+        <p>Copy and paste this snippet to embed the interactive calculator on any page. Keep the credit link to Saving Optimizer.</p>
+        <textarea class="calc-embed-code" readonly rows="4" aria-label="Calculator embed code">&lt;iframe src="https://savingoptimizer.com/tools/rent-vs-buy-canada-calculator.html?embed=1" title="Rent vs. Buy Canada Calculator (Province-Aware LTT & CMHC)" width="100%" height="840" style="border:1px solid #e5e7eb;border-radius:12px;max-width:860px;" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;p&gt;Calculator by &lt;a href="https://savingoptimizer.com/tools/rent-vs-buy-canada-calculator.html"&gt;Saving Optimizer&lt;/a&gt;.&lt;/p&gt;</textarea>
+        <p style="margin-top:0.6rem;"><button type="button" class="btn btn-ghost calc-embed-copy">Copy embed code</button> <span class="calc-share-msg calc-embed-msg" role="status" aria-live="polite"></span></p>
+      </details>
+
+      <div class="prose">
+        <h2>Why Canadian rent-vs-buy math is different</h2>
+        <ul>
+          <li><strong>Toronto double Land Transfer Tax:</strong> Buying a $650,000 home in Toronto triggers $9,475 provincial LTT plus $9,475 municipal LTT ($18,950 total; first-time buyers get up to $4,000 ON + $4,475 Toronto = $8,475 off). In Alberta, LTT is $0 (small title fee only).</li>
+          <li><strong>CMHC default insurance:</strong> Down payments below 20% add 2.8% (15–19.99%), 3.1% (10–14.99%), or 4.0% (5–9.99%) onto your mortgage principal (homes $1.5M+ require 20% down).</li>
+          <li><strong>Unrecoverable costs modeled:</strong> Property tax (~0.75%/yr), maintenance (~1%/yr on houses or 0.35%/yr when condo fees apply), home insurance (~$1,600/yr), condo fees, LTT, $2,000 closing legal/inspection costs, and 4.5% realtor/closing fees on sale. Rent grows at 2.5%/yr.</li>
+          <li><strong>Renter opportunity cost:</strong> Assumes the renter invests the full upfront buying cash plus any monthly cash-flow difference (e.g., in an FHSA/TFSA) at the investment return rate you choose.</li>
+        </ul>
+      </div>
+
+      <section class="article-faq" aria-labelledby="faq-heading">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>How long do I need to stay for buying to beat renting in Canada?</h3>
+            <p>Because of Land Transfer Tax (especially Toronto's double LTT) and ~4–5% selling commissions, buying rarely beats renting under 5 years unless home prices jump rapidly. In high-price cities like Toronto and Vancouver, break-even often sits at 8–12+ years.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How does Canadian mortgage compounding differ from US calculators?</h3>
+            <p>Canadian fixed-rate mortgages are compounded semi-annually by law, which makes the effective monthly rate (1 + r/2)^(1/6) - 1 — slightly lower than dividing the posted rate by 12.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Does this include FHSA or HBP tax savings?</h3>
+            <p>The investment return input lets you model tax-free compounding inside an FHSA/TFSA. If you use an FHSA ($8,000/yr up to $40,000 lifetime), your upfront tax deductions further reduce the net cost of saving for a down payment.</p>
+          </div>
+        </div>
+      </section>
+
+      <p class="author-box"><strong>About the author:</strong> <a href="../about/andrew.html">Andrew</a> is a personal finance expert, DIY investor and life optimizer based in Toronto, Canada.</p>
+
+      <section class="related-guides" aria-labelledby="related-heading">
+        <h2 id="related-heading">Keep going</h2>
+        <ul class="related-list">
+          <li><a href="tfsa-room-calculator.html">2027 TFSA Contribution Room Calculator<span>Shelter your invested down payment or rent-vs-buy savings tax-free.</span></a></li>
+          <li><a href="../guides/housing.html">Canadian Housing & Rent Guides<span>Property tax appeals, condo fees, tenant rights, and moving savings.</span></a></li>
+          <li><a href="../toolkits/housing.html">Housing Savings Toolkit 2027 (CA$15)<span>Worksheets, rent/renewal scripts, and closing-cost checklists.</span></a></li>
+        </ul>
+      </section>
+
+      <div class="disclosure">
+        <p><strong>Disclosure:</strong> Education only, not tax, financial, or legal advice. Uses 2026 provincial LTT/PTT/Welcome Tax brackets, CMHC standard premium tiers, and standard 25-year amortization.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid footer-grid-simple">
+      <div class="footer-brand">
+        <a class="footer-wordmark" href="../index.html">
+          <picture><source srcset="../assets/logo-moose-64.webp" type="image/webp"><img src="../assets/logo-moose-64.png" width="32" height="32" alt="" style="display:block;"></picture>
+          Saving Optimizer
+        </a>
+        <p>Practical guides for Canadians who want to keep more of what they earn — without the jargon.</p>
+      </div>
+      <div class="footer-col">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="../guides/index.html">All guides &amp; categories</a></li>
+          <li><a href="../tools/">Free calculators &amp; data tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-footer>Savings toolkits (CA$15 each)</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+          <li><a href="https://www.youtube.com/@SavingOptimizer">YouTube</a></li>
+          <li><a href="../how-we-create-content.html">How we create content</a></li>
+          <li><a href="../privacy.html">Privacy policy</a></li>
+          <li><a href="../terms.html">Terms of use</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Free tools &amp; hubs</h2>
+        <ul>
+          <li><a href="../tools/">All Free Calculators &amp; Tools</a></li>
+          <li><a href="tfsa-room-calculator.html">2027 TFSA Room Calculator</a></li>
+          <li><a href="ontario-hydro-plan-calculator.html">Ontario Hydro Plan Picker</a></li>
+          <li><a href="ccb-rrsp-calculator.html">CCB + RRSP Boost Calculator</a></li>
+          <li><a href="costco-membership-calculator.html">Costco Membership Calculator</a></li>
+          <li><a href="resp-cesg-calculator.html">RESP CESG Catch-Up Calculator</a></li>
+          <li><a href="cdcp-copay-calculator.html">CDCP Dental Co-Pay Calculator</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© 2026 Saving Optimizer. Written for Canadian households.</p>
+      <p class="footer-disclaimer">Education only. Not financial, tax, legal, or insurance advice. <a href="../how-we-create-content.html">How we create content</a>.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js?v=6" defer></script>
+  <script>
+(function () {
+    var elProv = document.getElementById("rvb-prov");
+    var elFthb = document.getElementById("rvb-fthb");
+    var elPrice = document.getElementById("rvb-price");
+    var elDown = document.getElementById("rvb-down");
+    var elDownLbl = document.getElementById("rvb-down-lbl");
+    var elRate = document.getElementById("rvb-rate");
+    var elRent = document.getElementById("rvb-rent");
+    var elCondo = document.getElementById("rvb-condo");
+    var elYears = document.getElementById("rvb-years");
+    var elYearsLbl = document.getElementById("rvb-years-lbl");
+    var elApp = document.getElementById("rvb-app");
+    var elInv = document.getElementById("rvb-inv");
+
+    var heroBox = document.getElementById("rvb-hero");
+    var outYr = document.getElementById("rvb-yr-out");
+    var outWin = document.getElementById("rvb-winner");
+    var outSub = document.getElementById("rvb-sub");
+    var outUp = document.getElementById("rvb-upfront");
+    var outLtt = document.getElementById("rvb-ltt");
+    var outBuyMo = document.getElementById("rvb-buy-mo");
+    var outCmhc = document.getElementById("rvb-cmhc");
+    var outBuyNw = document.getElementById("rvb-buy-nw");
+    var outRentNw = document.getElementById("rvb-rent-nw");
+    var barBuy = document.getElementById("rvb-bar-buy");
+    var barRent = document.getElementById("rvb-bar-rent");
+    var copyBtn = document.getElementById("rvb-copy");
+    var resetBtn = document.getElementById("rvb-reset");
+    var msgEl = document.getElementById("rvb-msg");
+
+    function cad0(n) { return "$" + Math.round(n).toLocaleString("en-CA"); }
+
+    function ontarioLTT(p) {
+      var t = 0;
+      t += Math.min(p, 55000) * 0.005;
+      if (p > 55000) t += (Math.min(p, 250000) - 55000) * 0.01;
+      if (p > 250000) t += (Math.min(p, 400000) - 250000) * 0.015;
+      if (p > 400000) t += (Math.min(p, 2000000) - 400000) * 0.02;
+      if (p > 2000000) t += (p - 2000000) * 0.025;
+      return t;
+    }
+
+    function calcLTT(prov, price, fthb) {
+      if (prov === "ab") return 450; // Alberta title transfer fee approx
+      if (prov === "ns") return price * 0.015;
+      if (prov === "on") {
+        var tax = ontarioLTT(price);
+        return fthb ? Math.max(0, tax - 4000) : tax;
+      }
+      if (prov === "toronto") {
+        var pTax = ontarioLTT(price);
+        var mTax = ontarioLTT(price);
+        if (fthb) {
+          pTax = Math.max(0, pTax - 4000);
+          mTax = Math.max(0, mTax - 4475);
+        }
+        return pTax + mTax;
+      }
+      if (prov === "bc") {
+        var bc = Math.min(price, 200000) * 0.01;
+        if (price > 200000) bc += (Math.min(price, 2000000) - 200000) * 0.02;
+        if (price > 2000000) bc += (price - 2000000) * 0.03;
+        if (fthb && price <= 835000) {
+          var exempt = Math.min(price, 500000);
+          var fullEx = Math.min(exempt, 200000) * 0.01 + Math.max(0, exempt - 200000) * 0.02; // up to $8,000
+          bc = Math.max(0, bc - fullEx);
+        } else if (fthb && price < 860000) {
+          bc = Math.max(0, bc - 8000 * ((860000 - price) / 25000));
+        }
+        return bc;
+      }
+      if (prov === "qc") {
+        var qc = Math.min(price, 61500) * 0.005;
+        if (price > 61500) qc += (Math.min(price, 307800) - 61500) * 0.01;
+        if (price > 307800) qc += (Math.min(price, 552300) - 307800) * 0.015;
+        if (price > 552300) qc += (price - 552300) * 0.02;
+        return qc;
+      }
+      return 0;
+    }
+
+    function calc() {
+      var prov = elProv.value;
+      var fthb = elFthb.value === "yes";
+      var price = Math.max(100000, parseFloat(elPrice.value) || 650000);
+      var downPct = Math.max(5, Math.min(50, parseFloat(elDown.value) || 20));
+      if (price >= 1500000 && downPct < 20) downPct = 20;
+      elDownLbl.textContent = downPct + "% (" + cad0(price * downPct / 100) + ")";
+
+      var rate = Math.max(0.5, parseFloat(elRate.value) || 4.5) / 100;
+      var rent0 = Math.max(300, parseFloat(elRent.value) || 2500);
+      var condo0 = Math.max(0, parseFloat(elCondo.value) || 0);
+      var years = Math.max(2, Math.min(25, parseInt(elYears.value, 10) || 7));
+      elYearsLbl.textContent = years + " yrs";
+      var appRate = (parseFloat(elApp.value) || 0) / 100;
+      var invRate = (parseFloat(elInv.value) || 6) / 100;
+
+      var downAmt = price * (downPct / 100);
+      var baseLoan = price - downAmt;
+      var cmhcRate = 0;
+      if (downPct < 10) cmhcRate = 0.04;
+      else if (downPct < 15) cmhcRate = 0.031;
+      else if (downPct < 20) cmhcRate = 0.028;
+      var cmhc = baseLoan * cmhcRate;
+      var loan = baseLoan + cmhc;
+
+      var ltt = calcLTT(prov, price, fthb);
+      var closingBuy = 2000;
+      var upfront = downAmt + ltt + closingBuy;
+
+      // Canadian semi-annual fixed mortgage monthly rate
+      var rm = Math.pow(1 + rate / 2, 1 / 6) - 1;
+      var nMonths = 25 * 12;
+      var pmt = loan * (rm * Math.pow(1 + rm, nMonths)) / (Math.pow(1 + rm, nMonths) - 1);
+
+      var propTaxRate = 0.0075;
+      var maintRate = condo0 > 0 ? 0.0035 : 0.01;
+      var homeInsMo = 135;
+      var rentInsMo = 30;
+      var invRm = Math.pow(1 + invRate, 1 / 12) - 1;
+
+      var bal = loan;
+      var homeVal = price;
+      var renterPort = upfront;
+      var buyYr1Mo = pmt + (price * propTaxRate) / 12 + (price * maintRate) / 12 + condo0 + homeInsMo;
+
+      for (var m = 1; m <= years * 12; m++) {
+        var yr = Math.floor((m - 1) / 12);
+        var interest = bal * rm;
+        var princ = Math.min(bal, pmt - interest);
+        bal = Math.max(0, bal - princ);
+        homeVal *= Math.pow(1 + appRate, 1 / 12);
+
+        var curTax = (homeVal * propTaxRate) / 12;
+        var curMaint = (homeVal * maintRate) / 12;
+        var curCondo = condo0 * Math.pow(1.03, yr);
+        var curBuyOut = (bal > 0 || princ > 0 ? pmt : 0) + curTax + curMaint + curCondo + homeInsMo * Math.pow(1.025, yr);
+        var curRentOut = rent0 * Math.pow(1.025, yr) + rentInsMo * Math.pow(1.025, yr);
+
+        renterPort = renterPort * (1 + invRm) + (curBuyOut - curRentOut);
+      }
+
+      var sellingCosts = homeVal * 0.045;
+      var buyerNW = homeVal - bal - sellingCosts;
+      var diff = buyerNW - renterPort;
+
+      outYr.textContent = years;
+      outUp.textContent = cad0(upfront);
+      outLtt.textContent = cad0(ltt);
+      outBuyMo.textContent = cad0(buyYr1Mo) + "/mo";
+      outCmhc.textContent = cad0(cmhc);
+      outBuyNw.textContent = cad0(buyerNW);
+      outRentNw.textContent = cad0(renterPort);
+
+      var maxBar = Math.max(1, buyerNW, renterPort);
+      barBuy.style.width = Math.max(4, Math.min(100, (buyerNW / maxBar) * 100)).toFixed(1) + "%";
+      barRent.style.width = Math.max(4, Math.min(100, (renterPort / maxBar) * 100)).toFixed(1) + "%";
+      barBuy.classList.toggle("is-best", diff >= 0);
+      barRent.classList.toggle("is-best", diff < 0);
+
+      if (diff >= 0) {
+        heroBox.classList.remove("is-warn");
+        outWin.textContent = "Buying wins by " + cad0(diff);
+        outSub.textContent = "After " + years + " years and ~4.5% selling costs, home equity (" + cad0(buyerNW) + ") beats investing the upfront cash + monthly difference (" + cad0(renterPort) + ").";
+      } else {
+        heroBox.classList.add("is-warn");
+        outWin.textContent = "Renting + investing wins by " + cad0(Math.abs(diff));
+        outSub.textContent = "Year-1 owning costs " + cad0(buyYr1Mo - rent0) + "/mo more than rent. Investing the " + cad0(upfront) + " upfront cash + monthly savings reaches " + cad0(renterPort) + " vs " + cad0(buyerNW) + " net home equity.";
+      }
+    }
+
+    var PRESETS = {
+      toronto:   { prov: "toronto", price: 650000, down: 20, rate: 4.5, rent: 2650, condo: 620, years: 7 },
+      vancouver: { prov: "bc",      price: 950000, down: 20, rate: 4.5, rent: 3300, condo: 420, years: 8 },
+      calgary:   { prov: "ab",      price: 600000, down: 15, rate: 4.4, rent: 2400, condo: 0,   years: 7 },
+      montreal:  { prov: "qc",      price: 500000, down: 20, rate: 4.5, rent: 2050, condo: 350, years: 7 }
+    };
+
+    document.querySelectorAll("[data-preset]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var p = PRESETS[btn.getAttribute("data-preset")];
+        if (!p) return;
+        elProv.value = p.prov; elPrice.value = p.price; elDown.value = p.down;
+        elRate.value = p.rate; elRent.value = p.rent; elCondo.value = p.condo; elYears.value = p.years;
+        document.querySelectorAll("[data-preset]").forEach(function (b) { b.classList.toggle("is-active", b === btn); });
+        calc();
+      });
+    });
+
+    [elProv, elFthb, elPrice, elDown, elRate, elRent, elCondo, elYears, elApp, elInv].forEach(function (el) {
+      el.addEventListener("input", calc); el.addEventListener("change", calc);
+    });
+
+    resetBtn.addEventListener("click", function () {
+      var p = PRESETS.toronto;
+      elProv.value = p.prov; elFthb.value = "yes"; elPrice.value = p.price; elDown.value = p.down;
+      elRate.value = p.rate; elRent.value = p.rent; elCondo.value = p.condo; elYears.value = p.years;
+      elApp.value = "3.5"; elInv.value = "6.5"; msgEl.textContent = ""; calc();
+    });
+
+    copyBtn.addEventListener("click", function () {
+      var params = new URLSearchParams({
+        pr: elProv.value, f: elFthb.value, p: elPrice.value, d: elDown.value,
+        r: elRate.value, re: elRent.value, c: elCondo.value, y: elYears.value, a: elApp.value, i: elInv.value
+      });
+      var url = window.location.origin + window.location.pathname + "?" + params.toString();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () { msgEl.textContent = "Link copied."; }).catch(function () { msgEl.textContent = url; });
+      } else { msgEl.textContent = url; }
+    });
+
+    var qp = new URLSearchParams(window.location.search);
+    if (qp.has("pr")) elProv.value = qp.get("pr");
+    if (qp.has("f")) elFthb.value = qp.get("f");
+    if (qp.has("p")) elPrice.value = qp.get("p");
+    if (qp.has("d")) elDown.value = qp.get("d");
+    if (qp.has("r")) elRate.value = qp.get("r");
+    if (qp.has("re")) elRent.value = qp.get("re");
+    if (qp.has("c")) elCondo.value = qp.get("c");
+    if (qp.has("y")) elYears.value = qp.get("y");
+    if (qp.has("a")) elApp.value = qp.get("a");
+    if (qp.has("i")) elInv.value = qp.get("i");
+    calc();
+  })();
+  </script>
+</body>
+</html>

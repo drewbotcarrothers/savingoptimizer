@@ -430,5 +430,37 @@
     });
   }
 
+  /* Embeddable calculator mode (?embed=1) + one-click embed snippet copy */
+  try {
+    var embedParams = new URLSearchParams(window.location.search);
+    if (embedParams.get("embed") === "1") {
+      document.body.classList.add("is-embed");
+    }
+  } catch (e) {}
+
+  document.querySelectorAll(".calc-embed-copy").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var box = btn.closest(".calc-embed-box");
+      var ta = box && box.querySelector(".calc-embed-code");
+      var msg = box && box.querySelector(".calc-embed-msg");
+      if (!ta) return;
+      function done(text) {
+        if (msg) {
+          msg.textContent = text;
+          setTimeout(function () { msg.textContent = ""; }, 2600);
+        }
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(ta.value).then(function () {
+          done("Embed code copied!");
+        }).catch(function () {
+          ta.focus(); ta.select(); done("Select and copy the snippet.");
+        });
+      } else {
+        ta.focus(); ta.select(); done("Select and copy the snippet.");
+      }
+    });
+  });
+
 })();
 

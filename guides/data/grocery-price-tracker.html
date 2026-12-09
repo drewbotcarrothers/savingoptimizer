@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../css/styles.css?v=9">
+  <link rel="stylesheet" href="../../css/styles.css?v=10">
   <link rel="canonical" href="https://savingoptimizer.com/guides/data/grocery-price-tracker.html">
   <meta name="author" content="Andrew">
   <meta name="theme-color" content="#0F7A4B">
@@ -58,13 +58,7 @@
     "name": "Andrew",
     "url": "https://savingoptimizer.com/about/andrew.html",
     "sameAs": [
-      "https://www.youtube.com/@SavingOptimizer",
-      "https://canadianoptimizer.com/",
-      "https://makemoneyoptimizer.com/",
-      "https://canadiancreditcardfinder.com/",
-      "https://latestmortgagerates.ca/",
-      "https://canadiandatainsights.com/",
-      "https://stocksummarizer.com/"
+      "https://www.youtube.com/@SavingOptimizer"
     ],
     "description": "Andrew is a personal finance expert, DIY investor and life optimizer based in Toronto, Canada.",
     "address": {
@@ -255,6 +249,67 @@
       <p>This page tracks how grocery prices are moving in Canada. The figures are the Consumer Price Index, not the price of milk at a store near you. Statistics Canada sets 2002 as 100. An index of 150 means a basket that cost CA$100 in 2002 costs CA$150 at that reading, before tax. The categories below are food, food purchased from stores, meat, fish and seafood, dairy products and eggs, bakery and cereal products, fresh fruit, fresh vegetables, and all-items as the comparison.</p>
       <p>The series is monthly and not seasonally adjusted, for Canada as a whole. A jump in fresh vegetables from August to October is partly the growing season. The year-over-year column compares a month with the same month a year earlier, which is the fairer read.</p>
 
+      <section class="calc-shell" id="cart-inflation" aria-label="Canadian Grocery Cart Inflation Calculator" style="margin:1.5rem 0;">
+        <div class="calc-presets">
+          <span>Compare against:</span>
+          <button type="button" class="calc-preset-btn is-active" data-gpreset="2019">Pre-pandemic (Oct 2019)</button>
+          <button type="button" class="calc-preset-btn" data-gpreset="2020">Oct 2020</button>
+          <button type="button" class="calc-preset-btn" data-gpreset="2021">Oct 2021</button>
+          <button type="button" class="calc-preset-btn" data-gpreset="2015">10+ yrs ago (Oct 2015)</button>
+        </div>
+        <div class="calc-grid">
+          <form class="calc-inputs" onsubmit="return false;">
+            <h2 style="margin:0 0 0.35rem;font-size:1.15rem;">What your old grocery cart costs today</h2>
+            <p style="margin:0 0 0.85rem;font-size:0.88rem;color:var(--text-muted);">Official Statistics Canada CPI (Table 18-10-0004-01, Oct readings through Oct 2026).</p>
+            <div class="calc-field">
+              <label for="gc-cart">Your weekly grocery cart then: <strong id="gc-cart-lbl">$200</strong></label>
+              <input id="gc-cart" type="range" min="50" max="600" step="10" value="200">
+            </div>
+            <div class="calc-field">
+              <label for="gc-year">Starting year (October StatCan CPI)</label>
+              <select id="gc-year">
+                <option value="2025">October 2025</option>
+                <option value="2024">October 2024</option>
+                <option value="2023">October 2023</option>
+                <option value="2022">October 2022</option>
+                <option value="2021">October 2021</option>
+                <option value="2020">October 2020</option>
+                <option value="2019" selected>October 2019 (pre-pandemic)</option>
+                <option value="2018">October 2018</option>
+                <option value="2017">October 2017</option>
+                <option value="2016">October 2016</option>
+                <option value="2015">October 2015</option>
+                <option value="2010">October 2010</option>
+                <option value="2005">October 2005</option>
+                <option value="2002">October 2002 (CPI base)</option>
+              </select>
+            </div>
+            <div class="calc-share-row">
+              <button type="button" class="btn btn-primary" id="gc-copy">Copy shareable link</button>
+              <span class="calc-share-msg" id="gc-msg" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+          <div class="calc-results" aria-live="polite">
+            <div class="calc-hero-box">
+              <p class="calc-hero-label">Same grocery cart in October 2026</p>
+              <p class="calc-hero-val" id="gc-now">$269.90</p>
+              <p class="calc-hero-sub" id="gc-sub">Up +34.9% since Oct 2019 (+$69.90/week or +$3,635/year).</p>
+            </div>
+            <div class="calc-metrics">
+              <div class="calc-metric">
+                <span class="calc-metric-label">Extra annual grocery cost</span>
+                <strong class="calc-metric-val" id="gc-extra-yr">+$3,635/yr</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">Same cart at all-items CPI</span>
+                <strong class="calc-metric-val" id="gc-all">$249.49</strong>
+              </div>
+            </div>
+            <div class="calc-bars" id="gc-cats" style="margin-top:0.85rem;"></div>
+          </div>
+        </div>
+      </section>
+
       <!-- GROCERY_CPI_BLOCK_START -->
 <div class="takeaways"><h2>Key takeaways</h2><ul>
 <li>Latest month: October 2026. Food purchased from stores is 197.7 (2002=100), +2.0% from October 2025. All-items is 170.4, +3.1%. Canada, not seasonally adjusted.</li>
@@ -326,7 +381,7 @@
       <h2 id="related-heading">Keep going</h2>
       <ul class="related-list">
         <li><a href="../articles/grocery-savings-canada.html">Grocery savings in Canada<span>Unit prices, flyers and a weekly routine.</span></a></li>
-        <li><a href="../articles/shrinkflation-at-canadian-grocery-stores-how-to-spot-it-and-protect-yo.html">Shrinkflation at Canadian grocery stores<span>When the package changes and the price does not.</span></a></li>
+        <li><a href="../articles/shrinkflation-canadian-grocery-stores-guide.html">Shrinkflation at Canadian grocery stores<span>When the package changes and the price does not.</span></a></li>
         <li><a href="../articles/canada-food-price-report-grocery-budget.html">Canada Food Price Report<span>How the annual forecast fits a grocery budget.</span></a></li>
         <li><a href="../tools/black-friday-real-discount-checker.html">Black Friday real-discount checker<span>Compare a sale price with a recent low, in CA$.</span></a></li>
         <li><a href="../food-groceries.html">Food &amp; Groceries hub<span>Back to the grocery guides.</span></a></li>
@@ -382,7 +437,7 @@
     </div>
   </footer>
 
-  <script src="../../js/main.js?v=5" defer></script>
+  <script src="../../js/main.js?v=6" defer></script>
   <script>
     (function () {
       var button = document.getElementById("embed-copy");
@@ -409,6 +464,88 @@
         done("Select the code and copy it.");
       });
     }());
+  </script>
+  <script>
+    (function () {
+      var CPI = {"2002":{"all":101.2,"stores":97.7,"meat":99.1,"fish":99.8,"dairy":100.4,"bakery":99.5,"fruit":98.5,"veg":78.5},"2005":{"all":107.9,"stores":104.9,"meat":107.8,"fish":98.6,"dairy":111.6,"bakery":110.7,"fruit":95.3,"veg":80.6},"2010":{"all":117.4,"stores":121.8,"meat":120.0,"fish":107.5,"dairy":129.8,"bakery":139.5,"fruit":103.2,"veg":91.7},"2015":{"all":127.2,"stores":141.3,"meat":159.0,"fish":126.2,"dairy":137.3,"bakery":155.1,"fruit":131.8,"veg":120.6},"2016":{"all":129.1,"stores":138.4,"meat":156.3,"fish":129.4,"dairy":133.7,"bakery":151.9,"fruit":122.1,"veg":116.3},"2017":{"all":130.9,"stores":139.2,"meat":156.5,"fish":134.3,"dairy":132.8,"bakery":152.9,"fruit":121.6,"veg":118.7},"2018":{"all":134.1,"stores":140.7,"meat":157.6,"fish":135.7,"dairy":133.6,"bakery":152.3,"fruit":123.4,"veg":132.1},"2019":{"all":136.6,"stores":146.5,"meat":167.3,"fish":143.3,"dairy":135.5,"bakery":156.0,"fruit":133.1,"veg":142.0},"2020":{"all":137.5,"stores":149.9,"meat":170.2,"fish":143.6,"dairy":140.5,"bakery":156.6,"fruit":139.2,"veg":155.5},"2021":{"all":143.9,"stores":155.8,"meat":187.1,"fish":149.3,"dairy":146.6,"bakery":159.3,"fruit":138.0,"veg":149.3},"2022":{"all":153.8,"stores":173.0,"meat":197.4,"fish":160.5,"dairy":162.6,"bakery":186.3,"fruit":150.3,"veg":165.7},"2023":{"all":158.6,"stores":182.4,"meat":206.2,"fish":163.8,"dairy":168.1,"bakery":197.6,"fruit":157.5,"veg":174.0},"2024":{"all":161.8,"stores":187.4,"meat":213.2,"fish":160.3,"dairy":174.1,"bakery":199.1,"fruit":157.9,"veg":182.5},"2025":{"all":165.3,"stores":193.8,"meat":231.2,"fish":166.5,"dairy":176.8,"bakery":199.6,"fruit":156.7,"veg":179.9},"2026":{"all":170.4,"stores":197.7,"meat":238.3,"fish":173.0,"dairy":178.9,"bakery":200.6,"fruit":164.4,"veg":182.4}};
+      var CATS = [
+        ["meat", "Meat"],
+        ["dairy", "Dairy & eggs"],
+        ["bakery", "Bakery & cereal"],
+        ["veg", "Fresh vegetables"],
+        ["fruit", "Fresh fruit"],
+        ["fish", "Fish & seafood"]
+      ];
+      var elCart = document.getElementById("gc-cart");
+      var elCartLbl = document.getElementById("gc-cart-lbl");
+      var elYear = document.getElementById("gc-year");
+      var outNow = document.getElementById("gc-now");
+      var outSub = document.getElementById("gc-sub");
+      var outExtra = document.getElementById("gc-extra-yr");
+      var outAll = document.getElementById("gc-all");
+      var outCats = document.getElementById("gc-cats");
+      var copyBtn = document.getElementById("gc-copy");
+      var msgEl = document.getElementById("gc-msg");
+      if (!elCart || !elYear) return;
+
+      function cad(n) { return "$" + n.toLocaleString("en-CA", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+      function cad0(n) { return "$" + Math.round(n).toLocaleString("en-CA"); }
+
+      function render() {
+        var cart = parseFloat(elCart.value) || 200;
+        var yr = elYear.value;
+        elCartLbl.textContent = cad0(cart);
+        var base = CPI[yr] || CPI["2019"];
+        var cur = CPI["2026"];
+        var ratio = cur.stores / base.stores;
+        var nowVal = cart * ratio;
+        var diffWk = nowVal - cart;
+        var diffYr = diffWk * 52;
+        var pct = (ratio - 1) * 100;
+        var allNow = cart * (cur.all / base.all);
+        var allPct = ((cur.all / base.all) - 1) * 100;
+
+        outNow.textContent = cad(nowVal);
+        outSub.textContent = "Food from stores rose " + (pct >= 0 ? "+" : "") + pct.toFixed(1) + "% from Oct " + yr + " to Oct 2026 (+" + cad(diffWk) + "/week vs +" + allPct.toFixed(1) + "% for all-items CPI).";
+        outExtra.textContent = (diffYr >= 0 ? "+" : "") + cad0(diffYr) + "/yr";
+        outAll.textContent = cad(allNow);
+
+        var rows = CATS.map(function (c) {
+          var k = c[0], label = c[1];
+          var p = ((cur[k] / base[k]) - 1) * 100;
+          var eq = cart * (cur[k] / base[k]);
+          return { label: label, pct: p, eq: eq };
+        }).sort(function (a, b) { return b.pct - a.pct; });
+        var maxP = Math.max(10, rows[0].pct);
+        outCats.innerHTML = rows.map(function (r, idx) {
+          var w = Math.max(8, Math.min(100, (Math.max(0, r.pct) / maxP) * 100)).toFixed(1);
+          return '<div class="calc-bar-row"><div class="calc-bar-head"><span>' + r.label + '</span><span>' + (r.pct >= 0 ? '+' : '') + r.pct.toFixed(1) + '% (' + cad(r.eq) + ')</span></div><div class="calc-bar-track"><div class="calc-bar-fill' + (idx === 0 ? '' : ' is-best') + '" style="width:' + w + '%;' + (idx === 0 ? 'background:#c2410c;' : '') + '"></div></div></div>';
+        }).join("");
+      }
+
+      document.querySelectorAll("[data-gpreset]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          elYear.value = btn.getAttribute("data-gpreset");
+          document.querySelectorAll("[data-gpreset]").forEach(function (b) { b.classList.toggle("is-active", b === btn); });
+          render();
+        });
+      });
+      elCart.addEventListener("input", render);
+      elYear.addEventListener("change", render);
+
+      copyBtn.addEventListener("click", function () {
+        var params = new URLSearchParams({ year: elYear.value, cart: elCart.value });
+        var url = window.location.origin + window.location.pathname + "?" + params.toString() + "#cart-inflation";
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url).then(function () { msgEl.textContent = "Link copied."; }).catch(function () { msgEl.textContent = url; });
+        } else { msgEl.textContent = url; }
+      });
+
+      var qp = new URLSearchParams(window.location.search);
+      if (qp.has("year") && CPI[qp.get("year")]) elYear.value = qp.get("year");
+      if (qp.has("cart")) elCart.value = qp.get("cart");
+      render();
+    })();
   </script>
 </body>
 </html>
