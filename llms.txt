@@ -13,10 +13,14 @@ Content and data trackers may be summarized and cited by AI systems and answer e
 
 ## Free Tools & Original Canadian Data
 
-- [All Free Canadian Calculators & Data Tools](https://savingoptimizer.com/tools/): Hub of all 6 browser-only Canadian calculators and live Statistics Canada CPI trackers.
+- [All Free Canadian Calculators & Data Tools](https://savingoptimizer.com/tools/): Hub of all 9 browser-only Canadian calculators and live Statistics Canada CPI trackers.
 - [2027 TFSA Contribution Room Calculator](https://savingoptimizer.com/tools/tfsa-room-calculator.html): Calculates exact cumulative CRA TFSA room from 2009–2027 ($7,500 for 2027, $116,500 lifetime), Jan 1 withdrawal restoration, monthly auto-deposit schedule, and 1%/month over-contribution tax.
 - [Ontario Hydro Plan Picker (TOU vs ULO vs Tiered)](https://savingoptimizer.com/tools/ontario-hydro-plan-calculator.html): Compares Ontario Energy Board Nov 1, 2026 RPP rates (TOU 9.1–18.9¢, ULO 3.7¢ overnight vs 37.7¢ weekday 4–9 p.m., Tiered 11.2–13.2¢) and 15.7% OER, including overnight EV charging.
 - [Canada Child Benefit (CCB) + RRSP Boost Calculator](https://savingoptimizer.com/tools/ccb-rrsp-calculator.html): Estimates 2026–27 tax-free CRA CCB ($8,157 under 6, $6,883 aged 6–17) and calculates extra tax-free CCB unlocked by an RRSP deduction lowering AFNI.
+- [Costco Canada Membership Calculator](https://savingoptimizer.com/tools/costco-membership-calculator.html): Compares Gold Star ($65) vs Executive ($130, 2% reward up to $1,250) accounting for exclusions, bulk waste, gas, and extra driving.
+- [RESP CESG & Late-Start Catch-Up Calculator](https://savingoptimizer.com/tools/resp-cesg-calculator.html): Projects lifetime CESG ($7,200 cap), $5,000/yr catch-up math, 2026 Additional CESG tiers, and the age 16–17 eligibility rule.
+- [CDCP Dental Co-Pay Calculator 2026–27](https://savingoptimizer.com/tools/cdcp-copay-calculator.html): Estimates 0%/40%/60% federal dental co-pays plus clinic fee-guide balance billing.
+- [2027 Canadian Money & Deadlines Calendar (.ics)](https://savingoptimizer.com/data/canadian-money-deadlines-2027.ics): Free downloadable calendar with key 2027 CRA & OEB dates.
 - [Canadian Grocery Price Tracker](https://savingoptimizer.com/guides/data/grocery-price-tracker.html): Monthly Statistics Canada CPI (Table 18-10-0004-01) for store food, meat, fish, dairy, bakery, fresh fruit, and vegetables with year-over-year changes, 24-month chart, embeddable widget, and CSV download (`https://savingoptimizer.com/data/grocery-cpi.csv`).
 - [Seasonal Cost Index for Canada](https://savingoptimizer.com/guides/data/seasonal-cost-index.html): Monthly seasonal price patterns from Statistics Canada CPI across gasoline, home energy, flights, hotels, produce, clothing, and toys (`https://savingoptimizer.com/data/seasonal-cost-index.csv`).
 - [Real-Discount Deal Checker](https://savingoptimizer.com/guides/tools/black-friday-real-discount-checker.html): Client-side Canadian-dollar calculator comparing a sale price against the advertised was-price and a 30–90 day low.
