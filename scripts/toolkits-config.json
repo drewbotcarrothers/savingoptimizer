@@ -180,7 +180,7 @@
  "lead_magnet": {
   "_note": "Provider: Hostinger Reach, the same provider latestmortgagerates.ca uses. The sign-up block stays hidden, and no Reach script loads, until reach_form_id AND sender_mailing_address are both set. Create the form in Reach (Forms > embedded form, consent checkbox UNTICKED by default, double opt-in on, savingoptimizer.com verified as a sending domain) and paste its data-reach-form ID here. form_action is only a fallback for a plain HTML form provider.",
   "provider": "hostinger-reach",
-  "reach_form_id": "",
+  "reach_form_id": "262b1e6c-6372-4b13-9f5e-640ca857f490",
   "reach_embed_src": "https://cdn-reach.hostinger.com/js/embed.js",
   "form_action": "",
   "method": "post",
@@ -191,7 +191,7 @@
   "sample_title": "Free sample: Subscriptions Savings Toolkit 2027 (excerpt)",
   "sender_name": "Saving Optimizer (Andrew)",
   "sender_email": "contact@savingoptimizer.com",
-  "sender_mailing_address": ""
+  "sender_mailing_address": "427 Clendenan Avenue"
  },
  "downloads_note": "Google Drive links, Anyone-with-link Viewer. folder_url opens the SKU folder; zip_url downloads the zip directly. Generated into toolkits/lib/toolkit-data.php.",
  "downloads": {
