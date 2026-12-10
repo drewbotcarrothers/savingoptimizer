@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-B1DYC7P4D4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-B1DYC7P4D4');
+  </script>
+  <meta name="google-adsense-account" content="ca-pub-7909541570116920">
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Auto Insurance Claim vs. Pay Out of Pocket Calculator (Canada)</title>
+  <meta name="description" content="Should you file an at-fault car insurance claim in Canada or pay out of pocket? Compare 6-year premium surcharges vs. repair cost & deductible savings.">
+  <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css?v=11">
+  <link rel="canonical" href="https://savingoptimizer.com/tools/auto-insurance-claim-deductible-calculator.html">
+  <meta name="author" content="Andrew">
+  <meta name="theme-color" content="#0F7A4B">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Saving Optimizer">
+  <meta property="og:title" content="Auto Insurance Claim vs. Pay Out of Pocket Calculator (Canada) — Saving Optimizer">
+  <meta property="og:description" content="Should you file an at-fault car insurance claim in Canada or pay out of pocket? Compare 6-year premium surcharges vs. repair cost & deductible savings.">
+  <meta property="og:url" content="https://savingoptimizer.com/tools/auto-insurance-claim-deductible-calculator.html">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:image" content="https://savingoptimizer.com/assets/og-default.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Auto Insurance Claim vs. Pay Out of Pocket Calculator (Canada) — Saving Optimizer">
+  <meta name="twitter:description" content="Should you file an at-fault car insurance claim in Canada or pay out of pocket? Compare 6-year premium surcharges vs. repair cost & deductible savings.">
+  <meta name="twitter:image" content="https://savingoptimizer.com/assets/og-default.jpg">
+  <link rel="alternate" type="text/plain" title="LLMs" href="/llms.txt">
+  <meta name="article:section" content="Insurance">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Auto Insurance Deductible & Claim Break-Even Calculator (Canada)",
+  "url": "https://savingoptimizer.com/tools/auto-insurance-claim-deductible-calculator.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en-CA",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CAD"
+  },
+  "description": "Should you file an at-fault car insurance claim in Canada or pay out of pocket? Compare 6-year premium surcharges vs. repair cost & deductible savings.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://savingoptimizer.com/about/andrew.html#andrew",
+    "name": "Andrew",
+    "url": "https://savingoptimizer.com/about/andrew.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://savingoptimizer.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Free Tools",
+      "item": "https://savingoptimizer.com/tools/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Auto Claim vs. Out-of-Pocket Calculator",
+      "item": "https://savingoptimizer.com/tools/auto-insurance-claim-deductible-calculator.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How long does an at-fault accident stay on my Canadian insurance record?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In Ontario, Alberta, and BC, insurers typically rate an at-fault collision for 6 years (some insurers surcharge gradually less in years 4–6, which our calculator models using a realistic step-down decay!)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a comprehensive claim (cracked windshield, hail, theft) raise my rates?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usually not on a single claim, because comprehensive claims are not-at-fault — though multiple comprehensive claims in 3 years can still lead to higher deductibles or non-renewal."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What about Ontario's Direct Compensation Property Damage (DCPD) when I'm NOT at fault?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not-at-fault collisions under DCPD do not trigger an at-fault surcharge — always file when another insured driver caused the crash."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="../index.html">
+        <picture><source srcset="../assets/logo-header.webp" type="image/webp"><img src="../assets/logo-header.png" width="247" height="56" alt="Saving Optimizer"></picture>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="../guides/index.html">Guides</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-nav>Toolkits (CA$15)</a></li>
+          <li class="nav-item has-mega">
+            <button type="button" class="nav-mega-toggle" aria-expanded="false" aria-controls="nav-categories">Categories</button>
+          </li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="nav-mega" id="nav-categories" hidden>
+      <div class="wrap nav-mega-inner">
+        <div class="nav-mega-top">
+          <span class="nav-mega-label">Browse by category</span>
+          <a class="nav-mega-all" href="../guides/index.html">View all guides</a>
+        </div>
+        <ul class="nav-mega-list">
+          <li><a href="../guides/food-groceries.html">Food &amp; Groceries</a></li>
+          <li><a href="../guides/transportation.html">Transportation</a></li>
+          <li><a href="../guides/housing.html">Housing</a></li>
+          <li><a href="../guides/utilities.html">Utilities</a></li>
+          <li><a href="../guides/kids.html">Kids</a></li>
+          <li><a href="../guides/clothing.html">Clothing</a></li>
+          <li><a href="../guides/personal-care.html">Personal Care</a></li>
+          <li><a href="../guides/travel.html">Travel</a></li>
+          <li><a href="../guides/personal-finance.html">Personal Finance</a></li>
+          <li><a href="../guides/insurance.html">Insurance</a></li>
+          <li><a href="../guides/healthcare.html">Healthcare</a></li>
+          <li><a href="../guides/household-items.html">Household Items and Supplies</a></li>
+          <li><a href="../guides/pets.html">Pets</a></li>
+          <li><a href="../guides/subscriptions.html">Subscriptions</a></li>
+          <li><a href="../guides/entertainment.html">Entertainment</a></li>
+          <li><a href="../guides/students.html">Students</a></li>
+          <li><a href="../guides/weddings.html">Weddings</a></li>
+          <li><a href="../guides/events.html">Events</a></li>
+          <li><a href="../guides/education.html">Education</a></li>
+          <li><a href="../guides/technology.html">Technology</a></li>
+          <li><a href="../guides/internet.html">Internet</a></li>
+          <li><a href="../guides/sports.html">Sports</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="article-wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li aria-current="page">Auto Claim vs. Out-of-Pocket Calculator</li>
+        </ol>
+      </nav>
+      <p class="kicker">Insurance · Canadian At-Fault Surcharge Math</p>
+      <h1>Canadian Auto Insurance Claim vs. Pay Out of Pocket Calculator</h1>
+      <p class="article-meta">Models 6-year at-fault surcharge (+25%–50%/yr) & raising deductibles ($500 → $1,000/$2,000) · Runs locally in your browser · By <a href="../about/andrew.html" rel="author">Andrew</a> · Updated <time datetime="2026-12-10">10 Dec 2026</time></p>
+
+      <div class="prose">
+        <p>Filing a $1,600 at-fault fender-bender claim without accident forgiveness can hike your Canadian auto insurance by <strong>30%–50% for up to 6 years</strong> — costing $4,000+ to collect $1,100 after your deductible. Run the exact math before calling your insurer.</p>
+      </div>
+
+      <section class="calc-shell" aria-label="Auto Insurance Claim vs Out of Pocket Calculator">
+        <div class="calc-presets">
+          <span>Accident scenarios:</span>
+          <button type="button" class="calc-preset-btn is-active" data-preset="minor">Minor bumper ($1,800 repair, no forgiveness)</button>
+          <button type="button" class="calc-preset-btn" data-preset="mid">Moderate damage ($4,500 repair)</button>
+          <button type="button" class="calc-preset-btn" data-preset="forgive">With Accident Forgiveness ($1,800)</button>
+        </div>
+        <div class="calc-grid">
+          <form class="calc-inputs" id="ac-form" onsubmit="return false;">
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="ac-rep">Total repair quote ($)</label>
+                <input id="ac-rep" type="number" min="200" max="25000" step="100" value="1800">
+              </div>
+              <div class="calc-field">
+                <label for="ac-ded">Your collision deductible ($)</label>
+                <select id="ac-ded">
+                  <option value="250">$250</option>
+                  <option value="500" selected>$500</option>
+                  <option value="1000">$1,000</option>
+                  <option value="2000">$2,000</option>
+                </select>
+              </div>
+            </div>
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="ac-prem">Current annual auto premium ($/yr)</label>
+                <input id="ac-prem" type="number" min="600" max="10000" step="100" value="2200">
+              </div>
+              <div class="calc-field">
+                <label for="ac-hike">Est. at-fault renewal jump (%): <strong id="ac-hike-lbl">35%</strong></label>
+                <input id="ac-hike" type="range" min="0" max="60" step="5" value="35">
+              </div>
+            </div>
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="ac-yrs">Years surcharge stays on record</label>
+                <select id="ac-yrs">
+                  <option value="3">3 years</option>
+                  <option value="5">5 years</option>
+                  <option value="6" selected>6 years (typical ON/AB/BC)</option>
+                </select>
+              </div>
+              <div class="calc-field">
+                <label for="ac-forgive">Accident forgiveness endorsement?</label>
+                <select id="ac-forgive">
+                  <option value="no" selected>No</option>
+                  <option value="yes">Yes (stays with current insurer)</option>
+                </select>
+              </div>
+            </div>
+            <div class="calc-share-row">
+              <button type="button" class="btn btn-primary" id="ac-copy">Copy shareable link</button>
+              <button type="button" class="btn btn-ghost" id="ac-reset">Reset</button>
+              <span class="calc-share-msg" id="ac-msg" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+          <div class="calc-results" aria-live="polite">
+            <div class="calc-hero-box is-warn" id="ac-hero">
+              <p class="calc-hero-label">Cheaper move (6-year total cost)</p>
+              <p class="calc-hero-val" id="ac-win">Pay out of pocket (save $2,165)</p>
+              <p class="calc-hero-sub" id="ac-sub"></p>
+            </div>
+            <div class="calc-metrics">
+              <div class="calc-metric">
+                <span class="calc-metric-label">Insurer net payout (repair − deductible)</span>
+                <strong class="calc-metric-val" id="ac-pay">$1,300</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">True cost of filing (deductible + surcharges)</span>
+                <strong class="calc-metric-val" id="ac-tot-claim">$3,965</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">Break-even repair threshold to claim</span>
+                <strong class="calc-metric-val" id="ac-be">$3,965</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">Est. annual savings raising ded. $500→$1,000</span>
+                <strong class="calc-metric-val" id="ac-ded-save">~$176/yr (2.8 yr payback)</strong>
+              </div>
+            </div>
+            <p class="calc-embed-credit">Powered by <a href="https://savingoptimizer.com/tools/auto-insurance-claim-deductible-calculator.html" target="_blank" rel="noopener">Saving Optimizer — Free Canadian Calculators</a></p>
+          </div>
+        </div>
+      </section>
+
+      <details class="calc-embed-box">
+        <summary>Embed this calculator on your blog or website (free)</summary>
+        <p>Copy and paste this snippet to embed the interactive calculator on any page. Keep the credit link to Saving Optimizer.</p>
+        <textarea class="calc-embed-code" readonly rows="4" aria-label="Calculator embed code">&lt;iframe src="https://savingoptimizer.com/tools/auto-insurance-claim-deductible-calculator.html?embed=1" title="Auto Insurance Deductible & Claim Break-Even Calculator (Canada)" width="100%" height="800" style="border:1px solid #e5e7eb;border-radius:12px;max-width:860px;" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;p&gt;Calculator by &lt;a href="https://savingoptimizer.com/tools/auto-insurance-claim-deductible-calculator.html"&gt;Saving Optimizer&lt;/a&gt;.&lt;/p&gt;</textarea>
+        <p style="margin-top:0.6rem;"><button type="button" class="btn btn-ghost calc-embed-copy">Copy embed code</button> <span class="calc-share-msg calc-embed-msg" role="status" aria-live="polite"></span></p>
+      </details>
+
+      <div class="prose">
+        <h2>Important Canadian legal &amp; insurance caveats</h2>
+        <ul>
+          <li><strong>Single-vehicle property damage only:</strong> Never settle "off the books" if another driver, pedestrian, or injury is involved — statutory reporting rules and hidden bodily-injury lawsuits make filing essential when third parties are involved.</li>
+          <li><strong>The Accident Forgiveness lock-in trap:</strong> Accident forgiveness only protects your rate with your <em>current</em> insurer — the at-fault crash still goes on your AutoPlus report, so switching insurers later will trigger the full surcharge!</li>
+          <li><strong>Deductible sweet spot:</strong> Moving from a $500 to $1,000 collision/comprehensive deductible typically cuts your annual Canadian premium by 6%–10% (~$150–$220/yr), paying back the extra $500 risk in ~2.5–3 years.</li>
+        </ul>
+      </div>
+
+      <section class="article-faq" aria-labelledby="faq-heading">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>How long does an at-fault accident stay on my Canadian insurance record?</h3>
+            <p>In Ontario, Alberta, and BC, insurers typically rate an at-fault collision for 6 years (some insurers surcharge gradually less in years 4–6, which our calculator models using a realistic step-down decay!).</p>
+          </div>
+          <div class="faq-item">
+            <h3>Does a comprehensive claim (cracked windshield, hail, theft) raise my rates?</h3>
+            <p>Usually not on a single claim, because comprehensive claims are not-at-fault — though multiple comprehensive claims in 3 years can still lead to higher deductibles or non-renewal.</p>
+          </div>
+          <div class="faq-item">
+            <h3>What about Ontario's Direct Compensation Property Damage (DCPD) when I'm NOT at fault?</h3>
+            <p>Not-at-fault collisions under DCPD do not trigger an at-fault surcharge — always file when another insured driver caused the crash.</p>
+          </div>
+        </div>
+      </section>
+
+      <p class="author-box"><strong>About the author:</strong> <a href="../about/andrew.html">Andrew</a> is a personal finance expert, DIY investor and life optimizer based in Toronto, Canada.</p>
+
+      <section class="related-guides" aria-labelledby="related-heading">
+        <h2 id="related-heading">Keep going</h2>
+        <ul class="related-list">
+          <li><a href="../guides/articles/affinity-group-auto-home-insurance-discounts-canada.html">Affinity Group Auto Insurance Discounts<span>Cut your base Canadian auto premium by 15%–35% before renewal.</span></a></li>
+          <li><a href="../guides/articles/auto-repair-savings-canada-rockauto-independent-shop.html">Cut Canadian Auto Repair Bills 40%–60%<span>Lower your out-of-pocket repair quote using independent body/mechanic shops.</span></a></li>
+          <li><a href="../guides/articles/raise-deductible-home-insurance-canada-save.html">Raising Home Insurance Deductibles<span>Apply the exact same break-even math to your home/tenant policy.</span></a></li>
+        </ul>
+      </section>
+
+      <div class="disclosure">
+        <p><strong>Disclosure:</strong> Education only, not tax, financial, or legal advice. Models a realistic Canadian at-fault surcharge that peaks in years 1–3 and steps down linearly over years 4–6; exact rating rules vary by insurer and province.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid footer-grid-simple">
+      <div class="footer-brand">
+        <a class="footer-wordmark" href="../index.html">
+          <picture><source srcset="../assets/logo-moose-64.webp" type="image/webp"><img src="../assets/logo-moose-64.png" width="32" height="32" alt="" style="display:block;"></picture>
+          Saving Optimizer
+        </a>
+        <p>Practical guides for Canadians who want to keep more of what they earn — without the jargon.</p>
+      </div>
+      <div class="footer-col">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="../guides/index.html">All guides &amp; categories</a></li>
+          <li><a href="../tools/">Free calculators &amp; data tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-footer>Savings toolkits (CA$15 each)</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+          <li><a href="https://www.youtube.com/@SavingOptimizer">YouTube</a></li>
+          <li><a href="../how-we-create-content.html">How we create content</a></li>
+          <li><a href="../privacy.html">Privacy policy</a></li>
+          <li><a href="../terms.html">Terms of use</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Free tools &amp; hubs</h2>
+        <ul>
+          <li><a href="../tools/">All Free Calculators &amp; Tools</a></li>
+          <li><a href="tfsa-room-calculator.html">2027 TFSA Room Calculator</a></li>
+          <li><a href="ontario-hydro-plan-calculator.html">Ontario Hydro Plan Picker</a></li>
+          <li><a href="ccb-rrsp-calculator.html">CCB + RRSP Boost Calculator</a></li>
+          <li><a href="costco-membership-calculator.html">Costco Membership Calculator</a></li>
+          <li><a href="resp-cesg-calculator.html">RESP CESG Catch-Up Calculator</a></li>
+          <li><a href="cdcp-copay-calculator.html">CDCP Dental Co-Pay Calculator</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© 2026 Saving Optimizer. Written for Canadian households.</p>
+      <p class="footer-disclaimer">Education only. Not financial, tax, legal, or insurance advice. <a href="../how-we-create-content.html">How we create content</a>.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js?v=6" defer></script>
+  <script>
+(function () {
+    var elRep = document.getElementById("ac-rep"), elDed = document.getElementById("ac-ded");
+    var elPrem = document.getElementById("ac-prem"), elHike = document.getElementById("ac-hike"), elHikeLbl = document.getElementById("ac-hike-lbl");
+    var elYrs = document.getElementById("ac-yrs"), elForg = document.getElementById("ac-forgive");
+    var heroBox = document.getElementById("ac-hero"), outWin = document.getElementById("ac-win"), outSub = document.getElementById("ac-sub");
+    var outPay = document.getElementById("ac-pay"), outTot = document.getElementById("ac-tot-claim"), outBe = document.getElementById("ac-be"), outDedS = document.getElementById("ac-ded-save");
+    var copyBtn = document.getElementById("ac-copy"), resetBtn = document.getElementById("ac-reset"), msgEl = document.getElementById("ac-msg");
+
+    function cad0(n) { return "$" + Math.round(n).toLocaleString("en-CA"); }
+
+    function calc() {
+      var rep = Math.max(100, parseFloat(elRep.value) || 1800);
+      var ded = parseFloat(elDed.value) || 500;
+      var prem = Math.max(400, parseFloat(elPrem.value) || 2200);
+      var hikePct = parseFloat(elHike.value) || 35;
+      var yrs = parseInt(elYrs.value, 10) || 6;
+      var forg = elForg.value === "yes";
+      elHikeLbl.textContent = hikePct + "%";
+
+      // Surcharge decays gently after year 3 (1.0, 1.0, 1.0, 0.75, 0.5, 0.25)
+      var weights = [1.0, 1.0, 1.0, 0.75, 0.5, 0.25];
+      var totSurcharge = 0;
+      if (!forg) {
+        for (var i = 0; i < yrs; i++) totSurcharge += prem * (hikePct / 100) * weights[i];
+      }
+      var payout = Math.max(0, rep - ded);
+      var claimCost = ded + totSurcharge;
+      var diff = claimCost - rep;
+      var dedSaveYr = prem * 0.08;
+
+      outPay.textContent = cad0(payout);
+      outTot.textContent = cad0(claimCost);
+      outBe.textContent = cad0(claimCost);
+      outDedS.textContent = "~" + cad0(dedSaveYr) + "/yr (" + (500 / Math.max(1, dedSaveYr)).toFixed(1) + " yr payback)";
+
+      if (rep <= ded) {
+        heroBox.classList.add("is-warn");
+        outWin.textContent = "Pay out of pocket (below deductible)";
+        outSub.textContent = "Repair (" + cad0(rep) + ") does not exceed your " + cad0(ded) + " deductible — never call your insurer for a $0 payout.";
+      } else if (diff > 0) {
+        heroBox.classList.add("is-warn");
+        outWin.textContent = "Pay out of pocket (save " + cad0(diff) + ")";
+        outSub.textContent = "Filing nets " + cad0(payout) + " today but adds ~" + cad0(totSurcharge) + " in surcharges over " + yrs + " yrs (true cost " + cad0(claimCost) + " vs " + cad0(rep) + " repair).";
+      } else {
+        heroBox.classList.remove("is-warn");
+        outWin.textContent = "File the claim (save " + cad0(Math.abs(diff)) + ")";
+        outSub.textContent = forg ? "With accident forgiveness, you only pay your " + cad0(ded) + " deductible (just note the crash stays on AutoPlus if you switch insurers)." : "The repair (" + cad0(rep) + ") exceeds your deductible + estimated surcharges (" + cad0(claimCost) + ").";
+      }
+    }
+
+    var PRESETS = {
+      minor:   { rep: 1800, ded: "500", prem: 2200, hike: 35, yrs: "6", forg: "no" },
+      mid:     { rep: 4500, ded: "500", prem: 2200, hike: 35, yrs: "6", forg: "no" },
+      forgive: { rep: 1800, ded: "500", prem: 2200, hike: 35, yrs: "6", forg: "yes" }
+    };
+    document.querySelectorAll("[data-preset]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var p = PRESETS[btn.getAttribute("data-preset")];
+        if (!p) return;
+        elRep.value = p.rep; elDed.value = p.ded; elPrem.value = p.prem; elHike.value = p.hike; elYrs.value = p.yrs; elForg.value = p.forg;
+        document.querySelectorAll("[data-preset]").forEach(function (b) { b.classList.toggle("is-active", b === btn); });
+        calc();
+      });
+    });
+    [elRep, elDed, elPrem, elHike, elYrs, elForg].forEach(function (el) { el.addEventListener("input", calc); el.addEventListener("change", calc); });
+    resetBtn.addEventListener("click", function () {
+      var p = PRESETS.minor;
+      elRep.value = p.rep; elDed.value = p.ded; elPrem.value = p.prem; elHike.value = p.hike; elYrs.value = p.yrs; elForg.value = p.forg; msgEl.textContent = ""; calc();
+    });
+    copyBtn.addEventListener("click", function () {
+      var qp = new URLSearchParams({ r: elRep.value, d: elDed.value, p: elPrem.value, h: elHike.value, y: elYrs.value, f: elForg.value });
+      var url = window.location.origin + window.location.pathname + "?" + qp.toString();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () { msgEl.textContent = "Link copied."; }).catch(function () { msgEl.textContent = url; });
+      } else { msgEl.textContent = url; }
+    });
+    var q = new URLSearchParams(window.location.search);
+    if (q.has("r")) elRep.value = q.get("r"); if (q.has("d")) elDed.value = q.get("d");
+    if (q.has("p")) elPrem.value = q.get("p"); if (q.has("h")) elHike.value = q.get("h");
+    if (q.has("y")) elYrs.value = q.get("y"); if (q.has("f")) elForg.value = q.get("f");
+    calc();
+  })();
+  </script>
+</body>
+</html>
