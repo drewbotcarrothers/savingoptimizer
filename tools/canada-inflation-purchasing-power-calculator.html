@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-B1DYC7P4D4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-B1DYC7P4D4');
+  </script>
+  <meta name="google-adsense-account" content="ca-pub-7909541570116920">
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Canada Inflation Calculator (StatCan CPI 1960–2026)</title>
+  <meta name="description" content="Convert Canadian dollars across 1960–2026 using Statistics Canada CPI (Table 18-10-0005-01). See cumulative inflation, CAGR & purchasing power lost.">
+  <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css?v=11">
+  <link rel="canonical" href="https://savingoptimizer.com/tools/canada-inflation-purchasing-power-calculator.html">
+  <meta name="author" content="Andrew">
+  <meta name="theme-color" content="#0F7A4B">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Saving Optimizer">
+  <meta property="og:title" content="Canada Inflation Calculator (StatCan CPI 1960–2026) — Saving Optimizer">
+  <meta property="og:description" content="Convert Canadian dollars across 1960–2026 using Statistics Canada CPI (Table 18-10-0005-01). See cumulative inflation, CAGR & purchasing power lost.">
+  <meta property="og:url" content="https://savingoptimizer.com/tools/canada-inflation-purchasing-power-calculator.html">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:image" content="https://savingoptimizer.com/assets/og-default.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Canada Inflation Calculator (StatCan CPI 1960–2026) — Saving Optimizer">
+  <meta name="twitter:description" content="Convert Canadian dollars across 1960–2026 using Statistics Canada CPI (Table 18-10-0005-01). See cumulative inflation, CAGR & purchasing power lost.">
+  <meta name="twitter:image" content="https://savingoptimizer.com/assets/og-default.jpg">
+  <link rel="alternate" type="text/plain" title="LLMs" href="/llms.txt">
+  <meta name="article:section" content="Personal Finance">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Canada Inflation & Purchasing Power Calculator (1960–2026)",
+  "url": "https://savingoptimizer.com/tools/canada-inflation-purchasing-power-calculator.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en-CA",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CAD"
+  },
+  "description": "Convert Canadian dollars across 1960–2026 using Statistics Canada CPI (Table 18-10-0005-01). See cumulative inflation, CAGR & purchasing power lost.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://savingoptimizer.com/about/andrew.html#andrew",
+    "name": "Andrew",
+    "url": "https://savingoptimizer.com/about/andrew.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://savingoptimizer.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Free Tools",
+      "item": "https://savingoptimizer.com/tools/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Canada Inflation Calculator",
+      "item": "https://savingoptimizer.com/tools/canada-inflation-purchasing-power-calculator.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is this the same CPI dataset used by the Bank of Canada Inflation Calculator?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Both use Statistics Canada's Consumer Price Index (All-Items, 2002 = 100). This tool uses annual average indices from Table 18-10-0005-01 (1960–2025 final, 2026 YTD estimate), which matches Bank of Canada annual comparisons within a fraction of a percent."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What was Canada's highest inflation year since 1960?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "1981 saw Canada's highest annual CPI surge at +12.5% (followed by 1974 at +11.0% and 1982 at +10.9%). The recent post-pandemic peak was +6.8% in 2022."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I convert 2026 dollars backward to an earlier year?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes — simply set the Start Year to 2026 and the Target Year to any earlier year (e.g., 1990) to see what today's salary or home price would have equalled back then."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="../index.html">
+        <picture><source srcset="../assets/logo-header.webp" type="image/webp"><img src="../assets/logo-header.png" width="247" height="56" alt="Saving Optimizer"></picture>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="../guides/index.html">Guides</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-nav>Toolkits (CA$15)</a></li>
+          <li class="nav-item has-mega">
+            <button type="button" class="nav-mega-toggle" aria-expanded="false" aria-controls="nav-categories">Categories</button>
+          </li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="nav-mega" id="nav-categories" hidden>
+      <div class="wrap nav-mega-inner">
+        <div class="nav-mega-top">
+          <span class="nav-mega-label">Browse by category</span>
+          <a class="nav-mega-all" href="../guides/index.html">View all guides</a>
+        </div>
+        <ul class="nav-mega-list">
+          <li><a href="../guides/food-groceries.html">Food &amp; Groceries</a></li>
+          <li><a href="../guides/transportation.html">Transportation</a></li>
+          <li><a href="../guides/housing.html">Housing</a></li>
+          <li><a href="../guides/utilities.html">Utilities</a></li>
+          <li><a href="../guides/kids.html">Kids</a></li>
+          <li><a href="../guides/clothing.html">Clothing</a></li>
+          <li><a href="../guides/personal-care.html">Personal Care</a></li>
+          <li><a href="../guides/travel.html">Travel</a></li>
+          <li><a href="../guides/personal-finance.html">Personal Finance</a></li>
+          <li><a href="../guides/insurance.html">Insurance</a></li>
+          <li><a href="../guides/healthcare.html">Healthcare</a></li>
+          <li><a href="../guides/household-items.html">Household Items and Supplies</a></li>
+          <li><a href="../guides/pets.html">Pets</a></li>
+          <li><a href="../guides/subscriptions.html">Subscriptions</a></li>
+          <li><a href="../guides/entertainment.html">Entertainment</a></li>
+          <li><a href="../guides/students.html">Students</a></li>
+          <li><a href="../guides/weddings.html">Weddings</a></li>
+          <li><a href="../guides/events.html">Events</a></li>
+          <li><a href="../guides/education.html">Education</a></li>
+          <li><a href="../guides/technology.html">Technology</a></li>
+          <li><a href="../guides/internet.html">Internet</a></li>
+          <li><a href="../guides/sports.html">Sports</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="article-wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li aria-current="page">Canada Inflation Calculator</li>
+        </ol>
+      </nav>
+      <p class="kicker">Personal Finance · Official StatCan CPI</p>
+      <h1>Canada Inflation &amp; Purchasing Power Calculator (1960–2026)</h1>
+      <p class="article-meta">Official Statistics Canada Table 18-10-0005-01 (2002 = 100) · 1960 to 2026 · Runs locally in your browser · By <a href="../about/andrew.html" rel="author">Andrew</a> · Updated <time datetime="2026-12-10">10 Dec 2026</time></p>
+
+      <div class="prose">
+        <p>How much would a <strong>$50,000 salary in 2000</strong> or a <strong>$100 grocery basket in 1990</strong> cost in 2026 Canadian dollars? This calculator uses the official <strong>Statistics Canada All-Items Consumer Price Index (Table 18-10-0005-01, 2002 = 100)</strong> from 1960 to 2026 to measure exact purchasing power and cash erosion.</p>
+      </div>
+
+      <section class="calc-shell" aria-label="Canada Inflation Calculator">
+        <div class="calc-presets">
+          <span class="calc-presets-label">Scenarios:</span>
+          <button type="button" class="calc-preset-btn is-active" data-preset="sal2000">$50,000 salary (2000 → 2026)</button>
+          <button type="button" class="calc-preset-btn" data-preset="post19">$1,000 post-COVID shock (2019 → 2026)</button>
+          <button type="button" class="calc-preset-btn" data-preset="house85">$100,000 house (1985 → 2026)</button>
+          <button type="button" class="calc-preset-btn" data-preset="c1970">$100 basket (1970 → 2026)</button>
+        </div>
+        <div class="calc-grid">
+          <form class="calc-inputs" id="inf-form" onsubmit="return false;">
+            <div class="calc-field">
+              <label for="inf-amt">Amount in Canadian dollars ($ CAD)</label>
+              <input type="number" id="inf-amt" min="1" max="100000000" step="100" value="50000">
+            </div>
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="inf-y1">Start year (1960–2026)</label>
+                <input type="number" id="inf-y1" min="1960" max="2026" step="1" value="2000">
+              </div>
+              <div class="calc-field">
+                <label for="inf-y2">Target year (1960–2026)</label>
+                <input type="number" id="inf-y2" min="1960" max="2026" step="1" value="2026">
+              </div>
+            </div>
+            <div class="calc-share-row">
+              <button type="button" class="btn btn-primary" id="inf-copy">Copy shareable link</button>
+              <button type="button" class="btn btn-ghost" id="inf-reset">Reset</button>
+              <span class="calc-share-msg" id="inf-msg" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+          <div class="calc-results" aria-live="polite">
+            <div class="calc-hero-box" id="inf-hero">
+              <p class="calc-hero-label">Equivalent purchasing power</p>
+              <p class="calc-hero-val" id="inf-eq">$88,208</p>
+              <p class="calc-hero-sub" id="inf-sub"></p>
+            </div>
+            <div class="calc-metrics">
+              <div class="calc-metric">
+                <span class="calc-metric-label">Cumulative inflation</span>
+                <strong class="calc-metric-val" id="inf-cum">+76.4%</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">Average annual inflation (CAGR)</span>
+                <strong class="calc-metric-val" id="inf-cagr">2.21%/yr</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">Purchasing power of $1.00 left in cash</span>
+                <strong class="calc-metric-val" id="inf-dollar">$0.57</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">StatCan CPI index (2002 = 100)</span>
+                <strong class="calc-metric-val" id="inf-idx">95.4 → 168.3</strong>
+              </div>
+            </div>
+            <p class="calc-embed-credit">Powered by <a href="https://savingoptimizer.com/tools/canada-inflation-purchasing-power-calculator.html" target="_blank" rel="noopener">Saving Optimizer — Free Canadian Calculators</a></p>
+          </div>
+        </div>
+      </section>
+
+      <details class="calc-embed-box">
+        <summary>Embed this calculator on your blog or website (free)</summary>
+        <p>Copy and paste this snippet to embed the interactive calculator on any page. Keep the credit link to Saving Optimizer.</p>
+        <textarea class="calc-embed-code" readonly rows="4" aria-label="Calculator embed code">&lt;iframe src="https://savingoptimizer.com/tools/canada-inflation-purchasing-power-calculator.html?embed=1" title="Canada Inflation & Purchasing Power Calculator (1960–2026)" width="100%" height="800" style="border:1px solid #e5e7eb;border-radius:12px;max-width:860px;" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;p&gt;Calculator by &lt;a href="https://savingoptimizer.com/tools/canada-inflation-purchasing-power-calculator.html"&gt;Saving Optimizer&lt;/a&gt;.&lt;/p&gt;</textarea>
+        <p style="margin-top:0.6rem;"><button type="button" class="btn btn-ghost calc-embed-copy">Copy embed code</button> <span class="calc-share-msg calc-embed-msg" role="status" aria-live="polite"></span></p>
+      </details>
+
+      <div class="prose">
+                <h2>What Statistics Canada's CPI actually measures — and what it misses</h2>
+        <p>This calculator uses the exact annual average All-Items Consumer Price Index from <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000501" target="_blank" rel="noopener">Statistics Canada Table 18-10-0005-01</a> (where 2002 = 100.0; 2025 = 164.2; 2026 YTD = 168.3):</p>
+        <ul>
+          <li><strong>The 2019–2026 surge:</strong> Between 2019 (CPI 136.0) and 2026 (168.3), Canada's all-items CPI jumped nearly <strong>24%</strong> — meaning a $60,000 salary in 2019 needs roughly <strong>$74,250</strong> in 2026 just to stay even.</li>
+          <li><strong>Why groceries and rent feel higher than headline CPI:</strong> All-items CPI blends falling or flat prices (electronics, telecom) with faster-rising essentials. Between 2020 and 2025 alone, StatCan reported national rent rose <strong>28.5%</strong> and grocery prices outpaced headline inflation.</li>
+          <li><strong>Protecting cash against erosion:</strong> Money sitting in a 0.05% Big-Bank chequing account loses purchasing power every single year. Park emergency funds in a high-interest savings ETF or promotional HISA, and track food prices using our live StatCan Grocery Price Tracker below.</li>
+        </ul>
+      </div>
+
+      <section class="article-faq" aria-labelledby="faq-heading">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>Is this the same CPI dataset used by the Bank of Canada Inflation Calculator?</h3>
+            <p>Yes. Both use Statistics Canada's Consumer Price Index (All-Items, 2002 = 100). This tool uses annual average indices from Table 18-10-0005-01 (1960–2025 final, 2026 YTD estimate), which matches Bank of Canada annual comparisons within a fraction of a percent.</p>
+          </div>
+          <div class="faq-item">
+            <h3>What was Canada's highest inflation year since 1960?</h3>
+            <p>1981 saw Canada's highest annual CPI surge at +12.5% (followed by 1974 at +11.0% and 1982 at +10.9%). The recent post-pandemic peak was +6.8% in 2022.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Can I convert 2026 dollars backward to an earlier year?</h3>
+            <p>Yes — simply set the Start Year to 2026 and the Target Year to any earlier year (e.g., 1990) to see what today's salary or home price would have equalled back then.</p>
+          </div>
+        </div>
+      </section>
+
+      <p class="author-box"><strong>About the author:</strong> <a href="../about/andrew.html">Andrew</a> is a personal finance expert, DIY investor and life optimizer based in Toronto, Canada.</p>
+
+      <section class="related-guides" aria-labelledby="related-heading">
+        <h2 id="related-heading">Keep going</h2>
+        <ul class="related-list">
+          <li><a href="../guides/data/grocery-price-tracker.html">Canadian Grocery Price Tracker (Live StatCan)<span>Track monthly meat, dairy, produce & cart inflation vs. headline CPI</span></a></li>
+          <li><a href="../guides/data/seasonal-cost-index.html">Seasonal Cost Index for Canada<span>See which months are cheapest for flights, gas, produce & energy</span></a></li>
+          <li><a href="canadian-take-home-pay-calculator.html">2026 Canadian Take-Home Pay Calculator<span>Check if your raise actually beat inflation after 2026 taxes</span></a></li>
+        </ul>
+      </section>
+
+      <div class="disclosure">
+        <p><strong>Disclosure:</strong> Education only, not tax, financial, or legal advice. Based on official Statistics Canada Table 18-10-0005-01 All-Items Consumer Price Index annual averages (2002 = 100) for 1960–2025 (2025 = 164.2), plus 2026 YTD estimate (168.3, reflecting ~2.5% annual average pace through Oct 2026).</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid footer-grid-simple">
+      <div class="footer-brand">
+        <a class="footer-wordmark" href="../index.html">
+          <picture><source srcset="../assets/logo-moose-64.webp" type="image/webp"><img src="../assets/logo-moose-64.png" width="32" height="32" alt="" style="display:block;"></picture>
+          Saving Optimizer
+        </a>
+        <p>Practical guides for Canadians who want to keep more of what they earn — without the jargon.</p>
+      </div>
+      <div class="footer-col">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="../guides/index.html">All guides &amp; categories</a></li>
+          <li><a href="../tools/">Free calculators &amp; data tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-footer>Savings toolkits (CA$15 each)</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+          <li><a href="https://www.youtube.com/@SavingOptimizer">YouTube</a></li>
+          <li><a href="../how-we-create-content.html">How we create content</a></li>
+          <li><a href="../privacy.html">Privacy policy</a></li>
+          <li><a href="../terms.html">Terms of use</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Free tools &amp; hubs</h2>
+        <ul>
+          <li><a href="../tools/">All Free Calculators &amp; Tools</a></li>
+          <li><a href="tfsa-room-calculator.html">2027 TFSA Room Calculator</a></li>
+          <li><a href="ontario-hydro-plan-calculator.html">Ontario Hydro Plan Picker</a></li>
+          <li><a href="ccb-rrsp-calculator.html">CCB + RRSP Boost Calculator</a></li>
+          <li><a href="costco-membership-calculator.html">Costco Membership Calculator</a></li>
+          <li><a href="resp-cesg-calculator.html">RESP CESG Catch-Up Calculator</a></li>
+          <li><a href="cdcp-copay-calculator.html">CDCP Dental Co-Pay Calculator</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© 2026 Saving Optimizer. Written for Canadian households.</p>
+      <p class="footer-disclaimer">Education only. Not financial, tax, legal, or insurance advice. <a href="../how-we-create-content.html">How we create content</a>.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js?v=6" defer></script>
+  <script>
+(function(){
+  const $ = id => document.getElementById(id);
+  const CPI = {
+    1960:15.5,1961:15.7,1962:15.9,1963:16.1,1964:16.4,1965:16.8,1966:17.5,1967:18.1,1968:18.8,1969:19.7,
+    1970:20.3,1971:20.9,1972:21.9,1973:23.6,1974:26.2,1975:29.0,1976:31.1,1977:33.6,1978:36.6,1979:40.0,
+    1980:44.0,1981:49.5,1982:54.9,1983:58.1,1984:60.6,1985:63.0,1986:65.6,1987:68.5,1988:71.2,1989:74.8,
+    1990:78.4,1991:82.8,1992:84.0,1993:85.6,1994:85.7,1995:87.6,1996:88.9,1997:90.4,1998:91.3,1999:92.9,
+    2000:95.4,2001:97.8,2002:100.0,2003:102.8,2004:104.7,2005:107.0,2006:109.1,2007:111.5,2008:114.1,2009:114.4,
+    2010:116.5,2011:119.9,2012:121.7,2013:122.8,2014:125.2,2015:126.6,2016:128.4,2017:130.4,2018:133.4,2019:136.0,
+    2020:137.0,2021:141.6,2022:151.2,2023:157.1,2024:160.9,2025:164.2,2026:168.3
+  };
+  const fmt = n => '$' + (n >= 1000 ? Math.round(n).toLocaleString('en-CA') : n.toLocaleString('en-CA', {minimumFractionDigits:2, maximumFractionDigits:2}));
+  const PRESETS = {
+    sal2000:{amt:50000, y1:2000, y2:2026},
+    post19: {amt:1000,  y1:2019, y2:2026},
+    house85:{amt:100000,y1:1985, y2:2026},
+    c1970:  {amt:100,   y1:1970, y2:2026}
+  };
+  function calc() {
+    const amt = Math.max(0.01, +$('inf-amt').value || 100);
+    const y1 = Math.min(2026, Math.max(1960, Math.round(+$('inf-y1').value || 2000)));
+    const y2 = Math.min(2026, Math.max(1960, Math.round(+$('inf-y2').value || 2026)));
+    const c1 = CPI[y1], c2 = CPI[y2];
+    const ratio = c2 / c1;
+    const eq = amt * ratio;
+    const cumPct = (ratio - 1) * 100;
+    const span = Math.abs(y2 - y1);
+    const cagr = span > 0 ? (Math.pow(c2 > c1 ? c2/c1 : c1/c2, 1/span) - 1) * 100 : 0;
+    const dollarNow = c1 / c2;
+    $('inf-eq').textContent = fmt(eq);
+    $('inf-cum').textContent = (cumPct >= 0 ? '+' : '') + cumPct.toFixed(1) + '%';
+    $('inf-cagr').textContent = cagr.toFixed(2) + '%/yr';
+    $('inf-dollar').textContent = '$' + dollarNow.toFixed(2);
+    $('inf-idx').textContent = c1.toFixed(1) + ' → ' + c2.toFixed(1);
+    $('inf-sub').textContent = fmt(amt) + ' in ' + y1 + ' has the same buying power as ' + fmt(eq) + ' in ' + y2 + ' (' + span + ' years at ' + cagr.toFixed(2) + '%/yr average CPI).';
+  }
+  document.querySelectorAll('.calc-preset-btn').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('.calc-preset-btn').forEach(x => x.classList.remove('is-active'));
+    b.classList.add('is-active');
+    const p = PRESETS[b.dataset.preset];
+    if (!p) return;
+    $('inf-amt').value = p.amt; $('inf-y1').value = p.y1; $('inf-y2').value = p.y2;
+    calc();
+  }));
+  $('inf-form').addEventListener('input', calc);
+  $('inf-reset').addEventListener('click', () => { document.querySelector('[data-preset="sal2000"]').click(); });
+  $('inf-copy').addEventListener('click', () => {
+    const u = new URL(location.href);
+    ['amt','y1','y2'].forEach(k => u.searchParams.set(k, $('inf-' + k).value));
+    navigator.clipboard?.writeText(u.toString());
+    $('inf-msg').textContent = 'Link copied!';
+    setTimeout(() => $('inf-msg').textContent = '', 2500);
+  });
+  const sp = new URLSearchParams(location.search);
+  ['amt','y1','y2'].forEach(k => { if (sp.has(k)) $('inf-' + k).value = sp.get(k); });
+  calc();
+})();
+  </script>
+</body>
+</html>
