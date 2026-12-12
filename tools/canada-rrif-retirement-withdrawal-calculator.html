@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-B1DYC7P4D4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-B1DYC7P4D4');
+  </script>
+  <meta name="google-adsense-account" content="ca-pub-7909541570116920">
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Canada RRIF Minimum Withdrawal & Retirement Calculator (2026)</title>
+  <meta name="description" content="Model CRA's mandatory RRIF minimum withdrawal schedule (5.28% at 71 to 20% at 95), stack CPP + OAS + TFSA, and flag OAS clawback years.">
+  <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css?v=11">
+  <link rel="canonical" href="https://savingoptimizer.com/tools/canada-rrif-retirement-withdrawal-calculator.html">
+  <meta name="author" content="Andrew">
+  <meta name="theme-color" content="#0F7A4B">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Saving Optimizer">
+  <meta property="og:title" content="Canada RRIF Minimum Withdrawal & Retirement Calculator (2026) — Saving Optimizer">
+  <meta property="og:description" content="Model CRA's mandatory RRIF minimum withdrawal schedule (5.28% at 71 to 20% at 95), stack CPP + OAS + TFSA, and flag OAS clawback years.">
+  <meta property="og:url" content="https://savingoptimizer.com/tools/canada-rrif-retirement-withdrawal-calculator.html">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:image" content="https://savingoptimizer.com/assets/og-default.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Canada RRIF Minimum Withdrawal & Retirement Calculator (2026) — Saving Optimizer">
+  <meta name="twitter:description" content="Model CRA's mandatory RRIF minimum withdrawal schedule (5.28% at 71 to 20% at 95), stack CPP + OAS + TFSA, and flag OAS clawback years.">
+  <meta name="twitter:image" content="https://savingoptimizer.com/assets/og-default.jpg">
+  <link rel="alternate" type="text/plain" title="LLMs" href="/llms.txt">
+  <meta name="article:section" content="Personal Finance">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Canada RRIF Minimum Withdrawal & Retirement Calculator",
+  "url": "https://savingoptimizer.com/tools/canada-rrif-retirement-withdrawal-calculator.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en-CA",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CAD"
+  },
+  "description": "Model CRA's mandatory RRIF minimum withdrawal schedule (5.28% at 71 to 20% at 95), stack CPP + OAS + TFSA, and flag OAS clawback years.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://savingoptimizer.com/about/andrew.html#andrew",
+    "name": "Andrew",
+    "url": "https://savingoptimizer.com/about/andrew.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://savingoptimizer.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Free Tools",
+      "item": "https://savingoptimizer.com/tools/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "RRIF & Retirement",
+      "item": "https://savingoptimizer.com/tools/canada-rrif-retirement-withdrawal-calculator.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the mandatory RRIF minimum withdrawal rate at age 71?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "5.28% of your January 1 RRIF balance at age 71, rising to 5.40% at 72, 6.82% at 80, 8.51% at 85, 11.92% at 90, and capping at 20.00% from age 95 onward. You can also base the factor on a younger spouse's age to lower the minimum."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a TFSA withdrawal count toward the OAS clawback?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No! TFSA withdrawals are completely invisible to CRA income tests — they never trigger OAS clawback, never affect GIS, and never push your RRIF withdrawals into a higher tax bracket."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is withholding tax charged on the mandatory RRIF minimum?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Financial institutions do not withhold income tax on your mandatory minimum RRIF withdrawal (though it is still taxable when you file in April). Withdrawals above the minimum face 10%–30% withholding."
+      }
+    }
+  ]
+}
+  </script>
+  <script async src="https://news.google.com/swg/js/v1/publisher.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="../index.html">
+        <picture><source srcset="../assets/logo-header.webp" type="image/webp"><img src="../assets/logo-header.png" width="247" height="56" alt="Saving Optimizer"></picture>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="../guides/index.html">Guides</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-nav>Toolkits (CA$15)</a></li>
+          <li class="nav-item has-mega">
+            <button type="button" class="nav-mega-toggle" aria-expanded="false" aria-controls="nav-categories">Categories</button>
+          </li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="nav-mega" id="nav-categories" hidden>
+      <div class="wrap nav-mega-inner">
+        <div class="nav-mega-top">
+          <span class="nav-mega-label">Browse by category</span>
+          <a class="nav-mega-all" href="../guides/index.html">View all guides</a>
+        </div>
+        <ul class="nav-mega-list">
+          <li><a href="../guides/food-groceries.html">Food &amp; Groceries</a></li>
+          <li><a href="../guides/transportation.html">Transportation</a></li>
+          <li><a href="../guides/housing.html">Housing</a></li>
+          <li><a href="../guides/utilities.html">Utilities</a></li>
+          <li><a href="../guides/kids.html">Kids</a></li>
+          <li><a href="../guides/clothing.html">Clothing</a></li>
+          <li><a href="../guides/personal-care.html">Personal Care</a></li>
+          <li><a href="../guides/travel.html">Travel</a></li>
+          <li><a href="../guides/personal-finance.html">Personal Finance</a></li>
+          <li><a href="../guides/insurance.html">Insurance</a></li>
+          <li><a href="../guides/healthcare.html">Healthcare</a></li>
+          <li><a href="../guides/household-items.html">Household Items and Supplies</a></li>
+          <li><a href="../guides/pets.html">Pets</a></li>
+          <li><a href="../guides/subscriptions.html">Subscriptions</a></li>
+          <li><a href="../guides/entertainment.html">Entertainment</a></li>
+          <li><a href="../guides/students.html">Students</a></li>
+          <li><a href="../guides/weddings.html">Weddings</a></li>
+          <li><a href="../guides/events.html">Events</a></li>
+          <li><a href="../guides/education.html">Education</a></li>
+          <li><a href="../guides/technology.html">Technology</a></li>
+          <li><a href="../guides/internet.html">Internet</a></li>
+          <li><a href="../guides/sports.html">Sports</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="article-wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li aria-current="page">RRIF & Retirement</li>
+        </ol>
+      </nav>
+      <p class="kicker">Retirement · CRA RRIF Table & OAS Clawback</p>
+      <h1>Canada RRIF Minimum Withdrawal &amp; Retirement Longevity Calculator</h1>
+      <p class="article-meta">CRA mandatory RRIF factors (5.28% at 71 → 20% at 95+) · CPP + OAS + TFSA stack · Runs locally in your browser · By <a href="../about/andrew.html" rel="author">Andrew</a> · Updated <time datetime="2026-12-10">10 Dec 2026</time></p>
+
+      <div class="prose">
+        <p>By December 31 of the year you turn <strong>71</strong>, Canada requires you to convert your RRSP into a <strong>RRIF</strong> and withdraw an escalating percentage every year (5.28% at 71, 6.82% at 80, 11.92% at 90, 20.00% at 95+). Model how long your RRSP/RRIF + TFSA + CPP + OAS portfolio lasts — and whether forced RRIF minimums will push you into the <strong>15% OAS clawback zone</strong>.</p>
+      </div>
+
+      <section class="calc-shell" aria-label="Canada RRIF Retirement Withdrawal Calculator">
+        <div class="calc-presets">
+          <span class="calc-presets-label">Scenarios:</span>
+          <button type="button" class="calc-preset-btn is-active" data-preset="std65">Age 65 retiree ($650k RRSP + $120k TFSA)</button>
+          <button type="button" class="calc-preset-btn" data-preset="claw">High-RRSP clawback risk ($1.45M RRSP)</button>
+          <button type="button" class="calc-preset-btn" data-preset="early60">Early retiree age 60 ($800k RRSP)</button>
+          <button type="button" class="calc-preset-btn" data-preset="modest">Modest nest egg ($300k RRSP)</button>
+        </div>
+        <div class="calc-grid">
+          <form class="calc-inputs" id="rf-form" onsubmit="return false;">
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="rf-age">Current / retirement age</label>
+                <input type="number" id="rf-age" min="55" max="85" step="1" value="65">
+              </div>
+              <div class="calc-field">
+                <label for="rf-spend">Target annual after-tax spending ($)</label>
+                <input type="number" id="rf-spend" min="20000" max="250000" step="2000" value="58000">
+              </div>
+            </div>
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="rf-rrsp">RRSP / RRIF balance ($)</label>
+                <input type="number" id="rf-rrsp" min="0" max="5000000" step="25000" value="650000">
+              </div>
+              <div class="calc-field">
+                <label for="rf-tfsa">TFSA balance ($)</label>
+                <input type="number" id="rf-tfsa" min="0" max="2000000" step="10000" value="120000">
+              </div>
+            </div>
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="rf-gov">Annual CPP + OAS combined ($, today's $)</label>
+                <input type="number" id="rf-gov" min="0" max="60000" step="1000" value="23000">
+              </div>
+              <div class="calc-field">
+                <label for="rf-real">Expected real return above inflation (%)</label>
+                <input type="number" id="rf-real" min="0" max="8" step="0.5" value="3.5">
+              </div>
+            </div>
+            <div class="calc-share-row">
+              <button type="button" class="btn btn-primary" id="rf-copy">Copy shareable link</button>
+              <button type="button" class="btn btn-ghost" id="rf-reset">Reset</button>
+              <span class="calc-share-msg" id="rf-msg" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+          <div class="calc-results" aria-live="polite">
+            <div class="calc-hero-box" id="rf-hero">
+              <p class="calc-hero-label">Portfolio longevity (in today's purchasing power)</p>
+              <p class="calc-hero-val" id="rf-lasts">Lasts past age 95</p>
+              <p class="calc-hero-sub" id="rf-sub"></p>
+            </div>
+            <div class="calc-metrics">
+              <div class="calc-metric">
+                <span class="calc-metric-label">Mandatory RRIF min at age 71 (5.28%)</span>
+                <strong class="calc-metric-val" id="rf-min71">$32,100/yr</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">Peak mandatory RRIF withdrawal</span>
+                <strong class="calc-metric-val" id="rf-peak">$44,800/yr</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">Projected balance at age 90</span>
+                <strong class="calc-metric-val" id="rf-at90">$385,000</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">OAS clawback danger years (&gt;$95,323)</span>
+                <strong class="calc-metric-val" id="rf-claw">0 years</strong>
+              </div>
+            </div>
+            <p class="calc-embed-credit">Powered by <a href="https://savingoptimizer.com/tools/canada-rrif-retirement-withdrawal-calculator.html" target="_blank" rel="noopener">Saving Optimizer — Free Canadian Calculators</a></p>
+          </div>
+        </div>
+      </section>
+
+      <details class="calc-embed-box">
+        <summary>Embed this calculator on your blog or website (free)</summary>
+        <p>Copy and paste this snippet to embed the interactive calculator on any page. Keep the credit link to Saving Optimizer.</p>
+        <textarea class="calc-embed-code" readonly rows="4" aria-label="Calculator embed code">&lt;iframe src="https://savingoptimizer.com/tools/canada-rrif-retirement-withdrawal-calculator.html?embed=1" title="Canada RRIF Minimum Withdrawal & Retirement Calculator" width="100%" height="860" style="border:1px solid #e5e7eb;border-radius:12px;max-width:860px;" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;p&gt;Calculator by &lt;a href="https://savingoptimizer.com/tools/canada-rrif-retirement-withdrawal-calculator.html"&gt;Saving Optimizer&lt;/a&gt;.&lt;/p&gt;</textarea>
+        <p style="margin-top:0.6rem;"><button type="button" class="btn btn-ghost calc-embed-copy">Copy embed code</button> <span class="calc-share-msg calc-embed-msg" role="status" aria-live="polite"></span></p>
+      </details>
+
+      <div class="prose">
+                <h2>Why an early RRSP meltdown (ages 60–71) often beats waiting until 71</h2>
+        <p>Many Canadian retirees leave their RRSP untouched until age 71 and spend their TFSA or cash first — only to discover at age 72 that a $1M+ RRIF forces <strong>$54,000+ of mandatory taxable withdrawals</strong> on top of CPP and OAS:</p>
+        <ul>
+          <li><strong>CRA mandatory RRIF schedule:</strong> 5.28% at age 71, 5.82% at 75, 6.82% at 80, 8.51% at 85, 11.92% at 90, and 20.00% at age 95+ (<a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-retirement-income-fund-rrif.html" target="_blank" rel="noopener">CRA RRIF minimum chart</a>).</li>
+          <li><strong>Use the $2,000 Pension Income Credit at 65:</strong> Converting a small portion of your RRSP to a RRIF at age 65 lets you withdraw $2,000/year eligible for the federal + provincial pension credit AND enables 50% pension income splitting with a lower-income spouse.</li>
+          <li><strong>Deferring CPP/OAS to 70 while melting down RRSP:</strong> Drawing down your RRSP in lower 20%–30% tax brackets between ages 60 and 70 shrinks your forced age-71 RRIF minimums and permanently boosts your guaranteed inflation-indexed CPP (+42%) and OAS (+36%).</li>
+        </ul>
+      </div>
+
+      <section class="article-faq" aria-labelledby="faq-heading">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>What is the mandatory RRIF minimum withdrawal rate at age 71?</h3>
+            <p>5.28% of your January 1 RRIF balance at age 71, rising to 5.40% at 72, 6.82% at 80, 8.51% at 85, 11.92% at 90, and capping at 20.00% from age 95 onward. You can also base the factor on a younger spouse's age to lower the minimum.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Does a TFSA withdrawal count toward the OAS clawback?</h3>
+            <p>No! TFSA withdrawals are completely invisible to CRA income tests — they never trigger OAS clawback, never affect GIS, and never push your RRIF withdrawals into a higher tax bracket.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Is withholding tax charged on the mandatory RRIF minimum?</h3>
+            <p>No. Financial institutions do not withhold income tax on your mandatory minimum RRIF withdrawal (though it is still taxable when you file in April). Withdrawals above the minimum face 10%–30% withholding.</p>
+          </div>
+        </div>
+      </section>
+
+      <p class="author-box"><strong>About the author:</strong> <a href="../about/andrew.html">Andrew</a> is a personal finance expert, DIY investor and life optimizer based in Toronto, Canada.</p>
+
+      <section class="related-guides" aria-labelledby="related-heading">
+        <h2 id="related-heading">Keep going</h2>
+        <ul class="related-list">
+          <li><a href="oas-clawback-cpp-deferral-calculator.html">OAS Clawback & CPP Deferral Calculator<span>Exact 2026 OAS clawback math and CPP 60 vs 65 vs 70 break-even</span></a></li>
+          <li><a href="../guides/articles/oas-clawback-canada-thresholds-reduce.html">How to Reduce OAS Clawback in Canada<span>Pension splitting, RRSP meltdown, and TFSA sequencing</span></a></li>
+          <li><a href="rrsp-vs-tfsa-calculator.html">RRSP vs. TFSA Tax-Bracket Optimizer<span>Build the right pre-retirement split before age 65</span></a></li>
+        </ul>
+      </section>
+
+      <div class="disclosure">
+        <p><strong>Disclosure:</strong> Education only, not tax, financial, or legal advice. Uses official CRA RRIF minimum factors (ages 71–95+) in constant inflation-adjusted (real) dollars with an estimated 22% effective tax rate on taxable retirement income (28% above $95,323). Models single-person OAS clawback threshold ($95,323 in 2026 dollars).</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid footer-grid-simple">
+      <div class="footer-brand">
+        <a class="footer-wordmark" href="../index.html">
+          <picture><source srcset="../assets/logo-moose-64.webp" type="image/webp"><img src="../assets/logo-moose-64.png" width="32" height="32" alt="" style="display:block;"></picture>
+          Saving Optimizer
+        </a>
+        <p>Practical guides for Canadians who want to keep more of what they earn — without the jargon.</p>
+      </div>
+      <div class="footer-col">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="../guides/index.html">All guides &amp; categories</a></li>
+          <li><a href="../tools/">Free calculators &amp; data tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-footer>Savings toolkits (CA$15 each)</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+          <li><a href="https://www.youtube.com/@SavingOptimizer">YouTube</a></li>
+          <li><a href="../how-we-create-content.html">How we create content</a></li>
+          <li><a href="../privacy.html">Privacy policy</a></li>
+          <li><a href="../terms.html">Terms of use</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Free tools &amp; hubs</h2>
+        <ul>
+          <li><a href="../tools/">All Free Calculators &amp; Tools</a></li>
+          <li><a href="tfsa-room-calculator.html">2027 TFSA Room Calculator</a></li>
+          <li><a href="ontario-hydro-plan-calculator.html">Ontario Hydro Plan Picker</a></li>
+          <li><a href="ccb-rrsp-calculator.html">CCB + RRSP Boost Calculator</a></li>
+          <li><a href="costco-membership-calculator.html">Costco Membership Calculator</a></li>
+          <li><a href="resp-cesg-calculator.html">RESP CESG Catch-Up Calculator</a></li>
+          <li><a href="cdcp-copay-calculator.html">CDCP Dental Co-Pay Calculator</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-favorite" style="margin-bottom:1.25rem"><div google-add-preferred-source-btn data-theme="dark"></div></div><div class="wrap footer-bottom">
+      <p>© 2026 Saving Optimizer. Written for Canadian households.</p>
+      <p class="footer-disclaimer">Education only. Not financial, tax, legal, or insurance advice. <a href="../how-we-create-content.html">How we create content</a>.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js?v=6" defer></script>
+  <script>
+(function(){
+  const $ = id => document.getElementById(id);
+  const fmt = n => '$' + Math.round(n).toLocaleString('en-CA');
+  const RRIF = {71:0.0528,72:0.0540,73:0.0553,74:0.0567,75:0.0582,76:0.0598,77:0.0617,78:0.0636,79:0.0658,80:0.0682,81:0.0708,82:0.0738,83:0.0771,84:0.0808,85:0.0851,86:0.0899,87:0.0955,88:0.1021,89:0.1099,90:0.1192,91:0.1306,92:0.1449,93:0.1634,94:0.1879};
+  const PRESETS = {
+    std65:  {age:65, spend:58000, rrsp:650000,  tfsa:120000, gov:23000, real:3.5},
+    claw:   {age:65, spend:78000, rrsp:1450000, tfsa:150000, gov:28000, real:4.0},
+    early60:{age:60, spend:62000, rrsp:800000,  tfsa:140000, gov:22000, real:3.5},
+    modest: {age:65, spend:45000, rrsp:300000,  tfsa:60000,  gov:23000, real:3.0}
+  };
+  function calc() {
+    const startAge = Math.min(85, Math.max(55, +$('rf-age').value || 65));
+    const spend = Math.max(15000, +$('rf-spend').value || 55000);
+    let rrsp = Math.max(0, +$('rf-rrsp').value || 0);
+    let tfsa = Math.max(0, +$('rf-tfsa').value || 0);
+    const gov = Math.max(0, +$('rf-gov').value || 0);
+    const r = (+$('rf-real').value || 3.5) / 100;
+
+    let min71 = 0, peakRrif = 0, balAt90 = 0, clawYrs = 0, runOutAge = null;
+    for (let age = startAge; age <= 95; age++) {
+      const govActive = age >= 65 ? gov : 0;
+      const factor = age >= 95 ? 0.20 : (RRIF[age] || 0);
+      const mandMin = rrsp * factor;
+      if (age === 71) min71 = mandMin;
+      if (mandMin > peakRrif) peakRrif = mandMin;
+
+      // Estimate pre-tax draw needed from RRSP first, then TFSA
+      const effTax = (govActive + mandMin) > 95323 ? 0.28 : 0.20;
+      let rrspDraw = mandMin;
+      let afterTax = (govActive + rrspDraw) * (1 - effTax);
+      if (afterTax < spend) {
+        const gap = spend - afterTax;
+        const extraRrsp = Math.min(Math.max(0, rrsp - rrspDraw), gap / (1 - effTax));
+        rrspDraw += extraRrsp;
+        afterTax += extraRrsp * (1 - effTax);
+      }
+      let tfsaDraw = 0;
+      if (afterTax < spend) {
+        tfsaDraw = Math.min(tfsa, spend - afterTax);
+        afterTax += tfsaDraw;
+      }
+      const taxableInc = govActive + rrspDraw;
+      if (age >= 65 && taxableInc > 95323) clawYrs++;
+      if (afterTax + 100 < spend && runOutAge === null) runOutAge = age;
+
+      rrsp = Math.max(0, (rrsp - rrspDraw)) * (1 + r);
+      tfsa = Math.max(0, (tfsa - tfsaDraw)) * (1 + r);
+      if (age === 90) balAt90 = rrsp + tfsa;
+    }
+    if (startAge > 71) min71 = (+$('rf-rrsp').value || 0) * (RRIF[startAge] || 0.0528);
+    $('rf-lasts').textContent = runOutAge ? 'Runs short at age ' + runOutAge : 'Lasts past age 95';
+    $('rf-hero').classList.toggle('is-warn', Boolean(runOutAge) || clawYrs >= 3);
+    $('rf-min71').textContent = fmt(min71) + '/yr';
+    $('rf-peak').textContent = fmt(peakRrif) + '/yr';
+    $('rf-at90').textContent = fmt(balAt90);
+    $('rf-claw').textContent = clawYrs + (clawYrs === 1 ? ' year' : ' years');
+    $('rf-sub').textContent = runOutAge
+      ? 'Portfolio depletes around age ' + runOutAge + ' at ' + fmt(spend) + '/yr spending. Trimming spending or deferring CPP/OAS extends runway.'
+      : (clawYrs > 0 ? 'Portfolio lasts past 95, but forced RRIF minimums push taxable income above $95,323 in ' + clawYrs + ' years — consider an earlier RRSP meltdown!' : 'Strong sustainability: covers ' + fmt(spend) + '/yr after tax through age 95 with zero OAS clawback danger years.');
+  }
+  document.querySelectorAll('.calc-preset-btn').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('.calc-preset-btn').forEach(x => x.classList.remove('is-active'));
+    b.classList.add('is-active');
+    const p = PRESETS[b.dataset.preset];
+    if (!p) return;
+    Object.keys(p).forEach(k => $('rf-' + k).value = p[k]);
+    calc();
+  }));
+  $('rf-form').addEventListener('input', calc);
+  $('rf-reset').addEventListener('click', () => { document.querySelector('[data-preset="std65"]').click(); });
+  $('rf-copy').addEventListener('click', () => {
+    const u = new URL(location.href);
+    ['age','spend','rrsp','tfsa','gov','real'].forEach(k => u.searchParams.set(k, $('rf-' + k).value));
+    navigator.clipboard?.writeText(u.toString());
+    $('rf-msg').textContent = 'Link copied!';
+    setTimeout(() => $('rf-msg').textContent = '', 2500);
+  });
+  const sp = new URLSearchParams(location.search);
+  ['age','spend','rrsp','tfsa','gov','real'].forEach(k => { if (sp.has(k)) $('rf-' + k).value = sp.get(k); });
+  calc();
+})();
+  </script>
+</body>
+</html>

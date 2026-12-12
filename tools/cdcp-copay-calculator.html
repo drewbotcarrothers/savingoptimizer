@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-B1DYC7P4D4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-B1DYC7P4D4');
+  </script>
+  <meta name="google-adsense-account" content="ca-pub-7909541570116920">
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Canadian Dental Care Plan (CDCP) Co-Pay Calculator 2026–27</title>
+  <meta name="description" content="Free 2026–27 CDCP dental co-pay calculator (0%, 40%, 60% tiers under $90,000 AFNI). Estimate what CDCP pays vs what you still owe when clinics charge more.">
+  <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css?v=11">
+  <link rel="canonical" href="https://savingoptimizer.com/tools/cdcp-copay-calculator.html">
+  <meta name="author" content="Andrew">
+  <meta name="theme-color" content="#0F7A4B">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Saving Optimizer">
+  <meta property="og:title" content="Canadian Dental Care Plan (CDCP) Co-Pay Calculator 2026–27">
+  <meta property="og:description" content="Check your 2026–27 CDCP co-pay tier (0% under $70K, 40% at $70K–$79.9K, 60% at $80K–$89.9K) and see how clinic balance billing affects your final bill.">
+  <meta property="og:url" content="https://savingoptimizer.com/tools/cdcp-copay-calculator.html">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:image" content="https://savingoptimizer.com/assets/featured/canadian-dental-care-plan-2026-27-og.jpg?v=20261008">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Canadian Dental Care Plan (CDCP) Co-Pay Calculator 2026–27">
+  <meta name="twitter:description" content="Check your 2026–27 CDCP co-pay tier (0% under $70K, 40% at $70K–$79.9K, 60% at $80K–$89.9K) and see how clinic balance billing affects your final bill.">
+  <meta name="twitter:image" content="https://savingoptimizer.com/assets/featured/canadian-dental-care-plan-2026-27-og.jpg?v=20261008">
+  <link rel="alternate" type="text/plain" title="LLMs" href="/llms.txt">
+  <meta name="article:section" content="Healthcare">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Canadian Dental Care Plan (CDCP) Co-Pay Calculator 2026-27",
+  "url": "https://savingoptimizer.com/tools/cdcp-copay-calculator.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en-CA",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CAD" },
+  "description": "Free Canadian Dental Care Plan (CDCP) out-of-pocket estimator for 2026-27 using official Canada.ca co-pay tiers (0%, 40%, 60%) plus clinic fee-guide balance billing differences.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://savingoptimizer.com/about/andrew.html#andrew",
+    "name": "Andrew",
+    "url": "https://savingoptimizer.com/about/andrew.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://savingoptimizer.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Free Tools", "item": "https://savingoptimizer.com/tools/" },
+    { "@type": "ListItem", "position": 3, "name": "CDCP Co-Pay Calculator", "item": "https://savingoptimizer.com/tools/cdcp-copay-calculator.html" }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "If CDCP covers 100%, why might I still owe money at the dentist?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "CDCP pays 100% of its own established CDCP fee grid — not automatically 100% of your dental clinic's fee. If your clinic charges $1,200 and the CDCP established fee is $1,000, you still owe the $200 difference directly to the clinic."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the 2026–27 CDCP co-pay income tiers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Under $70,000 adjusted family net income: 0% co-pay (CDCP pays 100% of CDCP fees). $70,000 to $79,999: 40% co-pay. $80,000 to $89,999: 60% co-pay. $90,000 or more: not eligible."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does an employer HSA disqualify me from the CDCP?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Under Canada.ca eligibility rules, having access to any private dental coverage — including a workplace or spouse's Health Spending Account (HSA) that covers dental — makes you ineligible even if you don't use it."
+      }
+    }
+  ]
+}
+  </script>
+  <script async src="https://news.google.com/swg/js/v1/publisher.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="../index.html">
+        <picture><source srcset="../assets/logo-header.webp" type="image/webp"><img src="../assets/logo-header.png" width="247" height="56" alt="Saving Optimizer"></picture>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="../guides/index.html">Guides</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-nav>Toolkits (CA$15)</a></li>
+          <li class="nav-item has-mega">
+            <button type="button" class="nav-mega-toggle" aria-expanded="false" aria-controls="nav-categories">Categories</button>
+          </li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="nav-mega" id="nav-categories" hidden>
+      <div class="wrap nav-mega-inner">
+        <div class="nav-mega-top">
+          <span class="nav-mega-label">Browse by category</span>
+          <a class="nav-mega-all" href="../guides/index.html">View all guides</a>
+        </div>
+        <ul class="nav-mega-list">
+          <li><a href="../guides/food-groceries.html">Food &amp; Groceries</a></li>
+          <li><a href="../guides/transportation.html">Transportation</a></li>
+          <li><a href="../guides/housing.html">Housing</a></li>
+          <li><a href="../guides/utilities.html">Utilities</a></li>
+          <li><a href="../guides/kids.html">Kids</a></li>
+          <li><a href="../guides/clothing.html">Clothing</a></li>
+          <li><a href="../guides/personal-care.html">Personal Care</a></li>
+          <li><a href="../guides/travel.html">Travel</a></li>
+          <li><a href="../guides/personal-finance.html">Personal Finance</a></li>
+          <li><a href="../guides/insurance.html">Insurance</a></li>
+          <li><a href="../guides/healthcare.html">Healthcare</a></li>
+          <li><a href="../guides/household-items.html">Household Items and Supplies</a></li>
+          <li><a href="../guides/pets.html">Pets</a></li>
+          <li><a href="../guides/subscriptions.html">Subscriptions</a></li>
+          <li><a href="../guides/entertainment.html">Entertainment</a></li>
+          <li><a href="../guides/students.html">Students</a></li>
+          <li><a href="../guides/weddings.html">Weddings</a></li>
+          <li><a href="../guides/events.html">Events</a></li>
+          <li><a href="../guides/education.html">Education</a></li>
+          <li><a href="../guides/technology.html">Technology</a></li>
+          <li><a href="../guides/internet.html">Internet</a></li>
+          <li><a href="../guides/sports.html">Sports</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="article-wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li aria-current="page">CDCP Co-Pay Calculator</li>
+        </ol>
+      </nav>
+      <p class="kicker">Healthcare · Free CDCP Estimator</p>
+      <h1>Canadian Dental Care Plan (CDCP) Co-Pay Calculator</h1>
+      <p class="article-meta">Official 2026–27 Canada.ca tiers + clinic balance billing · Runs locally in your browser · By <a href="../about/andrew.html" rel="author">Andrew</a> · Updated <time datetime="2026-12-08">8 Dec 2026</time></p>
+
+      <div class="prose">
+        <p>Even in the <strong>0% co-pay tier (under $70,000 AFNI)</strong>, you can still owe your dentist money if the clinic charges more than the federal CDCP fee grid. Enter your Adjusted Family Net Income, the clinic's quoted bill, and the CDCP established fee to see your true out-of-pocket cost before you sit in the chair.</p>
+      </div>
+
+      <section class="calc-shell" aria-label="CDCP Dental Co-Pay Calculator">
+        <div class="calc-presets">
+          <span>Quick examples:</span>
+          <button type="button" class="calc-preset-btn is-active" data-preset="tier0">Under $70K ($1,200 clinic vs $1,000 CDCP fee)</button>
+          <button type="button" class="calc-preset-btn" data-preset="tier40">$74,000 AFNI (40% co-pay cliff)</button>
+          <button type="button" class="calc-preset-btn" data-preset="tier60">$84,000 AFNI (60% co-pay)</button>
+          <button type="button" class="calc-preset-btn" data-preset="over90">$92,000 AFNI (ineligible)</button>
+        </div>
+
+        <div class="calc-grid">
+          <form class="calc-inputs" id="cdcp-form" onsubmit="return false;">
+            <div class="calc-field">
+              <label for="d-afni">Adjusted Family Net Income (Line 23600 total)</label>
+              <input id="d-afni" type="number" min="0" max="250000" step="1000" value="62000">
+            </div>
+
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="d-clinic">Clinic's quoted bill (CA$)</label>
+                <input id="d-clinic" type="number" min="0" max="25000" step="25" value="1200">
+              </div>
+              <div class="calc-field">
+                <label for="d-fee">CDCP established fee (CA$) <span class="calc-hint">(ask clinic)</span></label>
+                <input id="d-fee" type="number" min="0" max="25000" step="25" value="1000">
+              </div>
+            </div>
+
+            <label class="calc-check">
+              <input id="d-private" type="checkbox">
+              <span>Have access to private/work/spouse dental insurance or HSA</span>
+            </label>
+          </form>
+
+          <div class="calc-output" aria-live="polite">
+            <div class="calc-hero-box" id="d-hero">
+              <p class="calc-hero-label" id="d-hero-lbl">Estimated Total You Pay Out of Pocket</p>
+              <p class="calc-hero-value" id="d-owe-val">$200</p>
+              <p class="calc-hero-sub" id="d-hero-sub">0% CDCP co-pay ($0) + $200 clinic fee-guide difference. CDCP pays $1,000 (83% of clinic bill).</p>
+            </div>
+
+            <div class="calc-kpi-grid">
+              <div class="calc-kpi">
+                <span class="calc-kpi-label">Your CDCP co-pay tier</span>
+                <span class="calc-kpi-val" id="d-tier">0% co-pay</span>
+              </div>
+              <div class="calc-kpi">
+                <span class="calc-kpi-label">CDCP pays (Sun Life)</span>
+                <span class="calc-kpi-val" id="d-plan-pays">$1,000</span>
+              </div>
+              <div class="calc-kpi">
+                <span class="calc-kpi-label">Your co-pay on CDCP fee</span>
+                <span class="calc-kpi-val" id="d-copay-amt">$0</span>
+              </div>
+              <div class="calc-kpi">
+                <span class="calc-kpi-label">Clinic fee-guide balance</span>
+                <span class="calc-kpi-val" id="d-balance">$200</span>
+              </div>
+            </div>
+
+            <div class="calc-share-row">
+              <button type="button" class="btn btn-primary" id="d-copy-link">Copy shareable link</button>
+              <button type="button" class="btn btn-ghost" id="d-reset">Reset</button>
+              <span class="calc-share-msg" id="d-share-msg" aria-live="polite"></span>
+            </div>
+                      <p class="calc-embed-credit">Powered by <a href="https://savingoptimizer.com/tools/cdcp-copay-calculator.html" target="_blank" rel="noopener">Saving Optimizer — Free Canadian Calculators</a></p>
+          </div>
+        </div>
+      </section>
+      <details class="calc-embed-box">
+        <summary>Embed this calculator on your blog or website (free)</summary>
+        <p>Copy and paste this snippet to embed the interactive calculator on any page. Keep the credit link to Saving Optimizer.</p>
+        <textarea class="calc-embed-code" readonly rows="4" aria-label="Calculator embed code">&lt;iframe src="https://savingoptimizer.com/tools/cdcp-copay-calculator.html?embed=1" title="CDCP Dental Co-Pay & Clinic Bill Calculator" width="100%" height="740" style="border:1px solid #e5e7eb;border-radius:12px;max-width:860px;" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;p&gt;Calculator by &lt;a href="https://savingoptimizer.com/tools/cdcp-copay-calculator.html"&gt;Saving Optimizer&lt;/a&gt;.&lt;/p&gt;</textarea>
+        <p style="margin-top:0.6rem;"><button type="button" class="btn btn-ghost calc-embed-copy">Copy embed code</button> <span class="calc-share-msg calc-embed-msg" role="status" aria-live="polite"></span></p>
+      </details>
+
+      <div class="prose">
+        <h2>Questions to ask your dentist before treatment</h2>
+        <ol>
+          <li><strong>"Do you direct-bill Sun Life under the CDCP?"</strong> (Confirm before booking.)</li>
+          <li><strong>"What is the CDCP established fee vs. your clinic's fee for each procedure code?"</strong> (Get any balance-billing gap in writing.)</li>
+          <li><strong>"Does any part of this treatment require CDCP preauthorization?"</strong> (Crowns, partial dentures, and major work often do.)</li>
+        </ol>
+
+        <div class="sources">
+          <h2>Official Canadian sources</h2>
+          <ul>
+            <li><a href="https://www.canada.ca/en/services/benefits/dental/dental-care-plan/qualify.html" rel="noopener" target="_blank">Canada.ca — Canadian Dental Care Plan: Do you qualify?</a> (AFNI under $90,000, no private dental access).</li>
+            <li><a href="https://www.canada.ca/en/services/benefits/dental/dental-care-plan/coverage.html" rel="noopener" target="_blank">Canada.ca — CDCP Co-Payments and Additional Charges</a> (0% / 40% / 60% tiers &amp; balance billing).</li>
+          </ul>
+        </div>
+      </div>
+
+      <section class="related-guides" aria-labelledby="related-heading">
+        <h2 id="related-heading">Related CDCP &amp; healthcare guides</h2>
+        <ul class="related-list">
+          <li><a href="../guides/articles/canadian-dental-care-plan-2026-27.html">Canadian Dental Care Plan 2026–27<span>Full eligibility, renewals, and co-pay guide.</span></a></li>
+          <li><a href="../guides/articles/dental-work-without-overpaying-canada.html">Dental Work Without Overpaying in Canada<span>How to compare procedure codes and quotes.</span></a></li>
+          <li><a href="../guides/articles/medical-expense-tax-credit-canada.html">Medical Expense Tax Credit (METC)<span>Claiming eligible out-of-pocket dental costs.</span></a></li>
+          <li><a href="../tools/">All Free Canadian Calculators<span>See all free tools and live trackers.</span></a></li>
+        </ul>
+      </section>
+
+      <div class="disclosure">
+        <p><strong>Note:</strong> Educational estimate only, not dental or tax advice. Confirm your eligibility in My Service Canada Account and confirm procedure fees with your dental clinic and Sun Life before treatment.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid footer-grid-simple">
+      <div class="footer-brand">
+        <a class="footer-wordmark" href="../index.html">
+          <picture><source srcset="../assets/logo-moose-64.webp" type="image/webp"><img src="../assets/logo-moose-64.png" width="32" height="32" alt="" style="display:block;"></picture>
+          Saving Optimizer
+        </a>
+        <p>Practical guides for Canadians who want to keep more of what they earn — without the jargon.</p>
+      </div>
+      <div class="footer-col">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="../guides/index.html">All guides &amp; categories</a></li>
+          <li><a href="../tools/">Free calculators &amp; data tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-footer>Savings toolkits (CA$15 each)</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+          <li><a href="https://www.youtube.com/@SavingOptimizer">YouTube</a></li>
+          <li><a href="../how-we-create-content.html">How we create content</a></li>
+          <li><a href="../privacy.html">Privacy policy</a></li>
+          <li><a href="../terms.html">Terms of use</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Free tools &amp; hubs</h2>
+        <ul>
+          <li><a href="../tools/">All Free Calculators &amp; Tools</a></li>
+          <li><a href="tfsa-room-calculator.html">2027 TFSA Room Calculator</a></li>
+          <li><a href="ontario-hydro-plan-calculator.html">Ontario Hydro Plan Picker</a></li>
+          <li><a href="ccb-rrsp-calculator.html">CCB + RRSP Boost Calculator</a></li>
+          <li><a href="costco-membership-calculator.html">Costco Membership Calculator</a></li>
+          <li><a href="resp-cesg-calculator.html">RESP CESG Catch-Up Calculator</a></li>
+          <li><a href="cdcp-copay-calculator.html">CDCP Dental Co-Pay Calculator</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-favorite" style="margin-bottom:1.25rem"><div google-add-preferred-source-btn data-theme="dark"></div></div><div class="wrap footer-bottom">
+      <p>© 2026 Saving Optimizer. Written for Canadian households.</p>
+      <p class="footer-disclaimer">Education only. Not financial, tax, legal, or insurance advice. <a href="../how-we-create-content.html">How we create content</a>.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js?v=6" defer></script>
+  <script>
+  (function () {
+    "use strict";
+    var elAfni = document.getElementById("d-afni");
+    var elClinic = document.getElementById("d-clinic");
+    var elFee = document.getElementById("d-fee");
+    var elPriv = document.getElementById("d-private");
+
+    var heroBox = document.getElementById("d-hero");
+    var oweVal = document.getElementById("d-owe-val");
+    var heroSub = document.getElementById("d-hero-sub");
+    var kTier = document.getElementById("d-tier");
+    var kPlan = document.getElementById("d-plan-pays");
+    var kCopay = document.getElementById("d-copay-amt");
+    var kBal = document.getElementById("d-balance");
+    var copyBtn = document.getElementById("d-copy-link");
+    var resetBtn = document.getElementById("d-reset");
+    var shareMsg = document.getElementById("d-share-msg");
+
+    function cad(n) { return "$" + Math.round(n).toLocaleString("en-CA"); }
+
+    function calc() {
+      var afni = Math.max(0, parseFloat(elAfni.value) || 0);
+      var clinic = Math.max(0, parseFloat(elClinic.value) || 0);
+      var fee = Math.max(0, parseFloat(elFee.value) || 0);
+      var hasPriv = !!elPriv.checked;
+
+      var eligible = !hasPriv && afni < 90000;
+      if (!eligible) {
+        heroBox.classList.add("is-warn");
+        oweVal.textContent = cad(clinic) + " (Not eligible)";
+        heroSub.textContent = hasPriv
+          ? "Having access to private/work/spouse dental coverage or a dental HSA disqualifies you from CDCP (even if unused)."
+          : "Adjusted Family Net Income of $90,000 or more is above the CDCP eligibility ceiling.";
+        kTier.textContent = "Ineligible";
+        kPlan.textContent = "$0";
+        kCopay.textContent = "—";
+        kBal.textContent = "—";
+        return;
+      }
+
+      var copayRate = afni < 70000 ? 0 : (afni < 80000 ? 0.40 : 0.60);
+      var coveredBase = Math.min(clinic, fee);
+      var planPays = coveredBase * (1 - copayRate);
+      var copayAmt = coveredBase * copayRate;
+      var balance = Math.max(0, clinic - fee);
+      var totalOwe = copayAmt + balance;
+
+      heroBox.classList.remove("is-warn");
+      oweVal.textContent = cad(totalOwe);
+      var pctCovered = clinic > 0 ? Math.round((planPays / clinic) * 100) : 0;
+      var cliffTip = "";
+      if (afni >= 70000 && afni <= 75000) {
+        cliffTip = " Tip: you are " + cad(afni - 69999) + " above the $70,000 0% co-pay cliff (an RRSP/FHSA deduction lowers next renewal's AFNI).";
+      } else if (afni >= 80000 && afni <= 85000) {
+        cliffTip = " Tip: you are " + cad(afni - 79999) + " above the $80,000 40% co-pay tier.";
+      }
+      heroSub.textContent =
+        Math.round(copayRate * 100) + "% CDCP co-pay (" + cad(copayAmt) + ") + " + cad(balance) +
+        " clinic fee-guide difference. CDCP pays " + cad(planPays) + " (" + pctCovered + "% of your bill)." + cliffTip;
+
+      kTier.textContent = Math.round(copayRate * 100) + "% co-pay";
+      kPlan.textContent = cad(planPays);
+      kCopay.textContent = cad(copayAmt);
+      kBal.textContent = cad(balance);
+    }
+
+    var PRESETS = {
+      tier0:  { afni: 62000, clinic: 1200, fee: 1000, priv: false },
+      tier40: { afni: 74000, clinic: 1200, fee: 1000, priv: false },
+      tier60: { afni: 84000, clinic: 1200, fee: 1000, priv: false },
+      over90: { afni: 92000, clinic: 1200, fee: 1000, priv: false }
+    };
+
+    document.querySelectorAll("[data-preset]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var p = PRESETS[btn.getAttribute("data-preset")];
+        if (!p) return;
+        elAfni.value = p.afni; elClinic.value = p.clinic; elFee.value = p.fee; elPriv.checked = p.priv;
+        document.querySelectorAll("[data-preset]").forEach(function (b) { b.classList.toggle("is-active", b === btn); });
+        calc();
+      });
+    });
+
+    [elAfni, elClinic, elFee, elPriv].forEach(function (el) {
+      el.addEventListener("input", calc); el.addEventListener("change", calc);
+    });
+
+    resetBtn.addEventListener("click", function () {
+      var p = PRESETS.tier0;
+      elAfni.value = p.afni; elClinic.value = p.clinic; elFee.value = p.fee; elPriv.checked = p.priv;
+      shareMsg.textContent = ""; calc();
+    });
+
+    copyBtn.addEventListener("click", function () {
+      var params = new URLSearchParams({
+        i: elAfni.value, c: elClinic.value, f: elFee.value, p: elPriv.checked ? "1" : "0"
+      });
+      var url = window.location.origin + window.location.pathname + "?" + params.toString();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () { shareMsg.textContent = "Link copied."; }).catch(function () { shareMsg.textContent = url; });
+      } else { shareMsg.textContent = url; }
+    });
+
+    var qp = new URLSearchParams(window.location.search);
+    if (qp.has("i")) elAfni.value = qp.get("i");
+    if (qp.has("c")) elClinic.value = qp.get("c");
+    if (qp.has("f")) elFee.value = qp.get("f");
+    if (qp.has("p")) elPriv.checked = qp.get("p") === "1";
+    calc();
+  })();
+  </script>
+</body>
+</html>

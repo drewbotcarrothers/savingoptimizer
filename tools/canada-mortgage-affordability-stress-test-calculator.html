@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-B1DYC7P4D4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-B1DYC7P4D4');
+  </script>
+  <meta name="google-adsense-account" content="ca-pub-7909541570116920">
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Canada Mortgage Affordability & Stress Test Calculator (2026)</title>
+  <meta name="description" content="Calculate maximum Canadian home price under OSFI's 5.25% / +2% stress test, 39% GDS & 44% TDS limits, CMHC insurance tiers, and car-payment debt drag.">
+  <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css?v=11">
+  <link rel="canonical" href="https://savingoptimizer.com/tools/canada-mortgage-affordability-stress-test-calculator.html">
+  <meta name="author" content="Andrew">
+  <meta name="theme-color" content="#0F7A4B">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Saving Optimizer">
+  <meta property="og:title" content="Canada Mortgage Affordability & Stress Test Calculator (2026) — Saving Optimizer">
+  <meta property="og:description" content="Calculate maximum Canadian home price under OSFI's 5.25% / +2% stress test, 39% GDS & 44% TDS limits, CMHC insurance tiers, and car-payment debt drag.">
+  <meta property="og:url" content="https://savingoptimizer.com/tools/canada-mortgage-affordability-stress-test-calculator.html">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:image" content="https://savingoptimizer.com/assets/og-default.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Canada Mortgage Affordability & Stress Test Calculator (2026) — Saving Optimizer">
+  <meta name="twitter:description" content="Calculate maximum Canadian home price under OSFI's 5.25% / +2% stress test, 39% GDS & 44% TDS limits, CMHC insurance tiers, and car-payment debt drag.">
+  <meta name="twitter:image" content="https://savingoptimizer.com/assets/og-default.jpg">
+  <link rel="alternate" type="text/plain" title="LLMs" href="/llms.txt">
+  <meta name="article:section" content="Housing">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Canada Mortgage Affordability & Stress Test Calculator",
+  "url": "https://savingoptimizer.com/tools/canada-mortgage-affordability-stress-test-calculator.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en-CA",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CAD"
+  },
+  "description": "Calculate maximum Canadian home price under OSFI's 5.25% / +2% stress test, 39% GDS & 44% TDS limits, CMHC insurance tiers, and car-payment debt drag.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://savingoptimizer.com/about/andrew.html#andrew",
+    "name": "Andrew",
+    "url": "https://savingoptimizer.com/about/andrew.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://savingoptimizer.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Free Tools",
+      "item": "https://savingoptimizer.com/tools/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Mortgage Affordability",
+      "item": "https://savingoptimizer.com/tools/canada-mortgage-affordability-stress-test-calculator.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the Canadian mortgage stress test rate in 2026?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You must qualify at the higher of 5.25% or your contract mortgage rate plus 2.00%. For example, a 4.29% fixed mortgage is stress-tested at 6.29% using Canadian semi-annual compounding."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does a $500/month car payment reduce my mortgage approval?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If your Total Debt Service (TDS) ratio is the binding limit, a $500/month car loan reduces your eligible mortgage by roughly $75,000 to $85,000 at a 6.29% qualifying rate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can first-time buyers get a 30-year insured mortgage in Canada?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Canada expanded 30-year amortizations to eligible first-time home buyers (and buyers of newly built homes) with less than 20% down, subject to a 0.20% CMHC premium surcharge and the $1.5 million insured price cap."
+      }
+    }
+  ]
+}
+  </script>
+  <script async src="https://news.google.com/swg/js/v1/publisher.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="../index.html">
+        <picture><source srcset="../assets/logo-header.webp" type="image/webp"><img src="../assets/logo-header.png" width="247" height="56" alt="Saving Optimizer"></picture>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="../guides/index.html">Guides</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-nav>Toolkits (CA$15)</a></li>
+          <li class="nav-item has-mega">
+            <button type="button" class="nav-mega-toggle" aria-expanded="false" aria-controls="nav-categories">Categories</button>
+          </li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="nav-mega" id="nav-categories" hidden>
+      <div class="wrap nav-mega-inner">
+        <div class="nav-mega-top">
+          <span class="nav-mega-label">Browse by category</span>
+          <a class="nav-mega-all" href="../guides/index.html">View all guides</a>
+        </div>
+        <ul class="nav-mega-list">
+          <li><a href="../guides/food-groceries.html">Food &amp; Groceries</a></li>
+          <li><a href="../guides/transportation.html">Transportation</a></li>
+          <li><a href="../guides/housing.html">Housing</a></li>
+          <li><a href="../guides/utilities.html">Utilities</a></li>
+          <li><a href="../guides/kids.html">Kids</a></li>
+          <li><a href="../guides/clothing.html">Clothing</a></li>
+          <li><a href="../guides/personal-care.html">Personal Care</a></li>
+          <li><a href="../guides/travel.html">Travel</a></li>
+          <li><a href="../guides/personal-finance.html">Personal Finance</a></li>
+          <li><a href="../guides/insurance.html">Insurance</a></li>
+          <li><a href="../guides/healthcare.html">Healthcare</a></li>
+          <li><a href="../guides/household-items.html">Household Items and Supplies</a></li>
+          <li><a href="../guides/pets.html">Pets</a></li>
+          <li><a href="../guides/subscriptions.html">Subscriptions</a></li>
+          <li><a href="../guides/entertainment.html">Entertainment</a></li>
+          <li><a href="../guides/students.html">Students</a></li>
+          <li><a href="../guides/weddings.html">Weddings</a></li>
+          <li><a href="../guides/events.html">Events</a></li>
+          <li><a href="../guides/education.html">Education</a></li>
+          <li><a href="../guides/technology.html">Technology</a></li>
+          <li><a href="../guides/internet.html">Internet</a></li>
+          <li><a href="../guides/sports.html">Sports</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="article-wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li aria-current="page">Mortgage Affordability</li>
+        </ol>
+      </nav>
+      <p class="kicker">Housing · OSFI Stress Test & CMHC</p>
+      <h1>Canada Mortgage Affordability &amp; Stress Test Calculator</h1>
+      <p class="article-meta">OSFI B-20 stress test · 39% GDS / 44% TDS · CMHC insured tiers up to $1.5M · Runs locally in your browser · By <a href="../about/andrew.html" rel="author">Andrew</a> · Updated <time datetime="2026-12-10">10 Dec 2026</time></p>
+
+      <div class="prose">
+        <p>Canadian banks do not qualify you at your contract mortgage rate — they test your budget at the higher of <strong>5.25% or your contract rate + 2%</strong> under OSFI's B-20 stress test, capped by <strong>39% Gross Debt Service (GDS)</strong> and <strong>44% Total Debt Service (TDS)</strong>. Enter your household income, down payment, and monthly debts to see your real maximum home price — and how much borrowing power a car loan quietly eats.</p>
+      </div>
+
+      <section class="calc-shell" aria-label="Canada Mortgage Affordability Calculator">
+        <div class="calc-presets">
+          <span class="calc-presets-label">Scenarios:</span>
+          <button type="button" class="calc-preset-btn is-active" data-preset="couple">First-time couple ($140k, $0 debt)</button>
+          <button type="button" class="calc-preset-btn" data-preset="cardrag">Same couple + $900/mo car/debt</button>
+          <button type="button" class="calc-preset-btn" data-preset="condo">Single buyer ($95k, $550 condo fee)</button>
+          <button type="button" class="calc-preset-btn" data-preset="moveup">20% down move-up ($210k)</button>
+        </div>
+        <div class="calc-grid">
+          <form class="calc-inputs" id="ma-form" onsubmit="return false;">
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="ma-inc">Gross annual household income ($)</label>
+                <input type="number" id="ma-inc" min="20000" max="1500000" step="2500" value="140000">
+              </div>
+              <div class="calc-field">
+                <label for="ma-down">Down payment saved ($)</label>
+                <input type="number" id="ma-down" min="5000" max="1500000" step="2500" value="65000">
+              </div>
+            </div>
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="ma-rate">Contract mortgage rate (%)</label>
+                <input type="number" id="ma-rate" min="1.5" max="12" step="0.05" value="4.29">
+              </div>
+              <div class="calc-field">
+                <label for="ma-amort">Amortization (years)</label>
+                <select id="ma-amort">
+                  <option value="25" selected>25 years (standard)</option>
+                  <option value="30">30 years (20%+ down or FTHB)</option>
+                </select>
+              </div>
+            </div>
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="ma-debt">Monthly car, student &amp; card payments ($)</label>
+                <input type="number" id="ma-debt" min="0" max="10000" step="50" value="0">
+              </div>
+              <div class="calc-field">
+                <label for="ma-tax">Est. property tax + heat ($/mo)</label>
+                <input type="number" id="ma-tax" min="100" max="3000" step="25" value="450">
+              </div>
+            </div>
+            <div class="calc-field">
+              <label for="ma-condo">Monthly condo / strata fees ($) <span class="calc-hint">(lenders count 50% in GDS/TDS)</span></label>
+              <input type="number" id="ma-condo" min="0" max="3000" step="25" value="0">
+            </div>
+            <div class="calc-share-row">
+              <button type="button" class="btn btn-primary" id="ma-copy">Copy shareable link</button>
+              <button type="button" class="btn btn-ghost" id="ma-reset">Reset</button>
+              <span class="calc-share-msg" id="ma-msg" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+          <div class="calc-results" aria-live="polite">
+            <div class="calc-hero-box" id="ma-hero">
+              <p class="calc-hero-label">Estimated max Canadian home price</p>
+              <p class="calc-hero-val" id="ma-maxprice">$662,000</p>
+              <p class="calc-hero-sub" id="ma-sub"></p>
+            </div>
+            <div class="calc-metrics">
+              <div class="calc-metric">
+                <span class="calc-metric-label">Qualifying stress-test rate</span>
+                <strong class="calc-metric-val" id="ma-stress">6.29%</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">Actual monthly mortgage payment</span>
+                <strong class="calc-metric-val" id="ma-pmt">$3,250/mo</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">CMHC mortgage insurance</span>
+                <strong class="calc-metric-val" id="ma-cmhc">$18,500</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">Borrowing power lost to debt</span>
+                <strong class="calc-metric-val" id="ma-drag">$0</strong>
+              </div>
+            </div>
+            <p class="calc-embed-credit">Powered by <a href="https://savingoptimizer.com/tools/canada-mortgage-affordability-stress-test-calculator.html" target="_blank" rel="noopener">Saving Optimizer — Free Canadian Calculators</a></p>
+          </div>
+        </div>
+      </section>
+
+      <details class="calc-embed-box">
+        <summary>Embed this calculator on your blog or website (free)</summary>
+        <p>Copy and paste this snippet to embed the interactive calculator on any page. Keep the credit link to Saving Optimizer.</p>
+        <textarea class="calc-embed-code" readonly rows="4" aria-label="Calculator embed code">&lt;iframe src="https://savingoptimizer.com/tools/canada-mortgage-affordability-stress-test-calculator.html?embed=1" title="Canada Mortgage Affordability & Stress Test Calculator" width="100%" height="860" style="border:1px solid #e5e7eb;border-radius:12px;max-width:860px;" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;p&gt;Calculator by &lt;a href="https://savingoptimizer.com/tools/canada-mortgage-affordability-stress-test-calculator.html"&gt;Saving Optimizer&lt;/a&gt;.&lt;/p&gt;</textarea>
+        <p style="margin-top:0.6rem;"><button type="button" class="btn btn-ghost calc-embed-copy">Copy embed code</button> <span class="calc-share-msg calc-embed-msg" role="status" aria-live="polite"></span></p>
+      </details>
+
+      <div class="prose">
+                <h2>How Canada's mortgage stress test and GDS/TDS caps work</h2>
+        <p>Federally regulated Canadian lenders (the Big 6 banks and prime monoline lenders) enforce two separate ceilings set by <a href="https://www.osfi-bsif.gc.ca/en" target="_blank" rel="noopener">OSFI Guideline B-20</a> and <a href="https://www.cmhc-schl.gc.ca/consumers/home-buying/calculators/affordability-calculator" target="_blank" rel="noopener">CMHC underwriting rules</a>:</p>
+        <ul>
+          <li><strong>Gross Debt Service (GDS ≤ 39%):</strong> Stress-tested mortgage payment + property taxes + heating + 50% of condo fees cannot exceed 39% of gross monthly income (35% if credit score is under 680).</li>
+          <li><strong>Total Debt Service (TDS ≤ 44%):</strong> Everything in GDS <em>plus</em> car loans, student loans, lines of credit, and minimum credit card payments (typically 3% of balance) cannot exceed 44% of gross income.</li>
+          <li><strong>Minimum down payment cap:</strong> Under Canadian rules, you need 5% on the first $500,000 and 10% on the portion from $500,000 to $1,499,999. Homes priced at $1,500,000 or more require 20% down. Even if your income supports more, your down payment caps your purchase price.</li>
+          <li><strong>The car-payment trap:</strong> Because TDS is capped at 44%, every $100/month of car or student loan payment once you hit the TDS ceiling shrinks your maximum mortgage by roughly <strong>$15,000 to $17,000</strong>.</li>
+        </ul>
+      </div>
+
+      <section class="article-faq" aria-labelledby="faq-heading">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>What is the Canadian mortgage stress test rate in 2026?</h3>
+            <p>You must qualify at the higher of 5.25% or your contract mortgage rate plus 2.00%. For example, a 4.29% fixed mortgage is stress-tested at 6.29% using Canadian semi-annual compounding.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How much does a $500/month car payment reduce my mortgage approval?</h3>
+            <p>If your Total Debt Service (TDS) ratio is the binding limit, a $500/month car loan reduces your eligible mortgage by roughly $75,000 to $85,000 at a 6.29% qualifying rate.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Can first-time buyers get a 30-year insured mortgage in Canada?</h3>
+            <p>Yes. Canada expanded 30-year amortizations to eligible first-time home buyers (and buyers of newly built homes) with less than 20% down, subject to a 0.20% CMHC premium surcharge and the $1.5 million insured price cap.</p>
+          </div>
+        </div>
+      </section>
+
+      <p class="author-box"><strong>About the author:</strong> <a href="../about/andrew.html">Andrew</a> is a personal finance expert, DIY investor and life optimizer based in Toronto, Canada.</p>
+
+      <section class="related-guides" aria-labelledby="related-heading">
+        <h2 id="related-heading">Keep going</h2>
+        <ul class="related-list">
+          <li><a href="../guides/articles/mortgage-stress-test-canada-buyers.html">Canada Mortgage Stress Test Guide<span>How to legally boost GDS/TDS qualification before applying</span></a></li>
+          <li><a href="first-time-home-buyer-rebate-calculator.html">First-Time Home Buyer Rebate Stacker<span>Stack the $50k GST rebate, provincial LTT rebates & FHSA refunds</span></a></li>
+          <li><a href="rent-vs-buy-canada-calculator.html">Rent vs. Buy Canada Calculator<span>Compare total 10-year net worth with province-aware closing costs</span></a></li>
+        </ul>
+      </section>
+
+      <div class="disclosure">
+        <p><strong>Disclosure:</strong> Education only, not tax, financial, or legal advice. Modeled on OSFI Guideline B-20 (max of 5.25% or contract + 2%), standard 39% GDS / 44% TDS prime ratios, Canadian semi-annual mortgage compounding, and CMHC insurance premium tiers (4.00% / 3.10% / 2.80% + 0.20% for 30-yr insured). Individual lenders may apply stricter credit-score caps or provincial LTT closing-cost cash tests.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid footer-grid-simple">
+      <div class="footer-brand">
+        <a class="footer-wordmark" href="../index.html">
+          <picture><source srcset="../assets/logo-moose-64.webp" type="image/webp"><img src="../assets/logo-moose-64.png" width="32" height="32" alt="" style="display:block;"></picture>
+          Saving Optimizer
+        </a>
+        <p>Practical guides for Canadians who want to keep more of what they earn — without the jargon.</p>
+      </div>
+      <div class="footer-col">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="../guides/index.html">All guides &amp; categories</a></li>
+          <li><a href="../tools/">Free calculators &amp; data tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-footer>Savings toolkits (CA$15 each)</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+          <li><a href="https://www.youtube.com/@SavingOptimizer">YouTube</a></li>
+          <li><a href="../how-we-create-content.html">How we create content</a></li>
+          <li><a href="../privacy.html">Privacy policy</a></li>
+          <li><a href="../terms.html">Terms of use</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Free tools &amp; hubs</h2>
+        <ul>
+          <li><a href="../tools/">All Free Calculators &amp; Tools</a></li>
+          <li><a href="tfsa-room-calculator.html">2027 TFSA Room Calculator</a></li>
+          <li><a href="ontario-hydro-plan-calculator.html">Ontario Hydro Plan Picker</a></li>
+          <li><a href="ccb-rrsp-calculator.html">CCB + RRSP Boost Calculator</a></li>
+          <li><a href="costco-membership-calculator.html">Costco Membership Calculator</a></li>
+          <li><a href="resp-cesg-calculator.html">RESP CESG Catch-Up Calculator</a></li>
+          <li><a href="cdcp-copay-calculator.html">CDCP Dental Co-Pay Calculator</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-favorite" style="margin-bottom:1.25rem"><div google-add-preferred-source-btn data-theme="dark"></div></div><div class="wrap footer-bottom">
+      <p>© 2026 Saving Optimizer. Written for Canadian households.</p>
+      <p class="footer-disclaimer">Education only. Not financial, tax, legal, or insurance advice. <a href="../how-we-create-content.html">How we create content</a>.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js?v=6" defer></script>
+  <script>
+(function(){
+  const $ = id => document.getElementById(id);
+  const fmt = n => '$' + Math.round(n).toLocaleString('en-CA');
+  const PRESETS = {
+    couple: {inc:140000, down:65000, rate:4.29, amort:25, debt:0, tax:450, condo:0},
+    cardrag:{inc:140000, down:65000, rate:4.29, amort:25, debt:900, tax:450, condo:0},
+    condo:  {inc:95000,  down:45000, rate:4.39, amort:30, debt:200, tax:320, condo:550},
+    moveup: {inc:210000, down:220000,rate:4.19, amort:30, debt:350, tax:620, condo:0}
+  };
+  function caMonthlyFactor(annualPct, years) {
+    const r = Math.pow(1 + (annualPct / 100) / 2, 1 / 6) - 1;
+    const n = years * 12;
+    if (r <= 0) return 1 / n;
+    return (r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1);
+  }
+  function minDownForPrice(p) {
+    if (p >= 1500000) return p * 0.20;
+    if (p <= 500000) return p * 0.05;
+    return 25000 + (p - 500000) * 0.10;
+  }
+  function cmhcRate(downRatio, amort) {
+    if (downRatio >= 0.20) return 0;
+    let base = downRatio >= 0.15 ? 0.028 : downRatio >= 0.10 ? 0.031 : 0.04;
+    if (amort >= 30) base += 0.002;
+    return base;
+  }
+  function solveMaxPrice(inc, down, rate, amort, debt, tax, condo) {
+    const grossMo = inc / 12;
+    const stressRate = Math.max(5.25, rate + 2.0);
+    const stressFac = caMonthlyFactor(stressRate, amort);
+    const maxHousingGDS = grossMo * 0.39 - tax - condo * 0.5;
+    const maxHousingTDS = grossMo * 0.44 - tax - condo * 0.5 - debt;
+    const allowedPmt = Math.max(0, Math.min(maxHousingGDS, maxHousingTDS));
+    const maxInsuredLoan = allowedPmt / stressFac;
+    // Binary search max home price P where loan+cmhc <= maxInsuredLoan AND down >= minDownForPrice(P)
+    let lo = 0, hi = 4000000;
+    for (let i = 0; i < 48; i++) {
+      const mid = (lo + hi) / 2;
+      const dpOk = down >= minDownForPrice(mid) - 1e-6;
+      const baseLoan = Math.max(0, mid - down);
+      const cRate = mid >= 1500000 ? 0 : cmhcRate(mid > 0 ? down / mid : 1, amort);
+      const totalLoan = baseLoan * (1 + cRate);
+      if (dpOk && totalLoan <= maxInsuredLoan + 1e-6) lo = mid; else hi = mid;
+    }
+    const price = Math.floor(lo / 500) * 500;
+    const baseLoan = Math.max(0, price - down);
+    const cRate = price >= 1500000 ? 0 : cmhcRate(price > 0 ? down / price : 1, amort);
+    const cmhc = baseLoan * cRate;
+    const totalLoan = baseLoan + cmhc;
+    const actualPmt = totalLoan * caMonthlyFactor(rate, amort);
+    const limiter = (down < minDownForPrice(price + 1000)) ? 'Down payment minimum' : (maxHousingTDS < maxHousingGDS ? '44% TDS (other debts)' : '39% GDS (income)');
+    return {price, stressRate, actualPmt, cmhc, totalLoan, limiter};
+  }
+  function calc() {
+    const inc = Math.max(20000, +$('ma-inc').value || 0);
+    const down = Math.max(5000, +$('ma-down').value || 0);
+    const rate = Math.max(1, +$('ma-rate').value || 4.29);
+    const amort = +$('ma-amort').value || 25;
+    const debt = Math.max(0, +$('ma-debt').value || 0);
+    const tax = Math.max(0, +$('ma-tax').value || 0);
+    const condo = Math.max(0, +$('ma-condo').value || 0);
+    const res = solveMaxPrice(inc, down, rate, amort, debt, tax, condo);
+    const resNoDebt = solveMaxPrice(inc, down, rate, amort, 0, tax, condo);
+    const drag = Math.max(0, resNoDebt.price - res.price);
+    $('ma-maxprice').textContent = fmt(res.price);
+    $('ma-stress').textContent = res.stressRate.toFixed(2) + '%';
+    $('ma-pmt').textContent = fmt(res.actualPmt) + '/mo';
+    $('ma-cmhc').textContent = res.cmhc > 0 ? fmt(res.cmhc) : '$0 (20%+ down)';
+    $('ma-drag').textContent = drag > 0 ? '-' + fmt(drag) : '$0';
+    $('ma-hero').classList.toggle('is-warn', drag >= 50000);
+    const dpPct = res.price > 0 ? (down / res.price * 100).toFixed(1) : '0.0';
+    $('ma-sub').textContent = 'Down payment: ' + dpPct + '% · Limiting factor: ' + res.limiter + ' · Total mortgage: ' + fmt(res.totalLoan) + '.';
+  }
+  document.querySelectorAll('.calc-preset-btn').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('.calc-preset-btn').forEach(x => x.classList.remove('is-active'));
+    b.classList.add('is-active');
+    const p = PRESETS[b.dataset.preset];
+    if (!p) return;
+    $('ma-inc').value = p.inc; $('ma-down').value = p.down; $('ma-rate').value = p.rate;
+    $('ma-amort').value = p.amort; $('ma-debt').value = p.debt; $('ma-tax').value = p.tax; $('ma-condo').value = p.condo;
+    calc();
+  }));
+  $('ma-form').addEventListener('input', calc);
+  $('ma-form').addEventListener('change', calc);
+  $('ma-reset').addEventListener('click', () => { document.querySelector('[data-preset="couple"]').click(); });
+  $('ma-copy').addEventListener('click', () => {
+    const u = new URL(location.href);
+    ['inc','down','rate','amort','debt','tax','condo'].forEach(k => u.searchParams.set(k, $('ma-' + k).value));
+    navigator.clipboard?.writeText(u.toString());
+    $('ma-msg').textContent = 'Link copied!';
+    setTimeout(() => $('ma-msg').textContent = '', 2500);
+  });
+  const sp = new URLSearchParams(location.search);
+  ['inc','down','rate','amort','debt','tax','condo'].forEach(k => { if (sp.has(k)) $('ma-' + k).value = sp.get(k); });
+  calc();
+})();
+  </script>
+</body>
+</html>

@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-B1DYC7P4D4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-B1DYC7P4D4');
+  </script>
+  <meta name="google-adsense-account" content="ca-pub-7909541570116920">
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Canadian Grocery Unit-Price & Shrinkflation Calculator</title>
+  <meta name="description" content="Free mobile-friendly Canadian grocery unit-price comparator (g, kg, lb, mL, L, sheets/pods). Spot bulk-size traps and calculate hidden shrinkflation %.">
+  <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css?v=11">
+  <link rel="canonical" href="https://savingoptimizer.com/tools/grocery-unit-price-shrinkflation-calculator.html">
+  <meta name="author" content="Andrew">
+  <meta name="theme-color" content="#0F7A4B">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Saving Optimizer">
+  <meta property="og:title" content="Canadian Grocery Unit-Price & Shrinkflation Calculator — Saving Optimizer">
+  <meta property="og:description" content="Free mobile-friendly Canadian grocery unit-price comparator (g, kg, lb, mL, L, sheets/pods). Spot bulk-size traps and calculate hidden shrinkflation %.">
+  <meta property="og:url" content="https://savingoptimizer.com/tools/grocery-unit-price-shrinkflation-calculator.html">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:image" content="https://savingoptimizer.com/assets/og-default.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Canadian Grocery Unit-Price & Shrinkflation Calculator — Saving Optimizer">
+  <meta name="twitter:description" content="Free mobile-friendly Canadian grocery unit-price comparator (g, kg, lb, mL, L, sheets/pods). Spot bulk-size traps and calculate hidden shrinkflation %.">
+  <meta name="twitter:image" content="https://savingoptimizer.com/assets/og-default.jpg">
+  <link rel="alternate" type="text/plain" title="LLMs" href="/llms.txt">
+  <meta name="article:section" content="Food & Groceries">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Canadian Grocery Unit-Price & Shrinkflation Comparator",
+  "url": "https://savingoptimizer.com/tools/grocery-unit-price-shrinkflation-calculator.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en-CA",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CAD"
+  },
+  "description": "Free mobile-friendly Canadian grocery unit-price comparator (g, kg, lb, mL, L, sheets/pods). Spot bulk-size traps and calculate hidden shrinkflation %.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://savingoptimizer.com/about/andrew.html#andrew",
+    "name": "Andrew",
+    "url": "https://savingoptimizer.com/about/andrew.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://savingoptimizer.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Free Tools",
+      "item": "https://savingoptimizer.com/tools/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Grocery Unit-Price & Shrinkflation Tool",
+      "item": "https://savingoptimizer.com/tools/grocery-unit-price-shrinkflation-calculator.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Are Canadian grocery stores legally required to show unit prices?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Quebec legally mandates standardized unit pricing on shelf tags; in Ontario, BC, and Alberta it is voluntary and stores often mix $/100g, $/kg, and $/unit on the exact same shelf."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I compare a $4.99/lb flyer price to a $10.99/kg warehouse price?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Select 'Weight', enter 453.6 g for Item A ($4.99) and 1000 g for Item B ($10.99) — or click our Chicken preset above!"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if an item scans higher at checkout than the shelf tag?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Invoke Canada's Scanner Price Accuracy Code (free up to $10, or $10 off — and $15 by law in Quebec since May 2025!)."
+      }
+    }
+  ]
+}
+  </script>
+  <script async src="https://news.google.com/swg/js/v1/publisher.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="../index.html">
+        <picture><source srcset="../assets/logo-header.webp" type="image/webp"><img src="../assets/logo-header.png" width="247" height="56" alt="Saving Optimizer"></picture>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="../guides/index.html">Guides</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-nav>Toolkits (CA$15)</a></li>
+          <li class="nav-item has-mega">
+            <button type="button" class="nav-mega-toggle" aria-expanded="false" aria-controls="nav-categories">Categories</button>
+          </li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="nav-mega" id="nav-categories" hidden>
+      <div class="wrap nav-mega-inner">
+        <div class="nav-mega-top">
+          <span class="nav-mega-label">Browse by category</span>
+          <a class="nav-mega-all" href="../guides/index.html">View all guides</a>
+        </div>
+        <ul class="nav-mega-list">
+          <li><a href="../guides/food-groceries.html">Food &amp; Groceries</a></li>
+          <li><a href="../guides/transportation.html">Transportation</a></li>
+          <li><a href="../guides/housing.html">Housing</a></li>
+          <li><a href="../guides/utilities.html">Utilities</a></li>
+          <li><a href="../guides/kids.html">Kids</a></li>
+          <li><a href="../guides/clothing.html">Clothing</a></li>
+          <li><a href="../guides/personal-care.html">Personal Care</a></li>
+          <li><a href="../guides/travel.html">Travel</a></li>
+          <li><a href="../guides/personal-finance.html">Personal Finance</a></li>
+          <li><a href="../guides/insurance.html">Insurance</a></li>
+          <li><a href="../guides/healthcare.html">Healthcare</a></li>
+          <li><a href="../guides/household-items.html">Household Items and Supplies</a></li>
+          <li><a href="../guides/pets.html">Pets</a></li>
+          <li><a href="../guides/subscriptions.html">Subscriptions</a></li>
+          <li><a href="../guides/entertainment.html">Entertainment</a></li>
+          <li><a href="../guides/students.html">Students</a></li>
+          <li><a href="../guides/weddings.html">Weddings</a></li>
+          <li><a href="../guides/events.html">Events</a></li>
+          <li><a href="../guides/education.html">Education</a></li>
+          <li><a href="../guides/technology.html">Technology</a></li>
+          <li><a href="../guides/internet.html">Internet</a></li>
+          <li><a href="../guides/sports.html">Sports</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="article-wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li aria-current="page">Grocery Unit-Price & Shrinkflation Tool</li>
+        </ol>
+      </nav>
+      <p class="kicker">Food & Groceries · Mobile In-Aisle Calculator</p>
+      <h1>Canadian Grocery Unit-Price &amp; Shrinkflation Comparator</h1>
+      <p class="article-meta">Compares g/kg/lb, mL/L & toilet paper sheets/pods · Exposes bulk traps & shrinkflation · Runs locally in your browser · By <a href="../about/andrew.html" rel="author">Andrew</a> · Updated <time datetime="2026-12-10">10 Dec 2026</time></p>
+
+      <div class="prose">
+        <p>Canadian grocery shelf tags mix <strong>$/100g, $/kg, $/lb, and $/each</strong> inconsistently — and 'Family Size' boxes are often MORE expensive per gram than two regular boxes on sale! Compare any two items below (or compare an old vs. shrunk package to see the real shrinkflation hike).</p>
+      </div>
+
+      <section class="calc-shell" aria-label="Canadian Grocery Unit Price and Shrinkflation Comparator">
+        <div class="calc-presets">
+          <span>Real aisle traps:</span>
+          <button type="button" class="calc-preset-btn is-active" data-preset="oj">Shrinkflation: OJ 1.54L ($5.49) vs 1.89L ($5.49)</button>
+          <button type="button" class="calc-preset-btn" data-preset="tp">Toilet paper: 24×242 sheets ($17.99) vs 30×380 ($23.99)</button>
+          <button type="button" class="calc-preset-btn" data-preset="meat">Chicken: $4.99/lb vs $11.99/kg</button>
+        </div>
+        <div class="calc-grid">
+          <form class="calc-inputs" id="up-form" onsubmit="return false;">
+            <div class="calc-field">
+              <label for="up-mode">Measurement type</label>
+              <select id="up-mode">
+                <option value="vol" selected>Volume (mL / L)</option>
+                <option value="wt">Weight (g / kg / lb)</option>
+                <option value="cnt">Count / Sheets (pods, rolls × sheets)</option>
+              </select>
+            </div>
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="up-pa">Item A price ($)</label>
+                <input id="up-pa" type="number" min="0.01" max="500" step="0.10" value="5.49">
+              </div>
+              <div class="calc-field">
+                <label for="up-qa">Item A size (<span id="up-ua-lbl">mL</span>)</label>
+                <input id="up-qa" type="number" min="0.01" max="50000" step="10" value="1540">
+              </div>
+            </div>
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="up-pb">Item B price ($)</label>
+                <input id="up-pb" type="number" min="0.01" max="500" step="0.10" value="5.49">
+              </div>
+              <div class="calc-field">
+                <label for="up-qb">Item B size (<span id="up-ub-lbl">mL</span>)</label>
+                <input id="up-qb" type="number" min="0.01" max="50000" step="10" value="1890">
+              </div>
+            </div>
+            <div class="calc-share-row">
+              <button type="button" class="btn btn-primary" id="up-copy">Copy shareable link</button>
+              <button type="button" class="btn btn-ghost" id="up-reset">Reset</button>
+              <span class="calc-share-msg" id="up-msg" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+          <div class="calc-results" aria-live="polite">
+            <div class="calc-hero-box" id="up-hero">
+              <p class="calc-hero-label">Better deal per unit</p>
+              <p class="calc-hero-val" id="up-win">Item B is 18.5% cheaper</p>
+              <p class="calc-hero-sub" id="up-sub"></p>
+            </div>
+            <div class="calc-metrics">
+              <div class="calc-metric">
+                <span class="calc-metric-label">Item A unit price</span>
+                <strong class="calc-metric-val" id="up-ra">$0.356 / 100 mL</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">Item B unit price</span>
+                <strong class="calc-metric-val" id="up-rb">$0.290 / 100 mL</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">Hidden price hike (A vs B)</span>
+                <strong class="calc-metric-val" id="up-hike">+22.7%</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">Quick Canadian lb ↔ kg note</span>
+                <strong class="calc-metric-val">1 kg = 2.205 lb</strong>
+              </div>
+            </div>
+            <p class="calc-embed-credit">Powered by <a href="https://savingoptimizer.com/tools/grocery-unit-price-shrinkflation-calculator.html" target="_blank" rel="noopener">Saving Optimizer — Free Canadian Calculators</a></p>
+          </div>
+        </div>
+      </section>
+
+      <details class="calc-embed-box">
+        <summary>Embed this calculator on your blog or website (free)</summary>
+        <p>Copy and paste this snippet to embed the interactive calculator on any page. Keep the credit link to Saving Optimizer.</p>
+        <textarea class="calc-embed-code" readonly rows="4" aria-label="Calculator embed code">&lt;iframe src="https://savingoptimizer.com/tools/grocery-unit-price-shrinkflation-calculator.html?embed=1" title="Canadian Grocery Unit-Price & Shrinkflation Comparator" width="100%" height="740" style="border:1px solid #e5e7eb;border-radius:12px;max-width:860px;" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;p&gt;Calculator by &lt;a href="https://savingoptimizer.com/tools/grocery-unit-price-shrinkflation-calculator.html"&gt;Saving Optimizer&lt;/a&gt;.&lt;/p&gt;</textarea>
+        <p style="margin-top:0.6rem;"><button type="button" class="btn btn-ghost calc-embed-copy">Copy embed code</button> <span class="calc-share-msg calc-embed-msg" role="status" aria-live="polite"></span></p>
+      </details>
+
+      <div class="prose">
+        <h2>3 classic Canadian supermarket unit-price tricks</h2>
+        <ul>
+          <li><strong>The $/lb vs. $/kg meat trap:</strong> Canadian flyers advertise chicken or beef in <code>$/lb</code> (looks smaller!) while shelf tags print <code>$/kg</code>. Multiply <code>$/lb × 2.205</code> to convert to <code>$/kg</code> ($4.99/lb = $11.00/kg).</li>
+          <li><strong>Toilet paper 'Mega Roll' math:</strong> Never compare roll count — multiply <code>Rolls × Sheets per roll</code> (Costco Kirkland 30 × 380 = 11,400 sheets vs. many store '24 Mega Roll' packs at just 5,808 sheets!).</li>
+          <li><strong>Shrinkflation reality check:</strong> When juice shrinks from 1.89L to 1.54L at the exact same $5.49 price, that's a hidden <strong>+22.7% price increase</strong>.</li>
+        </ul>
+      </div>
+
+      <section class="article-faq" aria-labelledby="faq-heading">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>Are Canadian grocery stores legally required to show unit prices?</h3>
+            <p>Quebec legally mandates standardized unit pricing on shelf tags; in Ontario, BC, and Alberta it is voluntary and stores often mix $/100g, $/kg, and $/unit on the exact same shelf.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How do I compare a $4.99/lb flyer price to a $10.99/kg warehouse price?</h3>
+            <p>Select 'Weight', enter 453.6 g for Item A ($4.99) and 1000 g for Item B ($10.99) — or click our Chicken preset above!</p>
+          </div>
+          <div class="faq-item">
+            <h3>What if an item scans higher at checkout than the shelf tag?</h3>
+            <p>Invoke Canada's Scanner Price Accuracy Code (free up to $10, or $10 off — and $15 by law in Quebec since May 2025!).</p>
+          </div>
+        </div>
+      </section>
+
+      <p class="author-box"><strong>About the author:</strong> <a href="../about/andrew.html">Andrew</a> is a personal finance expert, DIY investor and life optimizer based in Toronto, Canada.</p>
+
+      <section class="related-guides" aria-labelledby="related-heading">
+        <h2 id="related-heading">Keep going</h2>
+        <ul class="related-list">
+          <li><a href="../guides/articles/shrinkflation-canadian-grocery-stores-guide.html">Shrinkflation at Canadian Grocery Stores<span>How to spot shrunk packages and protect your grocery budget.</span></a></li>
+          <li><a href="../guides/articles/read-grocery-unit-prices-canada.html">How to Read Unit Prices Like a Pro<span>Quick mental shortcuts for kg, lb, 100g, and sheet counts.</span></a></li>
+          <li><a href="../guides/data/grocery-price-tracker.html">Canadian Grocery Price Tracker & Cart Slider<span>Live official StatCan CPI grocery inflation tracker.</span></a></li>
+        </ul>
+      </section>
+
+      <div class="disclosure">
+        <p><strong>Disclosure:</strong> Education only, not tax, financial, or legal advice. Standard metric conversions: 1 kg = 1,000 g = 2.20462 lb; 1 L = 1,000 mL.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid footer-grid-simple">
+      <div class="footer-brand">
+        <a class="footer-wordmark" href="../index.html">
+          <picture><source srcset="../assets/logo-moose-64.webp" type="image/webp"><img src="../assets/logo-moose-64.png" width="32" height="32" alt="" style="display:block;"></picture>
+          Saving Optimizer
+        </a>
+        <p>Practical guides for Canadians who want to keep more of what they earn — without the jargon.</p>
+      </div>
+      <div class="footer-col">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="../guides/index.html">All guides &amp; categories</a></li>
+          <li><a href="../tools/">Free calculators &amp; data tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-footer>Savings toolkits (CA$15 each)</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+          <li><a href="https://www.youtube.com/@SavingOptimizer">YouTube</a></li>
+          <li><a href="../how-we-create-content.html">How we create content</a></li>
+          <li><a href="../privacy.html">Privacy policy</a></li>
+          <li><a href="../terms.html">Terms of use</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Free tools &amp; hubs</h2>
+        <ul>
+          <li><a href="../tools/">All Free Calculators &amp; Tools</a></li>
+          <li><a href="tfsa-room-calculator.html">2027 TFSA Room Calculator</a></li>
+          <li><a href="ontario-hydro-plan-calculator.html">Ontario Hydro Plan Picker</a></li>
+          <li><a href="ccb-rrsp-calculator.html">CCB + RRSP Boost Calculator</a></li>
+          <li><a href="costco-membership-calculator.html">Costco Membership Calculator</a></li>
+          <li><a href="resp-cesg-calculator.html">RESP CESG Catch-Up Calculator</a></li>
+          <li><a href="cdcp-copay-calculator.html">CDCP Dental Co-Pay Calculator</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-favorite" style="margin-bottom:1.25rem"><div google-add-preferred-source-btn data-theme="dark"></div></div><div class="wrap footer-bottom">
+      <p>© 2026 Saving Optimizer. Written for Canadian households.</p>
+      <p class="footer-disclaimer">Education only. Not financial, tax, legal, or insurance advice. <a href="../how-we-create-content.html">How we create content</a>.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js?v=6" defer></script>
+  <script>
+(function () {
+    var elMode = document.getElementById("up-mode"), elPa = document.getElementById("up-pa"), elQa = document.getElementById("up-qa");
+    var elPb = document.getElementById("up-pb"), elQb = document.getElementById("up-qb");
+    var lblA = document.getElementById("up-ua-lbl"), lblB = document.getElementById("up-ub-lbl");
+    var outWin = document.getElementById("up-win"), outSub = document.getElementById("up-sub");
+    var outRa = document.getElementById("up-ra"), outRb = document.getElementById("up-rb"), outHike = document.getElementById("up-hike");
+    var copyBtn = document.getElementById("up-copy"), resetBtn = document.getElementById("up-reset"), msgEl = document.getElementById("up-msg");
+
+    function calc() {
+      var m = elMode.value;
+      var unitTxt = m === "vol" ? "mL" : (m === "wt" ? "g" : "total sheets/units");
+      var perMult = m === "cnt" ? 100 : 100;
+      var perLbl = m === "vol" ? "/ 100 mL" : (m === "wt" ? "/ 100 g" : "/ 100 units");
+      lblA.textContent = unitTxt; lblB.textContent = unitTxt;
+
+      var pa = Math.max(0.01, parseFloat(elPa.value) || 0.01), qa = Math.max(0.01, parseFloat(elQa.value) || 1);
+      var pb = Math.max(0.01, parseFloat(elPb.value) || 0.01), qb = Math.max(0.01, parseFloat(elQb.value) || 1);
+
+      var ra = (pa / qa) * perMult, rb = (pb / qb) * perMult;
+      outRa.textContent = "$" + ra.toFixed(3) + " " + perLbl;
+      outRb.textContent = "$" + rb.toFixed(3) + " " + perLbl;
+
+      var hikeAvsB = ((ra / rb) - 1) * 100;
+      outHike.textContent = (hikeAvsB >= 0 ? "+" : "") + hikeAvsB.toFixed(1) + "%";
+
+      if (Math.abs(ra - rb) < 0.0005) {
+        outWin.textContent = "Exact tie per unit";
+        outSub.textContent = "Both packages cost the exact same amount per " + (m === "cnt" ? "100 units" : "100 " + unitTxt) + ".";
+      } else if (rb < ra) {
+        var savePct = ((ra - rb) / ra) * 100;
+        outWin.textContent = "Item B is " + savePct.toFixed(1) + "% cheaper";
+        outSub.textContent = "Buying Item A instead of Item B costs " + hikeAvsB.toFixed(1) + "% more per unit.";
+      } else {
+        var savePctA = ((rb - ra) / rb) * 100;
+        var hikeBvsA = ((rb / ra) - 1) * 100;
+        outWin.textContent = "Item A is " + savePctA.toFixed(1) + "% cheaper";
+        outSub.textContent = "Buying Item B instead of Item A costs " + hikeBvsA.toFixed(1) + "% more per unit.";
+      }
+    }
+
+    var PRESETS = {
+      oj:   { m: "vol", pa: 5.49,  qa: 1540,  pb: 5.49,  qb: 1890 },
+      tp:   { m: "cnt", pa: 17.99, qa: 5808,  pb: 23.99, qb: 11400 },
+      meat: { m: "wt",  pa: 4.99,  qa: 453.6, pb: 11.99, qb: 1000 }
+    };
+    document.querySelectorAll("[data-preset]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var p = PRESETS[btn.getAttribute("data-preset")];
+        if (!p) return;
+        elMode.value = p.m; elPa.value = p.pa; elQa.value = p.qa; elPb.value = p.pb; elQb.value = p.qb;
+        document.querySelectorAll("[data-preset]").forEach(function (b) { b.classList.toggle("is-active", b === btn); });
+        calc();
+      });
+    });
+    [elMode, elPa, elQa, elPb, elQb].forEach(function (el) { el.addEventListener("input", calc); el.addEventListener("change", calc); });
+    resetBtn.addEventListener("click", function () {
+      var p = PRESETS.oj; elMode.value = p.m; elPa.value = p.pa; elQa.value = p.qa; elPb.value = p.pb; elQb.value = p.qb; msgEl.textContent = ""; calc();
+    });
+    copyBtn.addEventListener("click", function () {
+      var qp = new URLSearchParams({ m: elMode.value, pa: elPa.value, qa: elQa.value, pb: elPb.value, qb: elQb.value });
+      var url = window.location.origin + window.location.pathname + "?" + qp.toString();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () { msgEl.textContent = "Link copied."; }).catch(function () { msgEl.textContent = url; });
+      } else { msgEl.textContent = url; }
+    });
+    var q = new URLSearchParams(window.location.search);
+    if (q.has("m")) elMode.value = q.get("m"); if (q.has("pa")) elPa.value = q.get("pa");
+    if (q.has("qa")) elQa.value = q.get("qa"); if (q.has("pb")) elPb.value = q.get("pb"); if (q.has("qb")) elQb.value = q.get("qb");
+    calc();
+  })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-B1DYC7P4D4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-B1DYC7P4D4');
+  </script>
+  <meta name="google-adsense-account" content="ca-pub-7909541570116920">
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>True Cost of Owning a Car in Canada vs. Transit Calculator</title>
+  <meta name="description" content="Calculate your real monthly & per-km cost of owning a car in Canada (depreciation, insurance, fuel, winter tires, parking) vs TTC, TransLink, STM, or car-share.">
+  <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css?v=11">
+  <link rel="canonical" href="https://savingoptimizer.com/tools/car-ownership-cost-calculator.html">
+  <meta name="author" content="Andrew">
+  <meta name="theme-color" content="#0F7A4B">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Saving Optimizer">
+  <meta property="og:title" content="True Cost of Owning a Car in Canada vs. Transit Calculator — Saving Optimizer">
+  <meta property="og:description" content="Calculate your real monthly & per-km cost of owning a car in Canada (depreciation, insurance, fuel, winter tires, parking) vs TTC, TransLink, STM, or car-share.">
+  <meta property="og:url" content="https://savingoptimizer.com/tools/car-ownership-cost-calculator.html">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:image" content="https://savingoptimizer.com/assets/og-default.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="True Cost of Owning a Car in Canada vs. Transit Calculator — Saving Optimizer">
+  <meta name="twitter:description" content="Calculate your real monthly & per-km cost of owning a car in Canada (depreciation, insurance, fuel, winter tires, parking) vs TTC, TransLink, STM, or car-share.">
+  <meta name="twitter:image" content="https://savingoptimizer.com/assets/og-default.jpg">
+  <link rel="alternate" type="text/plain" title="LLMs" href="/llms.txt">
+  <meta name="article:section" content="Transportation">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "True Cost of Owning a Car in Canada vs. Transit Calculator",
+  "url": "https://savingoptimizer.com/tools/car-ownership-cost-calculator.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en-CA",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CAD"
+  },
+  "description": "Calculate your real monthly & per-km cost of owning a car in Canada (depreciation, insurance, fuel, winter tires, parking) vs TTC, TransLink, STM, or car-share.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://savingoptimizer.com/about/andrew.html#andrew",
+    "name": "Andrew",
+    "url": "https://savingoptimizer.com/about/andrew.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://savingoptimizer.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Free Tools",
+      "item": "https://savingoptimizer.com/tools/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Car Cost vs. Transit Calculator",
+      "item": "https://savingoptimizer.com/tools/car-ownership-cost-calculator.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much does it cost to own a car in Canada per year?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For a typical Canadian commuter driving 15,000 km/year with moderate insurance ($2,000–$2,800/yr), depreciation/financing, fuel, winter tires, and parking, the all-in cost usually lands between $9,500 and $14,000 per year ($0.65–$0.95/km)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if my car is already paid off?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A paid-off car drops your monthly cash outflow, but it still costs $150–$300/month in ongoing depreciation, insurance, gas, maintenance, and parking. Set the payment/depreciation field to $150–$250 to compare fairly."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much cheaper is an EV to fuel in Canada?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "At Ontario's Ultra-Low Overnight rate (3.7¢/kWh + delivery) or Quebec/BC hydro rates, charging an EV at home costs roughly $250–$450/year for 15,000 km — compared to $2,000+ in gasoline."
+      }
+    }
+  ]
+}
+  </script>
+  <script async src="https://news.google.com/swg/js/v1/publisher.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="../index.html">
+        <picture><source srcset="../assets/logo-header.webp" type="image/webp"><img src="../assets/logo-header.png" width="247" height="56" alt="Saving Optimizer"></picture>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="../guides/index.html">Guides</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-nav>Toolkits (CA$15)</a></li>
+          <li class="nav-item has-mega">
+            <button type="button" class="nav-mega-toggle" aria-expanded="false" aria-controls="nav-categories">Categories</button>
+          </li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="nav-mega" id="nav-categories" hidden>
+      <div class="wrap nav-mega-inner">
+        <div class="nav-mega-top">
+          <span class="nav-mega-label">Browse by category</span>
+          <a class="nav-mega-all" href="../guides/index.html">View all guides</a>
+        </div>
+        <ul class="nav-mega-list">
+          <li><a href="../guides/food-groceries.html">Food &amp; Groceries</a></li>
+          <li><a href="../guides/transportation.html">Transportation</a></li>
+          <li><a href="../guides/housing.html">Housing</a></li>
+          <li><a href="../guides/utilities.html">Utilities</a></li>
+          <li><a href="../guides/kids.html">Kids</a></li>
+          <li><a href="../guides/clothing.html">Clothing</a></li>
+          <li><a href="../guides/personal-care.html">Personal Care</a></li>
+          <li><a href="../guides/travel.html">Travel</a></li>
+          <li><a href="../guides/personal-finance.html">Personal Finance</a></li>
+          <li><a href="../guides/insurance.html">Insurance</a></li>
+          <li><a href="../guides/healthcare.html">Healthcare</a></li>
+          <li><a href="../guides/household-items.html">Household Items and Supplies</a></li>
+          <li><a href="../guides/pets.html">Pets</a></li>
+          <li><a href="../guides/subscriptions.html">Subscriptions</a></li>
+          <li><a href="../guides/entertainment.html">Entertainment</a></li>
+          <li><a href="../guides/students.html">Students</a></li>
+          <li><a href="../guides/weddings.html">Weddings</a></li>
+          <li><a href="../guides/events.html">Events</a></li>
+          <li><a href="../guides/education.html">Education</a></li>
+          <li><a href="../guides/technology.html">Technology</a></li>
+          <li><a href="../guides/internet.html">Internet</a></li>
+          <li><a href="../guides/sports.html">Sports</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="article-wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li aria-current="page">Car Cost vs. Transit Calculator</li>
+        </ol>
+      </nav>
+      <p class="kicker">Transportation · True Cost of Ownership</p>
+      <h1>True Cost of Owning a Car in Canada vs. Transit</h1>
+      <p class="article-meta">Includes depreciation, Canadian insurance, fuel/EV charging, winter tires & parking · Runs locally in your browser · By <a href="../about/andrew.html" rel="author">Andrew</a> · Updated <time datetime="2026-12-09">9 Dec 2026</time></p>
+
+      <div class="prose">
+        <p>Most drivers only count gas and their car payment — missing <strong>depreciation, insurance, winter tires, maintenance, and parking</strong>. Enter your numbers to see your true annual and per-kilometre cost vs. a Canadian transit pass plus occasional Uber or car-share trips.</p>
+      </div>
+
+      <section class="calc-shell" aria-label="Canadian Car Ownership vs Transit Calculator">
+        <div class="calc-presets">
+          <span>City presets:</span>
+          <button type="button" class="calc-preset-btn is-active" data-preset="toronto">Toronto (TTC $156/mo)</button>
+          <button type="button" class="calc-preset-btn" data-preset="vancouver">Vancouver (TransLink $143/mo)</button>
+          <button type="button" class="calc-preset-btn" data-preset="montreal">Montréal (STM $100/mo)</button>
+          <button type="button" class="calc-preset-btn" data-preset="calgary">Calgary (Transit $118/mo)</button>
+        </div>
+        <div class="calc-grid">
+          <form class="calc-inputs" id="car-form" onsubmit="return false;">
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="car-pay">Monthly car payment / depreciation ($)</label>
+                <input id="car-pay" type="number" min="0" max="2500" step="25" value="420">
+              </div>
+              <div class="calc-field">
+                <label for="car-ins">Monthly auto insurance ($)</label>
+                <input id="car-ins" type="number" min="0" max="1000" step="10" value="230">
+              </div>
+            </div>
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="car-km">Annual driving (km/yr)</label>
+                <input id="car-km" type="number" min="1000" max="60000" step="1000" value="15000">
+              </div>
+              <div class="calc-field">
+                <label for="car-fuel-type">Vehicle powertrain</label>
+                <select id="car-fuel-type">
+                  <option value="gas" selected>Gasoline (8.8 L/100km)</option>
+                  <option value="hybrid">Hybrid (5.2 L/100km)</option>
+                  <option value="ev">Electric EV (18 kWh/100km)</option>
+                </select>
+              </div>
+            </div>
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="car-fuel-price">Gas price ($/L) or EV ($/kWh)</label>
+                <input id="car-fuel-price" type="number" min="0.05" max="3.50" step="0.05" value="1.55">
+              </div>
+              <div class="calc-field">
+                <label for="car-park">Monthly parking (home + work, $)</label>
+                <input id="car-park" type="number" min="0" max="800" step="25" value="150">
+              </div>
+            </div>
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="car-maint">Annual maintenance &amp; winter tires ($)</label>
+                <input id="car-maint" type="number" min="0" max="5000" step="100" value="1200">
+              </div>
+              <div class="calc-field">
+                <label for="car-transit">Monthly transit pass ($)</label>
+                <input id="car-transit" type="number" min="0" max="600" step="5" value="156">
+              </div>
+            </div>
+            <div class="calc-field">
+              <label for="car-share">Monthly Uber / car-share / weekend rental budget: <strong id="car-share-lbl">$160/mo</strong></label>
+              <input id="car-share" type="range" min="0" max="600" step="20" value="160">
+            </div>
+            <div class="calc-share-row">
+              <button type="button" class="btn btn-primary" id="car-copy">Copy shareable link</button>
+              <button type="button" class="btn btn-ghost" id="car-reset">Reset</button>
+              <span class="calc-share-msg" id="car-msg" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+          <div class="calc-results" aria-live="polite">
+            <div class="calc-hero-box" id="car-hero">
+              <p class="calc-hero-label">True monthly cost of owning your car</p>
+              <p class="calc-hero-val" id="car-mo">$1,071/mo</p>
+              <p class="calc-hero-sub" id="car-sub"></p>
+            </div>
+            <div class="calc-metrics">
+              <div class="calc-metric">
+                <span class="calc-metric-label">Annual car total</span>
+                <strong class="calc-metric-val" id="car-yr">$12,846/yr</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">Cost per kilometre</span>
+                <strong class="calc-metric-val" id="car-per-km">$0.86/km</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">Annual savings going car-free</span>
+                <strong class="calc-metric-val" id="car-save">$9,054/yr</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">5-yr savings invested (6% TFSA)</span>
+                <strong class="calc-metric-val" id="car-5yr">$52,400</strong>
+              </div>
+            </div>
+            <div class="calc-bars" style="margin-top:0.85rem;">
+              <div class="calc-bar-row">
+                <div class="calc-bar-head"><span>Car ownership (monthly)</span><span id="car-bar-c-lbl">$0</span></div>
+                <div class="calc-bar-track"><div class="calc-bar-fill" id="car-bar-c" style="width:80%;"></div></div>
+              </div>
+              <div class="calc-bar-row">
+                <div class="calc-bar-head"><span>Transit pass + car-share/Uber (monthly)</span><span id="car-bar-t-lbl">$0</span></div>
+                <div class="calc-bar-track"><div class="calc-bar-fill is-best" id="car-bar-t" style="width:25%;"></div></div>
+              </div>
+            </div>
+            <p class="calc-embed-credit">Powered by <a href="https://savingoptimizer.com/tools/car-ownership-cost-calculator.html" target="_blank" rel="noopener">Saving Optimizer — Free Canadian Calculators</a></p>
+          </div>
+        </div>
+      </section>
+
+      <details class="calc-embed-box">
+        <summary>Embed this calculator on your blog or website (free)</summary>
+        <p>Copy and paste this snippet to embed the interactive calculator on any page. Keep the credit link to Saving Optimizer.</p>
+        <textarea class="calc-embed-code" readonly rows="4" aria-label="Calculator embed code">&lt;iframe src="https://savingoptimizer.com/tools/car-ownership-cost-calculator.html?embed=1" title="True Cost of Owning a Car in Canada vs. Transit Calculator" width="100%" height="820" style="border:1px solid #e5e7eb;border-radius:12px;max-width:860px;" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;p&gt;Calculator by &lt;a href="https://savingoptimizer.com/tools/car-ownership-cost-calculator.html"&gt;Saving Optimizer&lt;/a&gt;.&lt;/p&gt;</textarea>
+        <p style="margin-top:0.6rem;"><button type="button" class="btn btn-ghost calc-embed-copy">Copy embed code</button> <span class="calc-share-msg calc-embed-msg" role="status" aria-live="polite"></span></p>
+      </details>
+
+      <div class="prose">
+        <h2>What's included in Canadian true car cost?</h2>
+        <ul>
+          <li><strong>Payment or depreciation:</strong> Even if your car is paid off, a $25,000 vehicle loses roughly $2,500–$3,500/year in depreciation and opportunity cost (~$250/month). Enter your real payment or estimated monthly depreciation.</li>
+          <li><strong>Winter tires &amp; maintenance:</strong> Canadian winters add tire swaps, salt rust protection, brakes, and fluids — averaging $1,000–$1,400/year on a typical compact/SUV (lower on EVs).</li>
+          <li><strong>Car-lite hybrid option:</strong> Going from two cars to one (or zero) plus a $150–$250/month budget for weekend rentals, Communauto/Evo, or Uber frequently frees up <strong>$6,000–$10,000/year</strong> after tax.</li>
+        </ul>
+      </div>
+
+      <section class="article-faq" aria-labelledby="faq-heading">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>How much does it cost to own a car in Canada per year?</h3>
+            <p>For a typical Canadian commuter driving 15,000 km/year with moderate insurance ($2,000–$2,800/yr), depreciation/financing, fuel, winter tires, and parking, the all-in cost usually lands between $9,500 and $14,000 per year ($0.65–$0.95/km).</p>
+          </div>
+          <div class="faq-item">
+            <h3>What if my car is already paid off?</h3>
+            <p>A paid-off car drops your monthly cash outflow, but it still costs $150–$300/month in ongoing depreciation, insurance, gas, maintenance, and parking. Set the payment/depreciation field to $150–$250 to compare fairly.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How much cheaper is an EV to fuel in Canada?</h3>
+            <p>At Ontario's Ultra-Low Overnight rate (3.7¢/kWh + delivery) or Quebec/BC hydro rates, charging an EV at home costs roughly $250–$450/year for 15,000 km — compared to $2,000+ in gasoline.</p>
+          </div>
+        </div>
+      </section>
+
+      <p class="author-box"><strong>About the author:</strong> <a href="../about/andrew.html">Andrew</a> is a personal finance expert, DIY investor and life optimizer based in Toronto, Canada.</p>
+
+      <section class="related-guides" aria-labelledby="related-heading">
+        <h2 id="related-heading">Keep going</h2>
+        <ul class="related-list">
+          <li><a href="ontario-hydro-plan-calculator.html">Ontario Hydro Plan Picker (EV ULO vs TOU)<span>Model overnight EV charging savings at 3.7¢/kWh.</span></a></li>
+          <li><a href="../guides/transportation.html">Canadian Transportation & Car Guides<span>Used cars, winter tires, transit fare capping, and car-share guides.</span></a></li>
+          <li><a href="../toolkits/transportation.html">Transportation Savings Toolkit 2027 (CA$15)<span>Dealer negotiation scripts, TCO worksheets, and maintenance calendar.</span></a></li>
+        </ul>
+      </section>
+
+      <div class="disclosure">
+        <p><strong>Disclosure:</strong> Education only, not tax, financial, or legal advice. Default fuel consumption reflects typical compact/SUV Canadian averages; adjust inputs to match your actual policy, fuel price, and local transit fare.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid footer-grid-simple">
+      <div class="footer-brand">
+        <a class="footer-wordmark" href="../index.html">
+          <picture><source srcset="../assets/logo-moose-64.webp" type="image/webp"><img src="../assets/logo-moose-64.png" width="32" height="32" alt="" style="display:block;"></picture>
+          Saving Optimizer
+        </a>
+        <p>Practical guides for Canadians who want to keep more of what they earn — without the jargon.</p>
+      </div>
+      <div class="footer-col">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="../guides/index.html">All guides &amp; categories</a></li>
+          <li><a href="../tools/">Free calculators &amp; data tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-footer>Savings toolkits (CA$15 each)</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+          <li><a href="https://www.youtube.com/@SavingOptimizer">YouTube</a></li>
+          <li><a href="../how-we-create-content.html">How we create content</a></li>
+          <li><a href="../privacy.html">Privacy policy</a></li>
+          <li><a href="../terms.html">Terms of use</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Free tools &amp; hubs</h2>
+        <ul>
+          <li><a href="../tools/">All Free Calculators &amp; Tools</a></li>
+          <li><a href="tfsa-room-calculator.html">2027 TFSA Room Calculator</a></li>
+          <li><a href="ontario-hydro-plan-calculator.html">Ontario Hydro Plan Picker</a></li>
+          <li><a href="ccb-rrsp-calculator.html">CCB + RRSP Boost Calculator</a></li>
+          <li><a href="costco-membership-calculator.html">Costco Membership Calculator</a></li>
+          <li><a href="resp-cesg-calculator.html">RESP CESG Catch-Up Calculator</a></li>
+          <li><a href="cdcp-copay-calculator.html">CDCP Dental Co-Pay Calculator</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-favorite" style="margin-bottom:1.25rem"><div google-add-preferred-source-btn data-theme="dark"></div></div><div class="wrap footer-bottom">
+      <p>© 2026 Saving Optimizer. Written for Canadian households.</p>
+      <p class="footer-disclaimer">Education only. Not financial, tax, legal, or insurance advice. <a href="../how-we-create-content.html">How we create content</a>.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js?v=6" defer></script>
+  <script>
+(function () {
+    var elPay = document.getElementById("car-pay");
+    var elIns = document.getElementById("car-ins");
+    var elKm = document.getElementById("car-km");
+    var elType = document.getElementById("car-fuel-type");
+    var elPrice = document.getElementById("car-fuel-price");
+    var elPark = document.getElementById("car-park");
+    var elMaint = document.getElementById("car-maint");
+    var elTransit = document.getElementById("car-transit");
+    var elShare = document.getElementById("car-share");
+    var elShareLbl = document.getElementById("car-share-lbl");
+
+    var heroBox = document.getElementById("car-hero");
+    var outMo = document.getElementById("car-mo");
+    var outSub = document.getElementById("car-sub");
+    var outYr = document.getElementById("car-yr");
+    var outKm = document.getElementById("car-per-km");
+    var outSave = document.getElementById("car-save");
+    var out5yr = document.getElementById("car-5yr");
+    var barCLbl = document.getElementById("car-bar-c-lbl");
+    var barTLbl = document.getElementById("car-bar-t-lbl");
+    var barC = document.getElementById("car-bar-c");
+    var barT = document.getElementById("car-bar-t");
+    var copyBtn = document.getElementById("car-copy");
+    var resetBtn = document.getElementById("car-reset");
+    var msgEl = document.getElementById("car-msg");
+
+    function cad0(n) { return "$" + Math.round(n).toLocaleString("en-CA"); }
+
+    elType.addEventListener("change", function () {
+      if (elType.value === "ev" && parseFloat(elPrice.value) > 0.5) elPrice.value = "0.14";
+      if (elType.value !== "ev" && parseFloat(elPrice.value) < 0.5) elPrice.value = "1.55";
+      calc();
+    });
+
+    function calc() {
+      var pay = Math.max(0, parseFloat(elPay.value) || 0);
+      var ins = Math.max(0, parseFloat(elIns.value) || 0);
+      var km = Math.max(500, parseFloat(elKm.value) || 15000);
+      var fType = elType.value;
+      var fPrice = Math.max(0.01, parseFloat(elPrice.value) || 1.55);
+      var park = Math.max(0, parseFloat(elPark.value) || 0);
+      var maint = Math.max(0, parseFloat(elMaint.value) || 0);
+      var transit = Math.max(0, parseFloat(elTransit.value) || 0);
+      var share = Math.max(0, parseFloat(elShare.value) || 0);
+      elShareLbl.textContent = cad0(share) + "/mo";
+
+      var per100 = fType === "ev" ? 18 : (fType === "hybrid" ? 5.2 : 8.8);
+      var fuelYr = (km / 100) * per100 * fPrice;
+      var carYr = (pay + ins + park) * 12 + fuelYr + maint;
+      var carMo = carYr / 12;
+      var transitMo = transit + share;
+      var transitYr = transitMo * 12;
+      var saveYr = carYr - transitYr;
+
+      // 5-year future value of monthly savings at 6% annual compounded monthly
+      var r = 0.06 / 12;
+      var fv5 = saveYr > 0 ? (saveYr / 12) * ((Math.pow(1 + r, 60) - 1) / r) : 0;
+
+      outMo.textContent = cad0(carMo) + "/mo";
+      outYr.textContent = cad0(carYr) + "/yr";
+      outKm.textContent = "$" + (carYr / km).toFixed(2) + "/km";
+      outSave.textContent = saveYr >= 0 ? cad0(saveYr) + "/yr" : "-" + cad0(Math.abs(saveYr)) + "/yr";
+      out5yr.textContent = cad0(fv5);
+
+      barCLbl.textContent = cad0(carMo) + "/mo";
+      barTLbl.textContent = cad0(transitMo) + "/mo";
+      var mx = Math.max(1, carMo, transitMo);
+      barC.style.width = Math.max(5, (carMo / mx) * 100).toFixed(1) + "%";
+      barT.style.width = Math.max(5, (transitMo / mx) * 100).toFixed(1) + "%";
+      barC.classList.toggle("is-best", carMo <= transitMo);
+      barT.classList.toggle("is-best", transitMo < carMo);
+
+      if (saveYr > 0) {
+        heroBox.classList.remove("is-warn");
+        outSub.textContent = "Fuel/charging is " + cad0(fuelYr) + "/yr. Switching to transit + " + cad0(share) + "/mo car-share saves " + cad0(saveYr) + "/yr (" + cad0(saveYr / 12) + "/mo).";
+      } else {
+        heroBox.classList.add("is-warn");
+        outSub.textContent = "With your low car costs and high transit/car-share spend, keeping the car is cheaper by " + cad0(Math.abs(saveYr)) + "/yr.";
+      }
+    }
+
+    var PRESETS = {
+      toronto:   { pay: 420, ins: 230, km: 15000, price: 1.55, park: 150, maint: 1200, transit: 156, share: 160 },
+      vancouver: { pay: 420, ins: 210, km: 14000, price: 1.75, park: 150, maint: 1100, transit: 143, share: 160 },
+      montreal:  { pay: 380, ins: 125, km: 14000, price: 1.60, park: 100, maint: 1200, transit: 100, share: 140 },
+      calgary:   { pay: 420, ins: 205, km: 18000, price: 1.42, park: 100, maint: 1300, transit: 118, share: 180 }
+    };
+
+    document.querySelectorAll("[data-preset]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var p = PRESETS[btn.getAttribute("data-preset")];
+        if (!p) return;
+        elPay.value = p.pay; elIns.value = p.ins; elKm.value = p.km; elType.value = "gas";
+        elPrice.value = p.price; elPark.value = p.park; elMaint.value = p.maint;
+        elTransit.value = p.transit; elShare.value = p.share;
+        document.querySelectorAll("[data-preset]").forEach(function (b) { b.classList.toggle("is-active", b === btn); });
+        calc();
+      });
+    });
+
+    [elPay, elIns, elKm, elPrice, elPark, elMaint, elTransit, elShare].forEach(function (el) {
+      el.addEventListener("input", calc); el.addEventListener("change", calc);
+    });
+
+    resetBtn.addEventListener("click", function () {
+      var p = PRESETS.toronto;
+      elPay.value = p.pay; elIns.value = p.ins; elKm.value = p.km; elType.value = "gas";
+      elPrice.value = p.price; elPark.value = p.park; elMaint.value = p.maint;
+      elTransit.value = p.transit; elShare.value = p.share; msgEl.textContent = ""; calc();
+    });
+
+    copyBtn.addEventListener("click", function () {
+      var params = new URLSearchParams({
+        p: elPay.value, i: elIns.value, k: elKm.value, t: elType.value,
+        f: elPrice.value, pk: elPark.value, m: elMaint.value, tr: elTransit.value, s: elShare.value
+      });
+      var url = window.location.origin + window.location.pathname + "?" + params.toString();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () { msgEl.textContent = "Link copied."; }).catch(function () { msgEl.textContent = url; });
+      } else { msgEl.textContent = url; }
+    });
+
+    var qp = new URLSearchParams(window.location.search);
+    if (qp.has("p")) elPay.value = qp.get("p");
+    if (qp.has("i")) elIns.value = qp.get("i");
+    if (qp.has("k")) elKm.value = qp.get("k");
+    if (qp.has("t")) elType.value = qp.get("t");
+    if (qp.has("f")) elPrice.value = qp.get("f");
+    if (qp.has("pk")) elPark.value = qp.get("pk");
+    if (qp.has("m")) elMaint.value = qp.get("m");
+    if (qp.has("tr")) elTransit.value = qp.get("tr");
+    if (qp.has("s")) elShare.value = qp.get("s");
+    calc();
+  })();
+  </script>
+</body>
+</html>

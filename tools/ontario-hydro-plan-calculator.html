@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-B1DYC7P4D4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-B1DYC7P4D4');
+  </script>
+  <meta name="google-adsense-account" content="ca-pub-7909541570116920">
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ontario Hydro Plan Picker: TOU vs ULO vs Tiered (2026–27)</title>
+  <meta name="description" content="Free Ontario electricity rate calculator using Nov 1, 2026 OEB prices (TOU 9.1–18.9¢, ULO 3.7–37.7¢, Tiered 11.2–13.2¢) and 15.7% rebate. Includes EV charging.">
+  <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css?v=11">
+  <link rel="canonical" href="https://savingoptimizer.com/tools/ontario-hydro-plan-calculator.html">
+  <meta name="author" content="Andrew">
+  <meta name="theme-color" content="#0F7A4B">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Saving Optimizer">
+  <meta property="og:title" content="Ontario Hydro Plan Picker: TOU vs ULO vs Tiered (Nov 2026 OEB Rates)">
+  <meta property="og:description" content="Compare Ontario Time-of-Use, Ultra-Low Overnight (3.7¢ overnight vs 37.7¢ peak), and Tiered hydro plans with Nov 1, 2026 OEB rates and EV charging math.">
+  <meta property="og:url" content="https://savingoptimizer.com/tools/ontario-hydro-plan-calculator.html">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:image" content="https://savingoptimizer.com/assets/featured/ontario-tou-vs-tiered-vs-ulo-og.jpg?v=20261008">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ontario Hydro Plan Picker: TOU vs ULO vs Tiered (Nov 2026 OEB Rates)">
+  <meta name="twitter:description" content="Compare Ontario Time-of-Use, Ultra-Low Overnight (3.7¢ overnight vs 37.7¢ peak), and Tiered hydro plans with Nov 1, 2026 OEB rates and EV charging math.">
+  <meta name="twitter:image" content="https://savingoptimizer.com/assets/featured/ontario-tou-vs-tiered-vs-ulo-og.jpg?v=20261008">
+  <link rel="alternate" type="text/plain" title="LLMs" href="/llms.txt">
+  <meta name="article:section" content="Utilities">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Ontario Hydro Plan Picker: TOU vs ULO vs Tiered",
+  "url": "https://savingoptimizer.com/tools/ontario-hydro-plan-calculator.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en-CA",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CAD" },
+  "description": "Compare Ontario Energy Board Regulated Price Plan options (Time-of-Use, Ultra-Low Overnight, and Tiered) using official November 1, 2026 OEB commodity prices and the 15.7% Ontario Electricity Rebate.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://savingoptimizer.com/about/andrew.html#andrew",
+    "name": "Andrew",
+    "url": "https://savingoptimizer.com/about/andrew.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://savingoptimizer.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Free Tools", "item": "https://savingoptimizer.com/tools/" },
+    { "@type": "ListItem", "position": 3, "name": "Ontario Hydro Plan Picker", "item": "https://savingoptimizer.com/tools/ontario-hydro-plan-calculator.html" }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What are the Ontario electricity prices effective November 1, 2026?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Effective November 1, 2026, OEB RPP prices are: TOU off-peak 9.1¢, mid-peak 14.6¢, on-peak 18.9¢/kWh; ULO overnight 3.7¢, weekend off-peak 9.1¢, mid-peak 14.6¢, weekday 4–9 p.m. on-peak 37.7¢/kWh; Tiered 11.2¢ up to 1,000 kWh in winter (600 kWh in summer) and 13.2¢/kWh above that. The Ontario Electricity Rebate is 15.7%."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When does Ultra-Low Overnight (ULO) beat TOU or Tiered?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ULO typically wins when you shift substantial electricity into 11 p.m.–7 a.m. (such as overnight EV charging at 3.7¢/kWh) while keeping weekday 4–9 p.m. usage low to avoid the 37.7¢/kWh peak rate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does switching hydro plans change my delivery or regulatory charges?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. OEB Customer Choice changes only the Electricity commodity line on your bill. Delivery charges, customer service charges, and regulatory charges remain the same across TOU, ULO, and Tiered, and the 15.7% Ontario Electricity Rebate applies to all three."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I switch between TOU, ULO, and Tiered in Ontario?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Log in to your local utility's self-serve portal (Toronto Hydro, Hydro One, Alectra, Hydro Ottawa, etc.) and submit a Customer Choice election form. Utilities process requests within 10 business days, taking effect at the start of the next billing cycle."
+      }
+    }
+  ]
+}
+  </script>
+  <script async src="https://news.google.com/swg/js/v1/publisher.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="../index.html">
+        <picture><source srcset="../assets/logo-header.webp" type="image/webp"><img src="../assets/logo-header.png" width="247" height="56" alt="Saving Optimizer"></picture>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="../guides/index.html">Guides</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-nav>Toolkits (CA$15)</a></li>
+          <li class="nav-item has-mega">
+            <button type="button" class="nav-mega-toggle" aria-expanded="false" aria-controls="nav-categories">Categories</button>
+          </li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="nav-mega" id="nav-categories" hidden>
+      <div class="wrap nav-mega-inner">
+        <div class="nav-mega-top">
+          <span class="nav-mega-label">Browse by category</span>
+          <a class="nav-mega-all" href="../guides/index.html">View all guides</a>
+        </div>
+        <ul class="nav-mega-list">
+          <li><a href="../guides/food-groceries.html">Food &amp; Groceries</a></li>
+          <li><a href="../guides/transportation.html">Transportation</a></li>
+          <li><a href="../guides/housing.html">Housing</a></li>
+          <li><a href="../guides/utilities.html">Utilities</a></li>
+          <li><a href="../guides/kids.html">Kids</a></li>
+          <li><a href="../guides/clothing.html">Clothing</a></li>
+          <li><a href="../guides/personal-care.html">Personal Care</a></li>
+          <li><a href="../guides/travel.html">Travel</a></li>
+          <li><a href="../guides/personal-finance.html">Personal Finance</a></li>
+          <li><a href="../guides/insurance.html">Insurance</a></li>
+          <li><a href="../guides/healthcare.html">Healthcare</a></li>
+          <li><a href="../guides/household-items.html">Household Items and Supplies</a></li>
+          <li><a href="../guides/pets.html">Pets</a></li>
+          <li><a href="../guides/subscriptions.html">Subscriptions</a></li>
+          <li><a href="../guides/entertainment.html">Entertainment</a></li>
+          <li><a href="../guides/students.html">Students</a></li>
+          <li><a href="../guides/weddings.html">Weddings</a></li>
+          <li><a href="../guides/events.html">Events</a></li>
+          <li><a href="../guides/education.html">Education</a></li>
+          <li><a href="../guides/technology.html">Technology</a></li>
+          <li><a href="../guides/internet.html">Internet</a></li>
+          <li><a href="../guides/sports.html">Sports</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="article-wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li aria-current="page">Ontario Hydro Plan Picker</li>
+        </ol>
+      </nav>
+      <p class="kicker">Utilities · Ontario OEB Calculator</p>
+      <h1>Ontario Hydro Plan Picker: TOU vs ULO vs Tiered</h1>
+      <p class="article-meta">Official Nov 1, 2026 OEB RPP rates + 15.7% rebate · Runs locally in your browser · By <a href="../about/andrew.html" rel="author">Andrew</a> · Updated <time datetime="2026-12-08">8 Dec 2026</time></p>
+
+      <div class="prose">
+        <p>Compare Ontario's three Regulated Price Plan options — <strong>Time-of-Use (TOU)</strong>, <strong>Ultra-Low Overnight (ULO)</strong>, and <strong>Tiered</strong> — using the official Ontario Energy Board commodity prices effective <strong>November 1, 2026</strong> and the <strong>15.7% Ontario Electricity Rebate</strong>. Delivery and regulatory charges stay the same across all three plans, so the commodity gap is your true net difference.</p>
+      </div>
+
+      <section class="calc-shell" aria-label="Ontario Hydro Plan Picker Calculator">
+        <div class="calc-presets">
+          <span>Household profile:</span>
+          <button type="button" class="calc-preset-btn is-active" data-profile="typical">Typical Ontario Home (700 kWh)</button>
+          <button type="button" class="calc-preset-btn" data-profile="ev">Home EV Charger (+300 kWh overnight)</button>
+          <button type="button" class="calc-preset-btn" data-profile="wfh">Work From Home (High daytime)</button>
+          <button type="button" class="calc-preset-btn" data-profile="evening">Evening Family (Heavy 4–9 p.m.)</button>
+        </div>
+
+        <div class="calc-grid">
+          <form class="calc-inputs" id="hydro-form" onsubmit="return false;">
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="h-kwh">Home monthly usage (kWh) <span class="calc-hint">(excl. EV)</span></label>
+                <input id="h-kwh" type="number" min="100" max="5000" step="25" value="700">
+              </div>
+              <div class="calc-field">
+                <label for="h-season">Billing season</label>
+                <select id="h-season">
+                  <option value="blend" selected>Full-year blend (6 winter / 6 summer)</option>
+                  <option value="winter">Winter (Nov–Apr · 1,000 kWh Tier 1)</option>
+                  <option value="summer">Summer (May–Oct · 600 kWh Tier 1)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="calc-field">
+              <label for="h-ev">Overnight EV charging (11 p.m.–7 a.m.): <strong id="h-ev-lbl">0 kWh/mo</strong></label>
+              <input id="h-ev" type="range" min="0" max="800" step="25" value="0">
+            </div>
+
+            <div class="calc-field">
+              <label for="h-night">Home usage 11 p.m.–7 a.m. (overnight): <strong id="h-night-lbl">22%</strong></label>
+              <input id="h-night" type="range" min="5" max="60" step="1" value="22">
+            </div>
+
+            <div class="calc-field">
+              <label for="h-wknd">Weekends, holidays &amp; weekday 7–11 p.m.: <strong id="h-wknd-lbl">42%</strong></label>
+              <input id="h-wknd" type="range" min="15" max="70" step="1" value="42">
+            </div>
+
+            <div class="calc-field">
+              <label for="h-peak">Weekday 4–9 p.m. (ULO super-peak): <strong id="h-peak-lbl">16%</strong></label>
+              <input id="h-peak" type="range" min="5" max="45" step="1" value="16">
+            </div>
+
+            <p class="form-note" style="margin:0;">Remaining <strong id="h-mid-lbl">20%</strong> falls in weekday daytime / mid-peak hours. Overnight EV charging is automatically assigned to 11 p.m.–7 a.m. (3.7¢ ULO / 9.1¢ TOU).</p>
+          </form>
+
+          <div class="calc-output" aria-live="polite">
+            <div class="calc-hero-box" id="h-hero">
+              <p class="calc-hero-label" id="h-winner-label">Lowest-cost plan for your profile</p>
+              <p class="calc-hero-value" id="h-winner-val">Time-of-Use (TOU)</p>
+              <p class="calc-hero-sub" id="h-winner-sub">Saves about $24/year vs Tiered and $68/year vs ULO (after 15.7% OER + 13% HST).</p>
+            </div>
+
+            <div class="calc-bars" id="h-bars">
+              <div class="calc-bar-row">
+                <div class="calc-bar-head"><span>Time-of-Use (TOU)</span><span id="h-tou-txt">$79.10/mo</span></div>
+                <div class="calc-bar-track"><div class="calc-bar-fill" id="h-tou-bar" style="width:70%"></div></div>
+              </div>
+              <div class="calc-bar-row">
+                <div class="calc-bar-head"><span>Ultra-Low Overnight (ULO)</span><span id="h-ulo-txt">$84.90/mo</span></div>
+                <div class="calc-bar-track"><div class="calc-bar-fill" id="h-ulo-bar" style="width:85%"></div></div>
+              </div>
+              <div class="calc-bar-row">
+                <div class="calc-bar-head"><span>Tiered</span><span id="h-tier-txt">$80.40/mo</span></div>
+                <div class="calc-bar-track"><div class="calc-bar-fill" id="h-tier-bar" style="width:74%"></div></div>
+              </div>
+            </div>
+
+            <div class="calc-kpi-grid">
+              <div class="calc-kpi">
+                <span class="calc-kpi-label">Total monthly kWh</span>
+                <span class="calc-kpi-val" id="h-total-kwh">700 kWh</span>
+              </div>
+              <div class="calc-kpi">
+                <span class="calc-kpi-label">Annual gap (best vs worst)</span>
+                <span class="calc-kpi-val" id="h-gap-yr">$70/yr</span>
+              </div>
+              <div class="calc-kpi">
+                <span class="calc-kpi-label">Best effective commodity rate</span>
+                <span class="calc-kpi-val" id="h-best-rate">11.3¢/kWh</span>
+              </div>
+              <div class="calc-kpi">
+                <span class="calc-kpi-label">Switch verdict</span>
+                <span class="calc-kpi-val" id="h-verdict">Worth checking</span>
+              </div>
+            </div>
+
+            <div class="calc-share-row">
+              <button type="button" class="btn btn-primary" id="h-copy-link">Copy shareable link</button>
+              <button type="button" class="btn btn-ghost" id="h-reset">Reset</button>
+              <span class="calc-share-msg" id="h-share-msg" aria-live="polite"></span>
+            </div>
+                      <p class="calc-embed-credit">Powered by <a href="https://savingoptimizer.com/tools/ontario-hydro-plan-calculator.html" target="_blank" rel="noopener">Saving Optimizer — Free Canadian Calculators</a></p>
+          </div>
+        </div>
+      </section>
+      <details class="calc-embed-box">
+        <summary>Embed this calculator on your blog or website (free)</summary>
+        <p>Copy and paste this snippet to embed the interactive calculator on any page. Keep the credit link to Saving Optimizer.</p>
+        <textarea class="calc-embed-code" readonly rows="4" aria-label="Calculator embed code">&lt;iframe src="https://savingoptimizer.com/tools/ontario-hydro-plan-calculator.html?embed=1" title="Ontario Hydro Plan Picker (TOU vs ULO vs Tiered)" width="100%" height="820" style="border:1px solid #e5e7eb;border-radius:12px;max-width:860px;" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;p&gt;Calculator by &lt;a href="https://savingoptimizer.com/tools/ontario-hydro-plan-calculator.html"&gt;Saving Optimizer&lt;/a&gt;.&lt;/p&gt;</textarea>
+        <p style="margin-top:0.6rem;"><button type="button" class="btn btn-ghost calc-embed-copy">Copy embed code</button> <span class="calc-share-msg calc-embed-msg" role="status" aria-live="polite"></span></p>
+      </details>
+
+      <div class="prose">
+        <h2>Official OEB Regulated Price Plan rates (effective Nov 1, 2026)</h2>
+        <div class="table-wrap">
+          <table>
+            <caption>Ontario Energy Board commodity rates used in this calculator (effective November 1, 2026).</caption>
+            <thead>
+              <tr>
+                <th scope="col">Plan</th>
+                <th scope="col">Period / Tier</th>
+                <th scope="col">Commodity rate</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Time-of-Use (TOU)</th><td>Off-peak (7 p.m.–7 a.m. &amp; weekends/holidays)</td><td>9.1 ¢/kWh</td></tr>
+              <tr><th scope="row">Time-of-Use (TOU)</th><td>Mid-peak (weekdays 11 a.m.–5 p.m. winter)</td><td>14.6 ¢/kWh</td></tr>
+              <tr><th scope="row">Time-of-Use (TOU)</th><td>On-peak (weekdays 7–11 a.m. &amp; 5–7 p.m. winter)</td><td>18.9 ¢/kWh</td></tr>
+              <tr><th scope="row">Ultra-Low Overnight (ULO)</th><td>Overnight (11 p.m.–7 a.m. every day)</td><td>3.7 ¢/kWh</td></tr>
+              <tr><th scope="row">Ultra-Low Overnight (ULO)</th><td>Weekend &amp; holiday off-peak (7 a.m.–11 p.m.)</td><td>9.1 ¢/kWh</td></tr>
+              <tr><th scope="row">Ultra-Low Overnight (ULO)</th><td>Mid-peak (weekdays 7 a.m.–4 p.m. &amp; 9–11 p.m.)</td><td>14.6 ¢/kWh</td></tr>
+              <tr><th scope="row">Ultra-Low Overnight (ULO)</th><td>On-peak (weekdays 4 p.m.–9 p.m. year-round)</td><td>37.7 ¢/kWh</td></tr>
+              <tr><th scope="row">Tiered</th><td>Tier 1 (up to 1,000 kWh winter / 600 kWh summer)</td><td>11.2 ¢/kWh</td></tr>
+              <tr><th scope="row">Tiered</th><td>Tier 2 (usage above Tier 1 threshold)</td><td>13.2 ¢/kWh</td></tr>
+              <tr><th scope="row">Ontario Electricity Rebate (OER)</th><td>Pre-HST credit applied to eligible bill base</td><td>15.7%</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="sources">
+          <h2>Official Canadian sources</h2>
+          <ul>
+            <li><a href="https://www.oeb.ca/consumer-information-and-protection/electricity-rates" rel="noopener" target="_blank">Ontario Energy Board — Electricity Rates (RPP prices effective November 1, 2026)</a>.</li>
+            <li><a href="https://www.oeb.ca/consumer-information-and-protection/bill-calculator" rel="noopener" target="_blank">Ontario Energy Board — Official OEB Bill Calculator</a> (includes local utility delivery charges).</li>
+            <li><a href="https://www.ontario.ca/page/changes-your-electricity-bill" rel="noopener" target="_blank">Government of Ontario — Ontario Electricity Rebate (15.7% from Nov 1, 2026)</a>.</li>
+          </ul>
+        </div>
+      </div>
+
+      <section class="article-faq" aria-labelledby="faq-heading">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>Does switching plans lower my delivery charge?</h3>
+            <p>No. Delivery and regulatory charges are set for your local utility (Toronto Hydro, Hydro One, Alectra, Hydro Ottawa, etc.) and remain identical across TOU, ULO, and Tiered.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How big should the annual savings be before I switch?</h3>
+            <p>If two plans are within $30–$50 a year, switching rarely pays for changing your household habits. Once savings pass ~$100+/year (common with overnight EV charging on ULO or steady WFH usage under 600–1,000 kWh on Tiered), filing a Customer Choice election is usually worthwhile.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Why is ULO risky without an EV or shifted load?</h3>
+            <p>Weekday 4–9 p.m. on ULO costs 37.7 ¢/kWh — double TOU on-peak (18.9 ¢) and over 3× Tiered Tier 1 (11.2 ¢). Heavy dinner-hour cooking, heat pumps, or summer AC during 4–9 p.m. can quickly wipe out overnight savings.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="related-guides" aria-labelledby="related-heading">
+        <h2 id="related-heading">Related Ontario hydro guides</h2>
+        <ul class="related-list">
+          <li><a href="../guides/articles/ontario-tou-vs-tiered-vs-ulo.html">Ontario Hydro Explained: TOU vs Tiered vs ULO<span>Full breakdown, hours, and pitfalls.</span></a></li>
+          <li><a href="../guides/articles/ontario-oeb-bill-calculator-how-to.html">How to Use the Official OEB Bill Calculator<span>Step-by-step Green Button workflow.</span></a></li>
+          <li><a href="../guides/articles/switch-electricity-price-plan-ontario-utility-election.html">How to Switch Your Ontario Hydro Plan<span>10-business-day Customer Choice form.</span></a></li>
+          <li><a href="../guides/articles/cut-home-energy-costs-canada.html">Cut Home Energy Costs in a Canadian Winter<span>Air sealing, heating, and efficiency ROI.</span></a></li>
+          <li><a href="../tools/">All Free Canadian Calculators<span>See all 6 tools and live trackers.</span></a></li>
+        </ul>
+      </section>
+
+      <div class="disclosure">
+        <p><strong>Note:</strong> Educational estimate of the OEB Electricity commodity line only (with 15.7% OER and 13% HST impact shown on the commodity difference). Delivery, loss factor, and fixed utility charges vary by LDC. Confirm with your utility's interval data and the official OEB Bill Calculator before switching.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid footer-grid-simple">
+      <div class="footer-brand">
+        <a class="footer-wordmark" href="../index.html">
+          <picture><source srcset="../assets/logo-moose-64.webp" type="image/webp"><img src="../assets/logo-moose-64.png" width="32" height="32" alt="" style="display:block;"></picture>
+          Saving Optimizer
+        </a>
+        <p>Practical guides for Canadians who want to keep more of what they earn — without the jargon.</p>
+      </div>
+      <div class="footer-col">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="../guides/index.html">All guides &amp; categories</a></li>
+          <li><a href="../tools/">Free calculators &amp; data tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-footer>Savings toolkits (CA$15 each)</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+          <li><a href="https://www.youtube.com/@SavingOptimizer">YouTube</a></li>
+          <li><a href="../how-we-create-content.html">How we create content</a></li>
+          <li><a href="../privacy.html">Privacy policy</a></li>
+          <li><a href="../terms.html">Terms of use</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Free tools &amp; hubs</h2>
+        <ul>
+          <li><a href="../tools/">All Free Calculators &amp; Tools</a></li>
+          <li><a href="../tools/tfsa-room-calculator.html">2027 TFSA Room Calculator</a></li>
+          <li><a href="../tools/ontario-hydro-plan-calculator.html">Ontario Hydro Plan Picker</a></li>
+          <li><a href="../tools/ccb-rrsp-calculator.html">CCB + RRSP Boost Calculator</a></li>
+          <li><a href="../guides/data/grocery-price-tracker.html">Grocery Price Tracker</a></li>
+          <li><a href="../guides/data/seasonal-cost-index.html">Seasonal Cost Index</a></li>
+          <li><a href="../guides/tools/black-friday-real-discount-checker.html">Real-Discount Checker</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-favorite" style="margin-bottom:1.25rem"><div google-add-preferred-source-btn data-theme="dark"></div></div><div class="wrap footer-bottom">
+      <p>© 2026 Saving Optimizer. Written for Canadian households.</p>
+      <p class="footer-disclaimer">Education only. Not financial, tax, legal, or insurance advice. <a href="../how-we-create-content.html">How we create content</a>.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js?v=6" defer></script>
+  <script>
+  (function () {
+    "use strict";
+    // Official OEB RPP commodity rates effective Nov 1, 2026 ($/kWh)
+    var R = {
+      touOff: 0.091, touMid: 0.146, touOn: 0.189,
+      uloOver: 0.037, uloWknd: 0.091, uloMid: 0.146, uloOn: 0.377,
+      tier1: 0.112, tier2: 0.132,
+      oerNetFactor: (1 - 0.157) * 1.13 // pre-HST 15.7% OER + 13% HST
+    };
+
+    var elKwh = document.getElementById("h-kwh");
+    var elSeason = document.getElementById("h-season");
+    var elEv = document.getElementById("h-ev");
+    var elNight = document.getElementById("h-night");
+    var elWknd = document.getElementById("h-wknd");
+    var elPeak = document.getElementById("h-peak");
+
+    var lblEv = document.getElementById("h-ev-lbl");
+    var lblNight = document.getElementById("h-night-lbl");
+    var lblWknd = document.getElementById("h-wknd-lbl");
+    var lblPeak = document.getElementById("h-peak-lbl");
+    var lblMid = document.getElementById("h-mid-lbl");
+
+    var winnerVal = document.getElementById("h-winner-val");
+    var winnerSub = document.getElementById("h-winner-sub");
+    var touTxt = document.getElementById("h-tou-txt"), touBar = document.getElementById("h-tou-bar");
+    var uloTxt = document.getElementById("h-ulo-txt"), uloBar = document.getElementById("h-ulo-bar");
+    var tierTxt = document.getElementById("h-tier-txt"), tierBar = document.getElementById("h-tier-bar");
+    var kpiKwh = document.getElementById("h-total-kwh");
+    var kpiGap = document.getElementById("h-gap-yr");
+    var kpiRate = document.getElementById("h-best-rate");
+    var kpiVerdict = document.getElementById("h-verdict");
+    var copyBtn = document.getElementById("h-copy-link");
+    var resetBtn = document.getElementById("h-reset");
+    var shareMsg = document.getElementById("h-share-msg");
+
+    function tieredCost(totalKwh, threshold) {
+      var t1 = Math.min(totalKwh, threshold);
+      var t2 = Math.max(0, totalKwh - threshold);
+      return t1 * R.tier1 + t2 * R.tier2;
+    }
+
+    function calc() {
+      var homeKwh = Math.max(50, parseFloat(elKwh.value) || 700);
+      var evKwh = Math.max(0, parseFloat(elEv.value) || 0);
+      var season = elSeason.value || "blend";
+
+      var pNight = parseFloat(elNight.value) || 22;
+      var pWknd = parseFloat(elWknd.value) || 42;
+      var pPeak = parseFloat(elPeak.value) || 16;
+
+      // Ensure sum <= 95 so mid-peak stays >= 5%
+      var sum = pNight + pWknd + pPeak;
+      if (sum > 95) {
+        var scale = 95 / sum;
+        pNight = Math.round(pNight * scale);
+        pWknd = Math.round(pWknd * scale);
+        pPeak = 95 - pNight - pWknd;
+      }
+      var pMid = 100 - pNight - pWknd - pPeak;
+
+      lblEv.textContent = evKwh + " kWh/mo";
+      lblNight.textContent = pNight + "%";
+      lblWknd.textContent = pWknd + "%";
+      lblPeak.textContent = pPeak + "%";
+      lblMid.textContent = pMid + "%";
+
+      var kNight = homeKwh * (pNight / 100);
+      var kWknd = homeKwh * (pWknd / 100);
+      var kPeak = homeKwh * (pPeak / 100);
+      var kMid = homeKwh * (pMid / 100);
+      var totalKwh = homeKwh + evKwh;
+
+      // TOU mapping: night + wknd/evening (7-11pm) + EV overnight are off-peak;
+      // 4-9pm weekday spans on-peak (5-7pm winter) + mid/off edges (~75% on-peak, 25% mid/off approximated conservatively as on-peak);
+      // daytime is split between mid-peak and on-peak (~60% mid, 40% on-peak across seasons)
+      var touOffKwh = kNight + kWknd + evKwh;
+      var touOnKwh = kPeak * 0.75 + kMid * 0.35;
+      var touMidKwh = totalKwh - touOffKwh - touOnKwh;
+      var touMo = touOffKwh * R.touOff + touMidKwh * R.touMid + touOnKwh * R.touOn;
+
+      // ULO mapping: overnight (11pm-7am) + EV = 3.7c; wknd/hol ~68% of wknd+eve bucket at 9.1c, rest (weekday 7-11pm) at 14.6c/9.1c blend;
+      // weekday 4-9pm = 37.7c; daytime = 14.6c
+      var uloOverKwh = kNight + evKwh;
+      var uloWkndKwh = kWknd * 0.72;
+      var uloMidKwh = kMid + kWknd * 0.28;
+      var uloOnKwh = kPeak;
+      var uloMo = uloOverKwh * R.uloOver + uloWkndKwh * R.uloWknd + uloMidKwh * R.uloMid + uloOnKwh * R.uloOn;
+
+      // Tiered mapping
+      var tierMo;
+      if (season === "winter") tierMo = tieredCost(totalKwh, 1000);
+      else if (season === "summer") tierMo = tieredCost(totalKwh, 600);
+      else tierMo = (tieredCost(totalKwh, 1000) + tieredCost(totalKwh, 600)) / 2;
+
+      var plans = [
+        { id: "tou", name: "Time-of-Use (TOU)", mo: touMo, txt: touTxt, bar: touBar },
+        { id: "ulo", name: "Ultra-Low Overnight (ULO)", mo: uloMo, txt: uloTxt, bar: uloBar },
+        { id: "tier", name: "Tiered", mo: tierMo, txt: tierTxt, bar: tierBar }
+      ];
+      var sorted = plans.slice().sort(function (a, b) { return a.mo - b.mo; });
+      var best = sorted[0], second = sorted[1], worst = sorted[2];
+
+      var maxMo = worst.mo || 1;
+      plans.forEach(function (pl) {
+        var yr = pl.mo * 12;
+        pl.txt.textContent = "$" + pl.mo.toFixed(2) + "/mo ($" + Math.round(yr) + "/yr)";
+        pl.bar.style.width = Math.max(12, Math.round((pl.mo / maxMo) * 100)) + "%";
+        pl.bar.classList.toggle("is-best", pl.id === best.id);
+      });
+
+      var saveVs2Net = (second.mo - best.mo) * 12 * R.oerNetFactor;
+      var saveVs3Net = (worst.mo - best.mo) * 12 * R.oerNetFactor;
+
+      winnerVal.textContent = best.name;
+      winnerSub.textContent =
+        "Saves about $" + Math.round(saveVs2Net) + "/year vs " + second.name +
+        " and $" + Math.round(saveVs3Net) + "/year vs " + worst.name +
+        " (net after 15.7% OER & 13% HST).";
+
+      kpiKwh.textContent = Math.round(totalKwh).toLocaleString("en-CA") + " kWh";
+      kpiGap.textContent = "$" + Math.round(saveVs3Net) + "/yr";
+      kpiRate.textContent = ((best.mo / totalKwh) * 100).toFixed(1) + "¢/kWh";
+
+      if (saveVs2Net >= 100) kpiVerdict.textContent = "Strong switch win";
+      else if (saveVs2Net >= 45) kpiVerdict.textContent = "Modest saving";
+      else kpiVerdict.textContent = "Too close to fuss";
+    }
+
+    var PROFILES = {
+      typical: { kwh: 700, ev: 0, night: 22, wknd: 42, peak: 16 },
+      ev: { kwh: 700, ev: 300, night: 24, wknd: 42, peak: 14 },
+      wfh: { kwh: 750, ev: 0, night: 15, wknd: 32, peak: 18 },
+      evening: { kwh: 900, ev: 0, night: 15, wknd: 34, peak: 30 }
+    };
+
+    document.querySelectorAll("[data-profile]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var p = PROFILES[btn.getAttribute("data-profile")];
+        if (!p) return;
+        elKwh.value = String(p.kwh);
+        elEv.value = String(p.ev);
+        elNight.value = String(p.night);
+        elWknd.value = String(p.wknd);
+        elPeak.value = String(p.peak);
+        document.querySelectorAll("[data-profile]").forEach(function (b) { b.classList.toggle("is-active", b === btn); });
+        calc();
+      });
+    });
+
+    [elKwh, elSeason, elEv, elNight, elWknd, elPeak].forEach(function (el) {
+      el.addEventListener("input", calc);
+      el.addEventListener("change", calc);
+    });
+
+    resetBtn.addEventListener("click", function () {
+      var p = PROFILES.typical;
+      elKwh.value = String(p.kwh);
+      elSeason.value = "blend";
+      elEv.value = String(p.ev);
+      elNight.value = String(p.night);
+      elWknd.value = String(p.wknd);
+      elPeak.value = String(p.peak);
+      shareMsg.textContent = "";
+      calc();
+    });
+
+    copyBtn.addEventListener("click", function () {
+      var params = new URLSearchParams({
+        kwh: elKwh.value, s: elSeason.value, ev: elEv.value,
+        n: elNight.value, w: elWknd.value, p: elPeak.value
+      });
+      var url = window.location.origin + window.location.pathname + "?" + params.toString();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () { shareMsg.textContent = "Link copied."; }).catch(function () { shareMsg.textContent = url; });
+      } else {
+        shareMsg.textContent = url;
+      }
+    });
+
+    var qp = new URLSearchParams(window.location.search);
+    if (qp.has("kwh")) elKwh.value = qp.get("kwh");
+    if (qp.has("s")) elSeason.value = qp.get("s");
+    if (qp.has("ev")) elEv.value = qp.get("ev");
+    if (qp.has("n")) elNight.value = qp.get("n");
+    if (qp.has("w")) elWknd.value = qp.get("w");
+    if (qp.has("p")) elPeak.value = qp.get("p");
+
+    calc();
+  })();
+  </script>
+</body>
+</html>

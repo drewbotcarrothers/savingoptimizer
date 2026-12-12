@@ -62,10 +62,10 @@ def sitewide():
         p = '../' * rel.count('/')
         if 'data-toolkits-nav' not in s:
             s = re.sub(r'(<nav class="site-nav"[^>]*>\s*<ul>\s*<li><a href="[^"]*">Guides</a></li>)(\s*)',
-                       lambda m: m.group(1) + m.group(2) + f'<li><a href="{p}toolkits/index.html" data-toolkits-nav>Toolkits ({PRICE})</a></li>' + (m.group(2) or ''), s, count=1)
+                       lambda m: m.group(1) + m.group(2) + f'<li><a href="{p}toolkits/" data-toolkits-nav>Toolkits ({PRICE})</a></li>' + (m.group(2) or ''), s, count=1)
         if 'data-toolkits-footer' not in s:
             s = re.sub(r'(<li><a href="[^"]*">All guides &amp; categories</a></li>)(\s*)',
-                       lambda m: m.group(1) + m.group(2) + f'<li><a href="{p}toolkits/index.html" data-toolkits-footer>Savings toolkits ({PRICE} each)</a></li>' + (m.group(2) or ''), s, count=1)
+                       lambda m: m.group(1) + m.group(2) + f'<li><a href="{p}toolkits/" data-toolkits-footer>Savings toolkits ({PRICE} each)</a></li>' + (m.group(2) or ''), s, count=1)
         if s != o: open(f, 'w', encoding='utf-8').write(s); n += 1
     return n
 
@@ -101,7 +101,7 @@ def head(title, desc, canonical, robots='index,follow,max-image-preview:large', 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/styles.css?v=7">
+  <link rel="stylesheet" href="../css/styles.css?v=9">
   <link rel="stylesheet" href="../css/toolkits.css?v=1">
   <link rel="canonical" href="{e(canonical)}">
   <meta name="author" content="Andrew">
@@ -172,8 +172,12 @@ def sales_page(slug, header, footer):
     url = f'{SITE}/toolkits/{slug}.html'
     hubs = CFG['hubs'][slug]
     hub_links = ', '.join(f'<a href="../guides/{h}.html">{e(HUBNAME[h])}</a>' for h in hubs)
-    title = f"{d['title']}: scripts, worksheets and a calendar ({PRICE})"
-    desc = f"A {d['pages']}-page Canadian toolkit for {TOPIC[slug]}: call scripts, worksheets, worked examples, a province guide and a 12-month calendar. {PRICE}, 30-day refund."
+    title = f"{d['title']} ({PRICE}) | Saving Optimizer"
+    if len(title) > 65:
+        title = f"{d['title']} ({PRICE})"
+    desc = f"{d['pages']}-page Canadian toolkit for {TOPIC[slug]}: scripts, worksheets, province guide & calendar. {PRICE}, 30-day refund."
+    if len(desc) > 155:
+        desc = f"{d['pages']}-page Canadian toolkit: call scripts, worksheets, worked examples, province guide & calendar. {PRICE}, 30-day refund."
     faqs = [('Who is it for?', d['reader'][0].upper() + d['reader'][1:])] + COMMON_FAQ
     product = {'@context': 'https://schema.org', '@type': 'Product', 'name': d['title'], 'description': d['subtitle'],
                'image': f'{SITE}/assets/toolkits/{slug}-cover.webp', 'brand': {'@type': 'Brand', 'name': 'Saving Optimizer'},
@@ -244,7 +248,7 @@ def sales_page(slug, header, footer):
   </article>
   </main>
   {footer}
-  <script src="../js/main.js?v=4" defer></script>
+  <script src="../js/main.js?v=5" defer></script>
 </body>
 </html>
 '''
@@ -315,11 +319,11 @@ def hub_page(header, footer):
     </section>
   </main>
   {footer}
-  <script src="../js/main.js?v=4" defer></script>
+  <script src="../js/main.js?v=5" defer></script>
 </body>
 </html>
 '''
-    desc = f'16 Canadian savings toolkits for 2027: scripts, worksheets, worked examples, province guides and a calendar file. {PRICE} each' + (f' or all 16 for {BUNDLE["price_display"]}' if BUNDLE else '') + ', 30-day refund.'
+    desc = f'16 Canadian savings toolkits for 2027: scripts, worksheets, examples, province guides & calendar. {PRICE} each' + (f' or all 16 for {BUNDLE["price_display"]}' if BUNDLE else '') + '.'
     return head(f'Savings toolkits for Canadian households ({PRICE} each)', desc, url, extra=ld(items) + bundle_ld + ld(faq_ld(faqs))) + body
 
 def toolkit_data():
@@ -367,7 +371,7 @@ function h(string $s): string {{ return htmlspecialchars($s, ENT_QUOTES, 'UTF-8'
   <meta name="robots" content="noindex, nofollow">
   <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/styles.css?v=7">
+  <link rel="stylesheet" href="../css/styles.css?v=9">
   <link rel="stylesheet" href="../css/toolkits.css?v=1">
 </head>
 <body>
@@ -404,7 +408,7 @@ function h(string $s): string {{ return htmlspecialchars($s, ENT_QUOTES, 'UTF-8'
   </article>
   </main>
   {footer}
-  <script src="../js/main.js?v=4" defer></script>
+  <script src="../js/main.js?v=5" defer></script>
 </body>
 </html>
 '''

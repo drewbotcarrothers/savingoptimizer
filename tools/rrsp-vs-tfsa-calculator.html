@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-B1DYC7P4D4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-B1DYC7P4D4');
+  </script>
+  <meta name="google-adsense-account" content="ca-pub-7909541570116920">
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RRSP vs. TFSA Calculator Canada (2026 Marginal Tax Brackets)</title>
+  <meta name="description" content="Should you contribute to an RRSP or TFSA in 2026? Model combined federal (14% base) + provincial tax brackets, refund reinvestment & retirement tax rate.">
+  <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css?v=11">
+  <link rel="canonical" href="https://savingoptimizer.com/tools/rrsp-vs-tfsa-calculator.html">
+  <meta name="author" content="Andrew">
+  <meta name="theme-color" content="#0F7A4B">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Saving Optimizer">
+  <meta property="og:title" content="RRSP vs. TFSA Calculator Canada (2026 Marginal Tax Brackets) — Saving Optimizer">
+  <meta property="og:description" content="Should you contribute to an RRSP or TFSA in 2026? Model combined federal (14% base) + provincial tax brackets, refund reinvestment & retirement tax rate.">
+  <meta property="og:url" content="https://savingoptimizer.com/tools/rrsp-vs-tfsa-calculator.html">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:image" content="https://savingoptimizer.com/assets/og-default.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="RRSP vs. TFSA Calculator Canada (2026 Marginal Tax Brackets) — Saving Optimizer">
+  <meta name="twitter:description" content="Should you contribute to an RRSP or TFSA in 2026? Model combined federal (14% base) + provincial tax brackets, refund reinvestment & retirement tax rate.">
+  <meta name="twitter:image" content="https://savingoptimizer.com/assets/og-default.jpg">
+  <link rel="alternate" type="text/plain" title="LLMs" href="/llms.txt">
+  <meta name="article:section" content="Personal Finance">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "RRSP vs. TFSA Tax-Bracket Optimizer Calculator (Canada 2026)",
+  "url": "https://savingoptimizer.com/tools/rrsp-vs-tfsa-calculator.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en-CA",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CAD"
+  },
+  "description": "Should you contribute to an RRSP or TFSA in 2026? Model combined federal (14% base) + provincial tax brackets, refund reinvestment & retirement tax rate.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://savingoptimizer.com/about/andrew.html#andrew",
+    "name": "Andrew",
+    "url": "https://savingoptimizer.com/about/andrew.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://savingoptimizer.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Free Tools",
+      "item": "https://savingoptimizer.com/tools/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "RRSP vs. TFSA Calculator",
+      "item": "https://savingoptimizer.com/tools/rrsp-vs-tfsa-calculator.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "If my current tax rate equals my retirement tax rate, which wins?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "When your tax rate now equals your retirement rate AND you reinvest the RRSP refund, RRSP and TFSA produce the exact same after-tax dollar amount — giving TFSA the edge for flexibility and zero OAS/GIS clawback impact."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the 2026 RRSP contribution limit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "18% of your prior year's earned income up to $33,810 for 2026 (plus unused room carried forward, minus any pension adjustment). The deadline for 2026 RRSP deductions is March 1, 2027."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I max my FHSA before RRSP or TFSA?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If you are a qualifying first-time home buyer, yes — the FHSA ($8,000/yr, $40,000 lifetime) combines an RRSP-style tax deduction going in with a TFSA-style tax-free withdrawal coming out."
+      }
+    }
+  ]
+}
+  </script>
+  <script async src="https://news.google.com/swg/js/v1/publisher.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="../index.html">
+        <picture><source srcset="../assets/logo-header.webp" type="image/webp"><img src="../assets/logo-header.png" width="247" height="56" alt="Saving Optimizer"></picture>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="../guides/index.html">Guides</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-nav>Toolkits (CA$15)</a></li>
+          <li class="nav-item has-mega">
+            <button type="button" class="nav-mega-toggle" aria-expanded="false" aria-controls="nav-categories">Categories</button>
+          </li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="nav-mega" id="nav-categories" hidden>
+      <div class="wrap nav-mega-inner">
+        <div class="nav-mega-top">
+          <span class="nav-mega-label">Browse by category</span>
+          <a class="nav-mega-all" href="../guides/index.html">View all guides</a>
+        </div>
+        <ul class="nav-mega-list">
+          <li><a href="../guides/food-groceries.html">Food &amp; Groceries</a></li>
+          <li><a href="../guides/transportation.html">Transportation</a></li>
+          <li><a href="../guides/housing.html">Housing</a></li>
+          <li><a href="../guides/utilities.html">Utilities</a></li>
+          <li><a href="../guides/kids.html">Kids</a></li>
+          <li><a href="../guides/clothing.html">Clothing</a></li>
+          <li><a href="../guides/personal-care.html">Personal Care</a></li>
+          <li><a href="../guides/travel.html">Travel</a></li>
+          <li><a href="../guides/personal-finance.html">Personal Finance</a></li>
+          <li><a href="../guides/insurance.html">Insurance</a></li>
+          <li><a href="../guides/healthcare.html">Healthcare</a></li>
+          <li><a href="../guides/household-items.html">Household Items and Supplies</a></li>
+          <li><a href="../guides/pets.html">Pets</a></li>
+          <li><a href="../guides/subscriptions.html">Subscriptions</a></li>
+          <li><a href="../guides/entertainment.html">Entertainment</a></li>
+          <li><a href="../guides/students.html">Students</a></li>
+          <li><a href="../guides/weddings.html">Weddings</a></li>
+          <li><a href="../guides/events.html">Events</a></li>
+          <li><a href="../guides/education.html">Education</a></li>
+          <li><a href="../guides/technology.html">Technology</a></li>
+          <li><a href="../guides/internet.html">Internet</a></li>
+          <li><a href="../guides/sports.html">Sports</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="article-wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../tools/">Free Tools</a></li>
+          <li aria-current="page">RRSP vs. TFSA Calculator</li>
+        </ol>
+      </nav>
+      <p class="kicker">Personal Finance · 2026 Federal & Provincial Tax</p>
+      <h1>RRSP vs. TFSA Calculator Canada (2026 Marginal Tax Brackets)</h1>
+      <p class="article-meta">Uses 2026 14% lowest federal bracket + provincial brackets · Models refund reinvestment · Runs locally in your browser · By <a href="../about/andrew.html" rel="author">Andrew</a> · Updated <time datetime="2026-12-09">9 Dec 2026</time></p>
+
+      <div class="prose">
+        <p>The classic Canadian RRSP vs. TFSA rule comes down to one comparison: <strong>your marginal tax rate today vs. your effective tax rate in retirement</strong> (and whether you actually reinvest the RRSP refund!). Enter your province, income, and deposit to see the exact after-tax winner.</p>
+      </div>
+
+      <section class="calc-shell" aria-label="RRSP vs TFSA Calculator Canada">
+        <div class="calc-presets">
+          <span>Income presets:</span>
+          <button type="button" class="calc-preset-btn" data-preset="early">Early career ($52k ON → 25% ret.)</button>
+          <button type="button" class="calc-preset-btn is-active" data-preset="mid">Mid-high earner ($115k ON → 28% ret.)</button>
+          <button type="button" class="calc-preset-btn" data-preset="high">High earner ($185k BC → 32% ret.)</button>
+          <button type="button" class="calc-preset-btn" data-preset="qc">Quebec ($95k QC → 30% ret.)</button>
+        </div>
+        <div class="calc-grid">
+          <form class="calc-inputs" id="rt-form" onsubmit="return false;">
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="rt-prov">Province / Territory</label>
+                <select id="rt-prov">
+                  <option value="ON" selected>Ontario</option>
+                  <option value="BC">British Columbia</option>
+                  <option value="AB">Alberta</option>
+                  <option value="QC">Quebec (after 16.5% abatement)</option>
+                  <option value="MB">Manitoba</option>
+                  <option value="SK">Saskatchewan</option>
+                  <option value="NS">Nova Scotia</option>
+                  <option value="NB">New Brunswick</option>
+                </select>
+              </div>
+              <div class="calc-field">
+                <label for="rt-inc">2026 taxable income ($)</label>
+                <input id="rt-inc" type="number" min="15000" max="500000" step="5000" value="115000">
+              </div>
+            </div>
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="rt-dep">After-tax cash to invest ($)</label>
+                <input id="rt-dep" type="number" min="500" max="100000" step="500" value="7500">
+              </div>
+              <div class="calc-field">
+                <label for="rt-ret-tax">Est. retirement tax rate (%): <strong id="rt-ret-lbl">28%</strong></label>
+                <input id="rt-ret-tax" type="range" min="15" max="54" step="1" value="28">
+              </div>
+            </div>
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <label for="rt-yrs">Years invested: <strong id="rt-yrs-lbl">20 yrs</strong></label>
+                <input id="rt-yrs" type="range" min="3" max="40" step="1" value="20">
+              </div>
+              <div class="calc-field">
+                <label for="rt-reinv">Reinvest RRSP tax refund?</label>
+                <select id="rt-reinv">
+                  <option value="yes" selected>Yes (gross-up RRSP / invest refund)</option>
+                  <option value="no">No (spend the tax refund)</option>
+                </select>
+              </div>
+            </div>
+            <div class="calc-share-row">
+              <button type="button" class="btn btn-primary" id="rt-copy">Copy shareable link</button>
+              <button type="button" class="btn btn-ghost" id="rt-reset">Reset</button>
+              <span class="calc-share-msg" id="rt-msg" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+          <div class="calc-results" aria-live="polite">
+            <div class="calc-hero-box" id="rt-hero">
+              <p class="calc-hero-label">Mathematical after-tax winner (<span id="rt-y-out">20</span> yrs @ 6.5%)</p>
+              <p class="calc-hero-val" id="rt-win">RRSP wins by $7,050</p>
+              <p class="calc-hero-sub" id="rt-sub"></p>
+            </div>
+            <div class="calc-metrics">
+              <div class="calc-metric">
+                <span class="calc-metric-label">Your 2026 combined marginal rate</span>
+                <strong class="calc-metric-val" id="rt-mtr">43.4%</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">Immediate RRSP tax refund</span>
+                <strong class="calc-metric-val" id="rt-ref">$3,255</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">TFSA ending value (tax-free)</span>
+                <strong class="calc-metric-val" id="rt-v-tfsa">$26,427</strong>
+              </div>
+              <div class="calc-metric">
+                <span class="calc-metric-label">RRSP ending value (after ret. tax)</span>
+                <strong class="calc-metric-val" id="rt-v-rrsp">$33,477</strong>
+              </div>
+            </div>
+            <div class="calc-bars" style="margin-top:0.85rem;">
+              <div class="calc-bar-row">
+                <div class="calc-bar-head"><span>RRSP after-tax retirement cash</span><span id="rt-b1">$0</span></div>
+                <div class="calc-bar-track"><div class="calc-bar-fill is-best" id="rt-bar1" style="width:90%;"></div></div>
+              </div>
+              <div class="calc-bar-row">
+                <div class="calc-bar-head"><span>TFSA tax-free retirement cash</span><span id="rt-b2">$0</span></div>
+                <div class="calc-bar-track"><div class="calc-bar-fill" id="rt-bar2" style="width:70%;"></div></div>
+              </div>
+            </div>
+            <p class="calc-embed-credit">Powered by <a href="https://savingoptimizer.com/tools/rrsp-vs-tfsa-calculator.html" target="_blank" rel="noopener">Saving Optimizer — Free Canadian Calculators</a></p>
+          </div>
+        </div>
+      </section>
+
+      <details class="calc-embed-box">
+        <summary>Embed this calculator on your blog or website (free)</summary>
+        <p>Copy and paste this snippet to embed the interactive calculator on any page. Keep the credit link to Saving Optimizer.</p>
+        <textarea class="calc-embed-code" readonly rows="4" aria-label="Calculator embed code">&lt;iframe src="https://savingoptimizer.com/tools/rrsp-vs-tfsa-calculator.html?embed=1" title="RRSP vs. TFSA Tax-Bracket Optimizer Calculator (Canada 2026)" width="100%" height="800" style="border:1px solid #e5e7eb;border-radius:12px;max-width:860px;" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;p&gt;Calculator by &lt;a href="https://savingoptimizer.com/tools/rrsp-vs-tfsa-calculator.html"&gt;Saving Optimizer&lt;/a&gt;.&lt;/p&gt;</textarea>
+        <p style="margin-top:0.6rem;"><button type="button" class="btn btn-ghost calc-embed-copy">Copy embed code</button> <span class="calc-share-msg calc-embed-msg" role="status" aria-live="polite"></span></p>
+      </details>
+
+      <div class="prose">
+        <h2>3 nuances every Canadian should know</h2>
+        <ul>
+          <li><strong>The refund-reinvestment catch:</strong> If you contribute $7,500 to an RRSP and <em>spend</em> the $3,255 refund on a vacation, the TFSA crushes the RRSP almost every time — because a $7,500 TFSA is funded with after-tax dollars while an un-grossed-up $7,500 RRSP still owes future CRA tax.</li>
+          <li><strong>Child Benefit (CCB) &amp; CGEB supercharge RRSPs:</strong> Parents with kids under 18 get an extra 7%–23% tax-free CCB boost from RRSP deductions — pushing your true effective RRSP return well past 50% even at $70k–$100k income!</li>
+          <li><strong>OAS clawback &amp; GIS warning:</strong> Low-income seniors expecting GIS (50% clawback on RRIF withdrawals!) or high-income retirees above $95,323 (15% OAS clawback) should favour TFSA withdrawals, which never count as taxable income.</li>
+        </ul>
+      </div>
+
+      <section class="article-faq" aria-labelledby="faq-heading">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>If my current tax rate equals my retirement tax rate, which wins?</h3>
+            <p>When your tax rate now equals your retirement rate AND you reinvest the RRSP refund, RRSP and TFSA produce the exact same after-tax dollar amount — giving TFSA the edge for flexibility and zero OAS/GIS clawback impact.</p>
+          </div>
+          <div class="faq-item">
+            <h3>What is the 2026 RRSP contribution limit?</h3>
+            <p>18% of your prior year's earned income up to $33,810 for 2026 (plus unused room carried forward, minus any pension adjustment). The deadline for 2026 RRSP deductions is March 1, 2027.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Should I max my FHSA before RRSP or TFSA?</h3>
+            <p>If you are a qualifying first-time home buyer, yes — the FHSA ($8,000/yr, $40,000 lifetime) combines an RRSP-style tax deduction going in with a TFSA-style tax-free withdrawal coming out.</p>
+          </div>
+        </div>
+      </section>
+
+      <p class="author-box"><strong>About the author:</strong> <a href="../about/andrew.html">Andrew</a> is a personal finance expert, DIY investor and life optimizer based in Toronto, Canada.</p>
+
+      <section class="related-guides" aria-labelledby="related-heading">
+        <h2 id="related-heading">Keep going</h2>
+        <ul class="related-list">
+          <li><a href="tfsa-room-calculator.html">2027 TFSA Contribution Room Calculator<span>Check your exact $7,500 new 2027 room and lifetime TFSA limit.</span></a></li>
+          <li><a href="ccb-rrsp-calculator.html">CCB + RRSP Boost Calculator<span>Add extra tax-free Canada Child Benefit gains onto your RRSP refund.</span></a></li>
+          <li><a href="oas-clawback-cpp-deferral-calculator.html">OAS Clawback & CPP Deferral Calculator<span>Avoid the 15% OAS clawback when planning RRSP withdrawals.</span></a></li>
+        </ul>
+      </section>
+
+      <div class="disclosure">
+        <p><strong>Disclosure:</strong> Education only, not tax, financial, or legal advice. Uses 2026 federal brackets (14% / 20.5% / 26% / 29% / 33%) combined with approximate 2026 provincial brackets (including Ontario surtax and Quebec 16.5% federal abatement).</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid footer-grid-simple">
+      <div class="footer-brand">
+        <a class="footer-wordmark" href="../index.html">
+          <picture><source srcset="../assets/logo-moose-64.webp" type="image/webp"><img src="../assets/logo-moose-64.png" width="32" height="32" alt="" style="display:block;"></picture>
+          Saving Optimizer
+        </a>
+        <p>Practical guides for Canadians who want to keep more of what they earn — without the jargon.</p>
+      </div>
+      <div class="footer-col">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="../guides/index.html">All guides &amp; categories</a></li>
+          <li><a href="../tools/">Free calculators &amp; data tools</a></li>
+          <li><a href="../toolkits/" data-toolkits-footer>Savings toolkits (CA$15 each)</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+          <li><a href="https://www.youtube.com/@SavingOptimizer">YouTube</a></li>
+          <li><a href="../how-we-create-content.html">How we create content</a></li>
+          <li><a href="../privacy.html">Privacy policy</a></li>
+          <li><a href="../terms.html">Terms of use</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Free tools &amp; hubs</h2>
+        <ul>
+          <li><a href="../tools/">All Free Calculators &amp; Tools</a></li>
+          <li><a href="tfsa-room-calculator.html">2027 TFSA Room Calculator</a></li>
+          <li><a href="ontario-hydro-plan-calculator.html">Ontario Hydro Plan Picker</a></li>
+          <li><a href="ccb-rrsp-calculator.html">CCB + RRSP Boost Calculator</a></li>
+          <li><a href="costco-membership-calculator.html">Costco Membership Calculator</a></li>
+          <li><a href="resp-cesg-calculator.html">RESP CESG Catch-Up Calculator</a></li>
+          <li><a href="cdcp-copay-calculator.html">CDCP Dental Co-Pay Calculator</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-favorite" style="margin-bottom:1.25rem"><div google-add-preferred-source-btn data-theme="dark"></div></div><div class="wrap footer-bottom">
+      <p>© 2026 Saving Optimizer. Written for Canadian households.</p>
+      <p class="footer-disclaimer">Education only. Not financial, tax, legal, or insurance advice. <a href="../how-we-create-content.html">How we create content</a>.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js?v=6" defer></script>
+  <script>
+(function () {
+    var elProv = document.getElementById("rt-prov"), elInc = document.getElementById("rt-inc");
+    var elDep = document.getElementById("rt-dep"), elRetT = document.getElementById("rt-ret-tax"), elRetLbl = document.getElementById("rt-ret-lbl");
+    var elYrs = document.getElementById("rt-yrs"), elYrsLbl = document.getElementById("rt-yrs-lbl"), elReinv = document.getElementById("rt-reinv");
+    var heroBox = document.getElementById("rt-hero"), outY = document.getElementById("rt-y-out"), outWin = document.getElementById("rt-win"), outSub = document.getElementById("rt-sub");
+    var outMtr = document.getElementById("rt-mtr"), outRef = document.getElementById("rt-ref"), outTfsa = document.getElementById("rt-v-tfsa"), outRrsp = document.getElementById("rt-v-rrsp");
+    var b1 = document.getElementById("rt-b1"), b2 = document.getElementById("rt-b2"), bar1 = document.getElementById("rt-bar1"), bar2 = document.getElementById("rt-bar2");
+    var copyBtn = document.getElementById("rt-copy"), resetBtn = document.getElementById("rt-reset"), msgEl = document.getElementById("rt-msg");
+
+    function cad0(n) { return "$" + Math.round(n).toLocaleString("en-CA"); }
+
+    function fedRate(inc) {
+      if (inc > 258482) return 0.33;
+      if (inc > 181440) return 0.29;
+      if (inc > 117045) return 0.26;
+      if (inc > 58523) return 0.205;
+      return 0.14;
+    }
+    function provRate(p, inc) {
+      if (p === "ON") {
+        if (inc > 220000) return 0.2053;
+        if (inc > 150000) return 0.1897;
+        if (inc > 111733) return 0.1741;
+        if (inc > 93000) return 0.1429;
+        if (inc > 53891) return 0.0915;
+        return 0.0505;
+      }
+      if (p === "BC") {
+        if (inc > 259829) return 0.205;
+        if (inc > 186306) return 0.168;
+        if (inc > 137407) return 0.147;
+        if (inc > 113506) return 0.1229;
+        if (inc > 98560) return 0.105;
+        if (inc > 49279) return 0.077;
+        return 0.0506;
+      }
+      if (p === "AB") {
+        if (inc > 362500) return 0.15;
+        if (inc > 241666) return 0.14;
+        if (inc > 181250) return 0.13;
+        if (inc > 151234) return 0.12;
+        if (inc > 60000) return 0.10;
+        return 0.08;
+      }
+      if (p === "QC") {
+        if (inc > 129590) return 0.2575;
+        if (inc > 106495) return 0.24;
+        if (inc > 53255) return 0.19;
+        return 0.14;
+      }
+      if (p === "MB") { return inc > 101200 ? 0.174 : (inc > 47564 ? 0.1275 : 0.108); }
+      if (p === "SK") { return inc > 152430 ? 0.145 : (inc > 53463 ? 0.125 : 0.105); }
+      if (p === "NS") { return inc > 150000 ? 0.21 : (inc > 93000 ? 0.175 : (inc > 59180 ? 0.1667 : (inc > 29590 ? 0.1495 : 0.0879))); }
+      return inc > 190060 ? 0.195 : (inc > 102658 ? 0.16 : (inc > 51306 ? 0.14 : 0.094)); // NB
+    }
+
+    function calc() {
+      var prov = elProv.value;
+      var inc = Math.max(10000, parseFloat(elInc.value) || 115000);
+      var dep = Math.max(100, parseFloat(elDep.value) || 7500);
+      var retTax = Math.max(0.10, Math.min(0.55, (parseFloat(elRetT.value) || 28) / 100));
+      var yrs = Math.max(1, Math.min(40, parseInt(elYrs.value, 10) || 20));
+      var reinv = elReinv.value === "yes";
+      elRetLbl.textContent = Math.round(retTax * 100) + "%";
+      elYrsLbl.textContent = yrs + " yrs";
+      outY.textContent = yrs;
+
+      var f = fedRate(inc);
+      if (prov === "QC") f *= 0.835; // 16.5% Quebec abatement
+      var mtr = f + provRate(prov, inc);
+      var growth = Math.pow(1.065, yrs);
+
+      var tfsaEnd = dep * growth;
+      var rrspPre = reinv ? (dep / (1 - mtr)) : dep;
+      var rrspEnd = rrspPre * growth * (1 - retTax);
+      var ref = dep * mtr;
+      var diff = rrspEnd - tfsaEnd;
+
+      outMtr.textContent = (mtr * 100).toFixed(1) + "%";
+      outRef.textContent = cad0(ref);
+      outTfsa.textContent = cad0(tfsaEnd);
+      outRrsp.textContent = cad0(rrspEnd);
+
+      var mx = Math.max(1, rrspEnd, tfsaEnd);
+      b1.textContent = cad0(rrspEnd); b2.textContent = cad0(tfsaEnd);
+      bar1.style.width = Math.max(8, (rrspEnd / mx) * 100).toFixed(1) + "%";
+      bar2.style.width = Math.max(8, (tfsaEnd / mx) * 100).toFixed(1) + "%";
+      bar1.classList.toggle("is-best", diff >= 0);
+      bar2.classList.toggle("is-best", diff < 0);
+
+      if (diff >= 100) {
+        heroBox.classList.remove("is-warn");
+        outWin.textContent = "RRSP wins by " + cad0(diff);
+        outSub.textContent = "Your " + (mtr * 100).toFixed(1) + "% marginal rate today beats your " + Math.round(retTax * 100) + "% retirement rate (with refund reinvested into a " + cad0(rrspPre) + " pre-tax RRSP deposit).";
+      } else if (diff <= -100) {
+        heroBox.classList.add("is-warn");
+        outWin.textContent = "TFSA wins by " + cad0(Math.abs(diff));
+        outSub.textContent = reinv ? "Your retirement tax rate (" + Math.round(retTax * 100) + "%) is higher than today's " + (mtr * 100).toFixed(1) + "% rate — max TFSA first." : "Spending the RRSP tax refund instead of reinvesting it makes the TFSA beat the RRSP by " + cad0(Math.abs(diff)) + ".";
+      } else {
+        heroBox.classList.remove("is-warn");
+        outWin.textContent = "Tie — TFSA wins on flexibility";
+        outSub.textContent = "Equal tax rates yield identical math, so TFSA wins for tax-free liquidity and zero OAS/GIS clawback.";
+      }
+    }
+
+    var PRESETS = {
+      early: { prov: "ON", inc: 52000,  dep: 7500, ret: 25, yrs: 25 },
+      mid:   { prov: "ON", inc: 115000, dep: 7500, ret: 28, yrs: 20 },
+      high:  { prov: "BC", inc: 185000, dep: 15000, ret: 32, yrs: 20 },
+      qc:    { prov: "QC", inc: 95000,  dep: 7500, ret: 30, yrs: 20 }
+    };
+    document.querySelectorAll("[data-preset]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var p = PRESETS[btn.getAttribute("data-preset")];
+        if (!p) return;
+        elProv.value = p.prov; elInc.value = p.inc; elDep.value = p.dep; elRetT.value = p.ret; elYrs.value = p.yrs; elReinv.value = "yes";
+        document.querySelectorAll("[data-preset]").forEach(function (b) { b.classList.toggle("is-active", b === btn); });
+        calc();
+      });
+    });
+    [elProv, elInc, elDep, elRetT, elYrs, elReinv].forEach(function (el) { el.addEventListener("input", calc); el.addEventListener("change", calc); });
+    resetBtn.addEventListener("click", function () {
+      var p = PRESETS.mid;
+      elProv.value = p.prov; elInc.value = p.inc; elDep.value = p.dep; elRetT.value = p.ret; elYrs.value = p.yrs; elReinv.value = "yes"; msgEl.textContent = ""; calc();
+    });
+    copyBtn.addEventListener("click", function () {
+      var qp = new URLSearchParams({ p: elProv.value, i: elInc.value, d: elDep.value, r: elRetT.value, y: elYrs.value, v: elReinv.value });
+      var url = window.location.origin + window.location.pathname + "?" + qp.toString();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () { msgEl.textContent = "Link copied."; }).catch(function () { msgEl.textContent = url; });
+      } else { msgEl.textContent = url; }
+    });
+    var q = new URLSearchParams(window.location.search);
+    if (q.has("p")) elProv.value = q.get("p"); if (q.has("i")) elInc.value = q.get("i");
+    if (q.has("d")) elDep.value = q.get("d"); if (q.has("r")) elRetT.value = q.get("r");
+    if (q.has("y")) elYrs.value = q.get("y"); if (q.has("v")) elReinv.value = q.get("v");
+    calc();
+  })();
+  </script>
+</body>
+</html>

@@ -14,7 +14,7 @@
 
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Saving Optimizer — Practical savings guides for Canadian households</title>
+  <title>Saving Optimizer — Saving Optimizer</title>
   <meta name="description" content="Clear, calm Canadian guides across 22 everyday categories — food, housing, utilities, travel, and more — without the jargon.">
   <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=7">
+  <link rel="stylesheet" href="css/styles.css?v=9">
   
   <link rel="canonical" href="https://savingoptimizer.com/">
   <meta name="author" content="Saving Optimizer">
@@ -306,7 +306,7 @@
       <nav class="site-nav" id="site-nav" aria-label="Primary">
         <ul>
           <li><a href="guides/index.html">Guides</a></li>
-          <li><a href="toolkits/index.html" data-toolkits-nav>Toolkits (CA$15)</a></li>
+          <li><a href="toolkits/" data-toolkits-nav>Toolkits (CA$15)</a></li>
           <li class="nav-item has-mega">
             <button type="button" class="nav-mega-toggle" aria-expanded="false" aria-controls="nav-categories">Categories</button>
           </li>
@@ -353,10 +353,80 @@
       <div class="wrap hero-inner">
         <p class="eyebrow">Practical savings for Canadian households</p>
         <h1>Keep more of what you earn</h1>
-        <p class="lede">Over 1,000 free guides to cutting everyday costs in Canada, from groceries to hydro to holidays.</p>
+        <p class="lede">Over 1,100 free guides and live Canadian data tools to cut everyday costs — from groceries and hydro to TFSA room and insurance.</p>
+        <div class="site-search-box" data-site-search>
+          <div class="site-search-field">
+            <svg class="site-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" class="site-search-input" placeholder="Search 1,100+ guides &amp; tools: TFSA, Costco, Hydro, Rogers, RESP..." autocomplete="off" aria-label="Search Saving Optimizer guides and tools">
+            <button type="button" class="site-search-clear" aria-label="Clear search" hidden>&times;</button>
+          </div>
+          <div class="site-search-chips">
+            <span>Popular:</span>
+            <button type="button" class="site-search-chip" data-query="TFSA 2027">TFSA 2027</button>
+            <button type="button" class="site-search-chip" data-query="Grocery Price Tracker">Grocery Tracker</button>
+            <button type="button" class="site-search-chip" data-query="Costco">Costco</button>
+            <button type="button" class="site-search-chip" data-query="Hydro">Hydro</button>
+            <button type="button" class="site-search-chip" data-query="RESP">RESP</button>
+          </div>
+          <div class="site-search-results" hidden>
+            <p class="site-search-status" aria-live="polite"></p>
+            <ul class="site-search-list"></ul>
+          </div>
+        </div>
         <div class="btn-row">
           <a class="btn btn-primary" href="guides/index.html">Browse all guides</a>
-          <a class="btn btn-ghost" href="about.html">Why we built this</a>
+          <a class="btn btn-ghost" href="tools/">Free Canadian Calculators</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-grey" id="free-tools" aria-labelledby="free-tools-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Original Canadian calculators &amp; live data</p>
+            <h2 id="free-tools-heading">Free calculators and price trackers</h2>
+            <p>Browser-only calculators and monthly Statistics Canada CPI trackers built from official CRA, OEB, and StatCan tables — free to use and share.</p>
+          </div>
+          <a href="tools/">View all 9 free tools →</a>
+        </div>
+        <div class="card-grid cols-3">
+          <a class="card" href="tools/tfsa-room-calculator.html">
+            <p class="kicker">2027 CRA Limit</p>
+            <h3>2027 TFSA Room Calculator</h3>
+            <p>Calculate your exact lifetime limit (up to $116,500), Jan 1 room after withdrawals, monthly plan, and 1%/mo excess penalty.</p>
+            <span class="card-meta">Calculate TFSA room →</span>
+          </a>
+          <a class="card" href="tools/ontario-hydro-plan-calculator.html">
+            <p class="kicker">Nov 2026 OEB Rates</p>
+            <h3>Ontario Hydro Plan Picker</h3>
+            <p>Compare TOU, Ultra-Low Overnight (3.7¢ vs 37.7¢), and Tiered plans with the 15.7% rebate and overnight EV charging.</p>
+            <span class="card-meta">Compare hydro plans →</span>
+          </a>
+          <a class="card" href="tools/ccb-rrsp-calculator.html">
+            <p class="kicker">2026–27 CRA Rules</p>
+            <h3>CCB + RRSP Boost Calculator</h3>
+            <p>Estimate tax-free Canada Child Benefit payments and see how much extra tax-free CCB an RRSP contribution unlocks.</p>
+            <span class="card-meta">Calculate CCB boost →</span>
+          </a>
+          <a class="card" href="guides/data/grocery-price-tracker.html">
+            <p class="kicker">Live StatCan CPI</p>
+            <h3>Canadian Grocery Price Tracker</h3>
+            <p>Monthly Statistics Canada CPI for store food, meat, dairy, bakery and produce, with year-over-year changes and a 24-month chart.</p>
+            <span class="card-meta">Open the tracker →</span>
+          </a>
+          <a class="card" href="guides/data/seasonal-cost-index.html">
+            <p class="kicker">Live StatCan CPI</p>
+            <h3>Seasonal Cost Index for Canada</h3>
+            <p>See which calendar months sit below or above the yearly average for gas, home energy, flights, hotels, produce and clothing.</p>
+            <span class="card-meta">Open the index →</span>
+          </a>
+          <a class="card" href="guides/tools/black-friday-real-discount-checker.html">
+            <p class="kicker">Deal Checker</p>
+            <h3>Real-Discount Deal Checker</h3>
+            <p>Test any Canadian sale price against the was price and a 30–90 day low to spot real markdowns vs fake was-prices in seconds.</p>
+            <span class="card-meta">Check a deal →</span>
+          </a>
         </div>
       </div>
     </section>
@@ -412,7 +482,7 @@
         <div class="card card-dense cat-card">
           <div class="cat-card-top">
             <span class="icon-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 7h15l-1.4 8.2A2 2 0 0 1 16.6 17H9.2a2 2 0 0 1-2-1.6L5 4H3"/><circle cx="9" cy="20" r="1.3"/><circle cx="16" cy="20" r="1.3"/></svg></span>
-            <span class="cat-card-count">72 guides</span>
+            <span class="cat-card-count">76 guides</span>
           </div>
           <h3><a class="cat-card-link" href="guides/food-groceries.html">Food &amp; Groceries</a></h3>
           <p>Pay less at the till with flyers, unit prices, and store brands, without eating worse.</p>
@@ -428,7 +498,7 @@
         <div class="card card-dense cat-card">
           <div class="cat-card-top">
             <span class="icon-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3.5 15.5V12L7.2 7.5h9.2L20.5 12v3.5"/><path d="M3.5 12h17"/><circle cx="7.5" cy="17.3" r="2"/><circle cx="16.5" cy="17.3" r="2"/><path d="M9.5 17.3h5"/></svg></span>
-            <span class="cat-card-count">62 guides</span>
+            <span class="cat-card-count">106 guides</span>
           </div>
           <h3><a class="cat-card-link" href="guides/transportation.html">Transportation</a></h3>
           <p>Cut the cost of getting around, whether you drive, take transit, or mix both.</p>
@@ -444,7 +514,7 @@
         <div class="card card-dense cat-card">
           <div class="cat-card-top">
             <span class="icon-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 11.2 12 4l8 7.2V20a1 1 0 0 1-1 1h-5v-6H10v6H5a1 1 0 0 1-1-1v-8.8Z"/></svg></span>
-            <span class="cat-card-count">71 guides</span>
+            <span class="cat-card-count">75 guides</span>
           </div>
           <h3><a class="cat-card-link" href="guides/housing.html">Housing</a></h3>
           <p>Make smarter rent-or-buy calls and spot the hidden costs that come with a Canadian home.</p>
@@ -460,7 +530,7 @@
         <div class="card card-dense cat-card">
           <div class="cat-card-top">
             <span class="icon-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 9-12h-6l0-6Z"/></svg></span>
-            <span class="cat-card-count">65 guides</span>
+            <span class="cat-card-count">71 guides</span>
           </div>
           <h3><a class="cat-card-link" href="guides/utilities.html">Utilities</a></h3>
           <p>Lower your hydro and heating bills with the right rate plan and a few winter habits.</p>
@@ -476,7 +546,7 @@
         <div class="card card-dense cat-card">
           <div class="cat-card-top">
             <span class="icon-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="8" cy="5.2" r="2.3"/><rect x="4.8" y="9.3" width="6.4" height="11" rx="2.2"/><circle cx="16.7" cy="8.6" r="1.7"/><rect x="14.4" y="12" width="4.6" height="8.3" rx="1.8"/></svg></span>
-            <span class="cat-card-count">42 guides</span>
+            <span class="cat-card-count">50 guides</span>
           </div>
           <h3><a class="cat-card-link" href="guides/kids.html">Kids</a></h3>
           <p>Raise kids for less, from child care and benefits to gear, activities, and holidays.</p>
@@ -492,7 +562,7 @@
         <div class="card card-dense cat-card">
           <div class="cat-card-top">
             <span class="icon-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 5.5 12 8l4-2.5 3 2.2-3 2.3V20H8V9.5L5 7.2 8 5.5Z"/></svg></span>
-            <span class="cat-card-count">43 guides</span>
+            <span class="cat-card-count">50 guides</span>
           </div>
           <h3><a class="cat-card-link" href="guides/clothing.html">Clothing</a></h3>
           <p>Dress the whole family for every season and buy clothes that cost less per wear.</p>
@@ -508,7 +578,7 @@
         <div class="card card-dense cat-card">
           <div class="cat-card-top">
             <span class="icon-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v4M8 7h8l-1 13H9L8 7Z"/><path d="M10 11h4"/></svg></span>
-            <span class="cat-card-count">41 guides</span>
+            <span class="cat-card-count">50 guides</span>
           </div>
           <h3><a class="cat-card-link" href="guides/personal-care.html">Personal Care</a></h3>
           <p>Keep your usual routine while spending less on toiletries, beauty products, and grooming.</p>
@@ -540,7 +610,7 @@
         <div class="card card-dense cat-card">
           <div class="cat-card-top">
             <span class="icon-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18"/><circle cx="8" cy="14" r="1"/></svg></span>
-            <span class="cat-card-count">59 guides</span>
+            <span class="cat-card-count">69 guides</span>
           </div>
           <h3><a class="cat-card-link" href="guides/personal-finance.html">Personal Finance</a></h3>
           <p>Stop paying bank fees, build an emergency fund, and make your TFSA and RRSP work harder.</p>
@@ -556,7 +626,7 @@
         <div class="card card-dense cat-card">
           <div class="cat-card-top">
             <span class="icon-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3 5 6v5c0 5 3.2 8.4 7 9.5 3.8-1.1 7-4.5 7-9.5V6l-7-3Z"/></svg></span>
-            <span class="cat-card-count">55 guides</span>
+            <span class="cat-card-count">53 guides</span>
           </div>
           <h3><a class="cat-card-link" href="guides/insurance.html">Insurance</a></h3>
           <p>Get the coverage you need without overpaying on home, auto, life, or travel insurance.</p>
@@ -572,7 +642,7 @@
         <div class="card card-dense cat-card">
           <div class="cat-card-top">
             <span class="icon-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6V3Z"/></svg></span>
-            <span class="cat-card-count">45 guides</span>
+            <span class="cat-card-count">50 guides</span>
           </div>
           <h3><a class="cat-card-link" href="guides/healthcare.html">Healthcare</a></h3>
           <p>Spend less on prescriptions, dental work, and glasses, and get the most from your coverage.</p>
@@ -588,7 +658,7 @@
         <div class="card card-dense cat-card">
           <div class="cat-card-top">
             <span class="icon-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 8h16v12H4V8Z"/><path d="M8 8V6a4 4 0 0 1 8 0v2"/></svg></span>
-            <span class="cat-card-count">49 guides</span>
+            <span class="cat-card-count">54 guides</span>
           </div>
           <h3><a class="cat-card-link" href="guides/household-items.html">Household Items and Supplies</a></h3>
           <p>Spend less on cleaning and paper supplies, and make your appliances last longer.</p>
@@ -604,7 +674,7 @@
         <div class="card card-dense cat-card">
           <div class="cat-card-top">
             <span class="icon-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 18c-4 0-7-2.5-7-5.5S9 8 12 8s7 1.9 7 4.5S16 18 12 18Z"/><circle cx="8" cy="7" r="1.5"/><circle cx="16" cy="7" r="1.5"/><circle cx="5.5" cy="11" r="1.3"/><circle cx="18.5" cy="11" r="1.3"/></svg></span>
-            <span class="cat-card-count">45 guides</span>
+            <span class="cat-card-count">81 guides</span>
           </div>
           <h3><a class="cat-card-link" href="guides/pets.html">Pets</a></h3>
           <p>Keep your dog or cat healthy and happy without surprise vet bills or overpriced supplies.</p>
@@ -620,7 +690,7 @@
         <div class="card card-dense cat-card">
           <div class="cat-card-top">
             <span class="icon-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12a8 8 0 0 1 13.7-5.7L20 8"/><path d="M20 4v4h-4"/><path d="M20 12a8 8 0 0 1-13.7 5.7L4 16"/><path d="M4 20v-4h4"/></svg></span>
-            <span class="cat-card-count">48 guides</span>
+            <span class="cat-card-count">85 guides</span>
           </div>
           <h3><a class="cat-card-link" href="guides/subscriptions.html">Subscriptions</a></h3>
           <p>Find every recurring charge, cancel what you don't use, and pay less for what you keep.</p>
@@ -636,7 +706,7 @@
         <div class="card card-dense cat-card">
           <div class="cat-card-top">
             <span class="icon-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16v3a2.2 2.2 0 1 0 0 4v3H4v-3a2.2 2.2 0 1 0 0-4V7Z"/><path d="M9 7v10"/></svg></span>
-            <span class="cat-card-count">37 guides</span>
+            <span class="cat-card-count">50 guides</span>
           </div>
           <h3><a class="cat-card-link" href="guides/entertainment.html">Entertainment</a></h3>
           <p>Enjoy shows, movies, games, and nights out for less, with fewer surprise ticket fees.</p>
@@ -652,7 +722,7 @@
         <div class="card card-dense cat-card">
           <div class="cat-card-top">
             <span class="icon-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 10 12 5l9 5-9 5-9-5Z"/><path d="M7 12.5V17c0 1.5 2.2 3 5 3s5-1.5 5-3v-4.5"/></svg></span>
-            <span class="cat-card-count">2 guides</span>
+            <span class="cat-card-count">26 guides</span>
           </div>
           <h3><a class="cat-card-link" href="guides/students.html">Students</a></h3>
           <p>Stretch a student budget with cheaper textbooks and grocery discounts made for students.</p>
@@ -668,7 +738,7 @@
         <div class="card card-dense cat-card">
           <div class="cat-card-top">
             <span class="icon-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21 4 13a5 5 0 0 1 7-7l1 1 1-1a5 5 0 0 1 7 7l-8 8Z"/></svg></span>
-            <span class="cat-card-count">41 guides</span>
+            <span class="cat-card-count">51 guides</span>
           </div>
           <h3><a class="cat-card-link" href="guides/weddings.html">Weddings</a></h3>
           <p>Plan the wedding you want on a budget you can pay for without going into debt.</p>
@@ -684,7 +754,7 @@
         <div class="card card-dense cat-card">
           <div class="cat-card-top">
             <span class="icon-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="6" width="16" height="14" rx="2"/><path d="M8 3v4M16 3v4M4 11h16"/></svg></span>
-            <span class="cat-card-count">37 guides</span>
+            <span class="cat-card-count">50 guides</span>
           </div>
           <h3><a class="cat-card-link" href="guides/events.html">Events</a></h3>
           <p>Host the holidays and celebrate life's big moments without blowing the budget.</p>
@@ -700,7 +770,7 @@
         <div class="card card-dense cat-card">
           <div class="cat-card-top">
             <span class="icon-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 19h16M6 19V9l6-3 6 3v10M10 19v-5h4v5"/></svg></span>
-            <span class="cat-card-count">37 guides</span>
+            <span class="cat-card-count">85 guides</span>
           </div>
           <h3><a class="cat-card-link" href="guides/education.html">Education</a></h3>
           <p>Pay less for school with grants, scholarships, tax credits, and smarter borrowing choices.</p>
@@ -716,7 +786,7 @@
         <div class="card card-dense cat-card">
           <div class="cat-card-top">
             <span class="icon-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18.5h2"/></svg></span>
-            <span class="cat-card-count">43 guides</span>
+            <span class="cat-card-count">50 guides</span>
           </div>
           <h3><a class="cat-card-link" href="guides/technology.html">Technology</a></h3>
           <p>Buy tech at the right time, pay less for your phone plan, and repair before replacing.</p>
@@ -732,7 +802,7 @@
         <div class="card card-dense cat-card">
           <div class="cat-card-top">
             <span class="icon-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M5 12a7 7 0 0 1 14 0M2 12a10 10 0 0 1 20 0"/></svg></span>
-            <span class="cat-card-count">55 guides</span>
+            <span class="cat-card-count">57 guides</span>
           </div>
           <h3><a class="cat-card-link" href="guides/internet.html">Internet</a></h3>
           <p>Lower your home internet bill by negotiating, switching providers, or picking the right plan.</p>
@@ -748,7 +818,7 @@
         <div class="card card-dense cat-card">
           <div class="cat-card-top">
             <span class="icon-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0V4Z"/><path d="M8 4H5a3 3 0 0 0 3 5.2M16 4h3a3 3 0 0 1-3 5.2"/><path d="M12 13v3M9 21h6M10 21v-5h4v5"/></svg></span>
-            <span class="cat-card-count">38 guides</span>
+            <span class="cat-card-count">50 guides</span>
           </div>
           <h3><a class="cat-card-link" href="guides/sports.html">Sports</a></h3>
           <p>Play, watch, and cheer for less, from ski passes and rec hockey to game tickets.</p>
@@ -759,6 +829,38 @@
               <li><a class="chip" href="guides/articles/watch-nhl-canada-2026-27-cost.html">Watch the NHL for less</a></li>
             </ul>
             <a class="card-meta cat-card-browse" href="guides/sports.html">Browse Sports <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="card card-dense cat-card">
+          <div class="cat-card-top">
+            <span class="icon-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 19h16M7 16V9m5 7V5m5 11v-4"/></svg></span>
+            <span class="cat-card-count">9 free tools</span>
+          </div>
+          <h3><a class="cat-card-link" href="tools/">Calculators &amp; Live Data</a></h3>
+          <p>Interactive Canadian calculators (TFSA, Ontario Hydro, CCB) and monthly Statistics Canada CPI trackers.</p>
+          <div class="cat-card-foot">
+            <p class="cat-card-label" id="popular-tools">Start with</p>
+            <ul class="cat-card-chips" aria-labelledby="popular-tools">
+              <li><a class="chip" href="tools/tfsa-room-calculator.html">2027 TFSA room</a></li>
+              <li><a class="chip" href="tools/ontario-hydro-plan-calculator.html">Ontario Hydro picker</a></li>
+            </ul>
+            <a class="card-meta cat-card-browse" href="tools/">Open all 9 free tools <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="card card-dense cat-card">
+          <div class="cat-card-top">
+            <span class="icon-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M8 9h8M8 13h5"/></svg></span>
+            <span class="cat-card-count">16 toolkits</span>
+          </div>
+          <h3><a class="cat-card-link" href="toolkits/">Savings Toolkits (CA$15)</a></h3>
+          <p>Downloadable 2027 scripts, worksheets, province guides, and calendar files — or all 16 for CA$39.</p>
+          <div class="cat-card-foot">
+            <p class="cat-card-label" id="popular-toolkits">Most popular</p>
+            <ul class="cat-card-chips" aria-labelledby="popular-toolkits">
+              <li><a class="chip" href="toolkits/groceries.html">Groceries toolkit</a></li>
+              <li><a class="chip" href="toolkits/subscriptions.html">Subscriptions toolkit</a></li>
+            </ul>
+            <a class="card-meta cat-card-browse" href="toolkits/">Explore all toolkits <span aria-hidden="true">→</span></a>
           </div>
         </div>
         </div>
@@ -802,34 +904,52 @@
       <div class="wrap">
         <div class="section-head">
           <div>
-            <h2 id="popular-heading">Popular guides</h2>
-            <p>Seasonal and everyday guides worth a look this time of year, from Thanksgiving and Halloween to winter tires, heating and Black Friday.</p>
+            <h2 id="popular-heading">Popular &amp; timely guides</h2>
+            <p>High-impact guides for year-end deadlines, 2027 CRA limits, winter bills, and Boxing Day shopping in Canada.</p>
           </div>
           <a href="guides/index.html">All guides</a>
         </div>
         <div class="card-grid cols-3">
-          <a class="card" href="guides/articles/thanksgiving-dinner-budget-canada-2026.html">
-            <p class="kicker">Events</p>
-            <h3>Thanksgiving dinner on a budget (2026)</h3>
-            <p>Turkey sizing, safe thawing and cooking, a potluck split and a leftovers plan.</p>
+          <a class="card" href="guides/articles/tfsa-limit-2027-new-room-january-1-canada.html">
+            <p class="kicker">Personal Finance</p>
+            <h3>2027 TFSA limit: $7,500 on January 1</h3>
+            <p>The new CRA dollar limit, how 2026 withdrawals restore room, and how to avoid the 1%/month penalty.</p>
             <span class="card-meta">Read the guide →</span>
           </a>
-          <a class="card" href="guides/articles/halloween-budget-canada-costumes-candy.html">
-            <p class="kicker">Kids</p>
-            <h3>Halloween on a budget</h3>
-            <p>A costume, candy and decor budget, safety points, and swap ideas.</p>
+          <a class="card" href="guides/articles/year-end-money-moves-canada-before-december-31.html">
+            <p class="kicker">Personal Finance</p>
+            <h3>Year-end money moves before Dec 31</h3>
+            <p>FHSA, RESP CESG, TFSA withdrawals, tax-loss settlement dates, and charitable receipts in Canada.</p>
             <span class="card-meta">Read the guide →</span>
           </a>
-          <a class="card" href="guides/articles/winter-tires-budget-canada.html">
-            <p class="kicker">Transportation</p>
-            <h3>Winter tires: one set or two?</h3>
-            <p>Rims, changeovers and storage, provincial rules, and the Ontario insurance discount.</p>
+          <a class="card" href="guides/articles/gst-hst-credit-2026-27-payment-dates-amounts.html">
+            <p class="kicker">Personal Finance</p>
+            <h3>GST/HST credit 2026–27 &amp; CRA's $50 rule</h3>
+            <p>Payment dates, income thresholds, the proposed 2027 supplement, and why under-$50 quarters pay once in July.</p>
+            <span class="card-meta">Read the guide →</span>
+          </a>
+          <a class="card" href="guides/articles/capture-cesg-resp-canada.html">
+            <p class="kicker">Kids &amp; Education</p>
+            <h3>Capture the 20% RESP CESG grant</h3>
+            <p>The December 31 calendar-year deadline, late-start catch-up math, and the age 16–17 eligibility trap.</p>
+            <span class="card-meta">Read the guide →</span>
+          </a>
+          <a class="card" href="guides/articles/canadian-dental-care-plan-2026-27.html">
+            <p class="kicker">Healthcare</p>
+            <h3>Canadian Dental Care Plan 2026–27</h3>
+            <p>Who qualifies, how 0%/40%/60% co-pays work, and why you can still owe a clinic fee-guide difference.</p>
+            <span class="card-meta">Read the guide →</span>
+          </a>
+          <a class="card" href="guides/articles/january-budget-reset-canada-2027.html">
+            <p class="kicker">Personal Finance</p>
+            <h3>January budget reset for 2027</h3>
+            <p>A calm post-holiday cashflow reset: credit card grace periods, recurring bills, and sinking funds.</p>
             <span class="card-meta">Read the guide →</span>
           </a>
           <a class="card" href="guides/articles/black-friday-vs-boxing-day-appliances-canada.html">
-            <p class="kicker">Technology</p>
-            <h3>Black Friday vs Boxing Day for tech</h3>
-            <p>When to buy a phone, laptop, TV or headphones, and how to test a was price.</p>
+            <p class="kicker">Technology &amp; Home</p>
+            <h3>Black Friday vs Boxing Day in Canada</h3>
+            <p>When to buy appliances, phones, laptops, or TVs — and how to verify a real markdown.</p>
             <span class="card-meta">Read the guide →</span>
           </a>
           <a class="card" href="guides/articles/cut-canadian-winter-heating-bill.html">
@@ -844,10 +964,10 @@
             <p>Flyers, a plan, loyalty points and surplus apps in a routine that sticks.</p>
             <span class="card-meta">Read the guide →</span>
           </a>
-          <a class="card" href="guides/articles/epic-vs-ikon-vs-local-ski-pass-canada-2026-27.html">
-            <p class="kicker">Sports</p>
-            <h3>Epic vs Ikon vs a local ski pass</h3>
-            <p>Compare by cost per ski day, access limits and currency.</p>
+          <a class="card" href="guides/articles/winter-tires-budget-canada.html">
+            <p class="kicker">Transportation</p>
+            <h3>Winter tires: one set or two?</h3>
+            <p>Rims, changeovers and storage, provincial rules, and the Ontario insurance discount.</p>
             <span class="card-meta">Read the guide →</span>
           </a>
           <a class="card" href="guides/articles/canada-post-holiday-shipping-deadlines-2026.html">
@@ -860,24 +980,6 @@
             <p class="kicker">Subscriptions</p>
             <h3>Subscription audit</h3>
             <p>Find every streaming, app and trial charge, then cancel and calendar the rest.</p>
-            <span class="card-meta">Read the guide →</span>
-          </a>
-          <a class="card" href="guides/articles/snowbird-travel-insurance-canada-pre-existing.html">
-            <p class="kicker">Insurance</p>
-            <h3>Snowbird travel insurance</h3>
-            <p>Provincial residency rules, stability periods, and multi-trip vs single-trip math.</p>
-            <span class="card-meta">Read the guide →</span>
-          </a>
-          <a class="card" href="guides/articles/catch-up-unused-tfsa-room-canada.html">
-            <p class="kicker">Personal Finance</p>
-            <h3>Catch up unused TFSA room</h3>
-            <p>A monthly plan that fits behind high-interest debt and an emergency buffer.</p>
-            <span class="card-meta">Read the guide →</span>
-          </a>
-          <a class="card" href="guides/articles/hidden-first-year-homeownership-costs-canada.html">
-            <p class="kicker">Housing</p>
-            <h3>Hidden first-year homeownership costs</h3>
-            <p>Closing costs, repairs, tax instalments and reserves to add to rent-vs-buy math.</p>
             <span class="card-meta">Read the guide →</span>
           </a>
         </div>
@@ -934,7 +1036,7 @@
         <h2>Explore</h2>
         <ul>
           <li><a href="guides/index.html">All guides &amp; categories</a></li>
-          <li><a href="toolkits/index.html" data-toolkits-footer>Savings toolkits (CA$15 each)</a></li>
+          <li><a href="toolkits/" data-toolkits-footer>Savings toolkits (CA$15 each)</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
           <li><a href="https://www.youtube.com/@SavingOptimizer">YouTube</a></li>
@@ -944,15 +1046,15 @@
         </ul>
       </div>
       <div class="footer-col">
-        <h2>More Canadian tools</h2>
+        <h2>Free tools &amp; hubs</h2>
         <ul>
-          <li><a href="https://aitoolsoptimizer.com/">AI Tools Optimizer</a></li>
-          <li><a href="https://canadiancreditcardfinder.com/">Canadian Credit Card Finder</a></li>
-          <li><a href="https://canadiandatainsights.com/">Canadian Data Insights</a></li>
-          <li><a href="https://canadianoptimizer.com/">Canadian Optimizer</a></li>
-          <li><a href="https://latestmortgagerates.ca/">Latest Mortgage Rates</a></li>
-          <li><a href="https://makemoneyoptimizer.com/">Make Money Optimizer</a></li>
-          <li><a href="https://stocksummarizer.com/">StockSummarizer</a></li>
+          <li><a href="tools/">All Free Calculators &amp; Tools</a></li>
+          <li><a href="tools/tfsa-room-calculator.html">2027 TFSA Room Calculator</a></li>
+          <li><a href="tools/ontario-hydro-plan-calculator.html">Ontario Hydro Plan Picker</a></li>
+          <li><a href="tools/ccb-rrsp-calculator.html">CCB + RRSP Boost Calculator</a></li>
+          <li><a href="guides/data/grocery-price-tracker.html">Grocery Price Tracker</a></li>
+          <li><a href="guides/data/seasonal-cost-index.html">Seasonal Cost Index</a></li>
+          <li><a href="guides/tools/black-friday-real-discount-checker.html">Real-Discount Checker</a></li>
         </ul>
       </div>
     </div>
@@ -964,6 +1066,6 @@
       <p class="footer-disclaimer">Education only. Not financial, tax, legal, or insurance advice. <a href="how-we-create-content.html">How we create content</a>.</p>
     </div>
   </footer>
-  <script src="js/main.js?v=4" defer></script>
+  <script src="js/main.js?v=5" defer></script>
 </body>
 </html>
