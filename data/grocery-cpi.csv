@@ -7629,3 +7629,12 @@ ref_date,geo,seasonal_adjustment,table_id,product,vector,uom,index_2002,yoy_perc
 2026-10,Canada,not seasonally adjusted,18-10-0004-01,Bakery and cereal products (excluding baby food),v41691000,2002=100,200.6,0.5
 2026-10,Canada,not seasonally adjusted,18-10-0004-01,Fresh fruit,v41691011,2002=100,164.4,4.9
 2026-10,Canada,not seasonally adjusted,18-10-0004-01,Fresh vegetables,v41691021,2002=100,182.4,1.4
+2026-11,Canada,not seasonally adjusted,18-10-0004-01,All-items,v41690973,2002=100,169.3,2.4
+2026-11,Canada,not seasonally adjusted,18-10-0004-01,Food,v41690974,2002=100,203.4,2.0
+2026-11,Canada,not seasonally adjusted,18-10-0004-01,Food purchased from stores,v41690975,2002=100,200.3,1.5
+2026-11,Canada,not seasonally adjusted,18-10-0004-01,Meat,v41690976,2002=100,235.0,1.1
+2026-11,Canada,not seasonally adjusted,18-10-0004-01,"Fish, seafood and other marine products",v41690987,2002=100,176.9,5.0
+2026-11,Canada,not seasonally adjusted,18-10-0004-01,Dairy products and eggs,v41690992,2002=100,179.8,2.0
+2026-11,Canada,not seasonally adjusted,18-10-0004-01,Bakery and cereal products (excluding baby food),v41691000,2002=100,202.2,-0.5
+2026-11,Canada,not seasonally adjusted,18-10-0004-01,Fresh fruit,v41691011,2002=100,172.3,5.3
+2026-11,Canada,not seasonally adjusted,18-10-0004-01,Fresh vegetables,v41691021,2002=100,197.9,3.0
